@@ -3,6 +3,28 @@ class: game
 title: Assassin's Creed II
 igdb-id: 127
 cover: co1rcf
+steam-id: 33230
+steam-tags:
+  - Action
+  - Open World
+  - Assassins
+  - Parkour
+  - Stealth
+  - Adventure
+  - Historical
+  - Third Person
+  - Story Rich
+  - Singleplayer
+  - Great Soundtrack
+  - Atmospheric
+  - Action-Adventure
+  - Conspiracy
+  - Multiplayer
+  - Classic
+  - Controller
+  - Alternate History
+  - Sandbox
+  - Sci-fi
 game-genre:
   - Platform
   - Adventure

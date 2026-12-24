@@ -3,6 +3,28 @@ class: game
 title: Grand Theft Auto V
 igdb-id: 1020
 cover: co2lbd
+steam-id: [271590, 3240220]
+steam-tags:
+  - Open World
+  - Action
+  - Multiplayer
+  - Crime
+  - Automobile Sim
+  - Third Person
+  - First-Person
+  - Shooter
+  - Adventure
+  - Singleplayer
+  - Third-Person Shooter
+  - Racing
+  - Co-op
+  - Sandbox
+  - Atmospheric
+  - Funny
+  - Great Soundtrack
+  - Comedy
+  - Moddable
+  - RPG
 game-genre:
   - Shooter
   - Racing

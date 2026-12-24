@@ -3,6 +3,28 @@ class: game
 title: Judas
 igdb-id: 29714
 cover: co53zv
+steam-id: 581820
+steam-tags:
+  - Psychological Horror
+  - Horror
+  - Dark
+  - Supernatural
+  - Adventure
+  - Exploration
+  - Hidden Object
+  - Puzzle
+  - Point & Click
+  - Action-Adventure
+  - First-Person
+  - 3D
+  - Detective
+  - Action
+  - Thriller
+  - Demons
+  - Stealth
+  - Survival
+  - Investigation
+  - Mystery
 game-genre:
   - Point-and-click
   - Puzzle

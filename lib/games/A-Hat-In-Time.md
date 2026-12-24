@@ -3,6 +3,28 @@ class: game
 title: A Hat in Time
 igdb-id: 6705
 cover: cob1uc
+steam-id: 253230
+steam-tags:
+  - Cute
+  - 3D Platformer
+  - Collectathon
+  - Great Soundtrack
+  - Funny
+  - Female Protagonist
+  - Adventure
+  - Indie
+  - Platformer
+  - Colorful
+  - Exploration
+  - Third Person
+  - Singleplayer
+  - Co-op
+  - Moddable
+  - Open World
+  - Comedy
+  - Family Friendly
+  - Action
+  - Atmospheric
 game-genre:
   - Platform
   - Adventure

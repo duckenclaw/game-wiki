@@ -3,6 +3,28 @@ class: game
 title: Phantom Blade Zero
 igdb-id: 250618
 cover: cococe
+steam-id: 4115450
+steam-tags:
+  - Action RPG
+  - Wuxia
+  - Martial Arts
+  - Action
+  - Hack and Slash
+  - Singleplayer
+  - Souls-like
+  - Combat
+  - Dark Fantasy
+  - Third Person
+  - Cinematic
+  - RPG
+  - Fast-Paced
+  - Story Rich
+  - Violent
+  - Multiple Endings
+  - 3D
+  - Lore-Rich
+  - Atmospheric
+  - Sexual Content
 game-genre:
   - Role-playing (RPG)
   - Hack and slash/Beat em up

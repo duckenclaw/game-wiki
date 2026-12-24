@@ -3,6 +3,28 @@ class: game
 title: BioShock 2
 igdb-id: 21
 cover: co2mlj
+steam-id: 8850
+steam-tags:
+  - FPS
+  - Action
+  - Singleplayer
+  - Story Rich
+  - Atmospheric
+  - Horror
+  - First-Person
+  - Shooter
+  - Steampunk
+  - Sci-fi
+  - Underwater
+  - Multiplayer
+  - "Dystopian "
+  - Adventure
+  - Immersive
+  - RPG
+  - Dark
+  - Great Soundtrack
+  - Philosophical
+  - Action RPG
 game-genre:
   - Shooter
   - Puzzle

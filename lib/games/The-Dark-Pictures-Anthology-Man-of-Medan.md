@@ -3,6 +3,28 @@ class: game
 title: "The Dark Pictures Anthology: Man of Medan"
 igdb-id: 55047
 cover: co1omz
+steam-id: 939850
+steam-tags:
+  - Choices Matter
+  - Co-op
+  - Horror
+  - Adventure
+  - Multiplayer
+  - Cinematic
+  - Story Rich
+  - Gore
+  - Violent
+  - Singleplayer
+  - Quick-Time Events
+  - Atmospheric
+  - Survival Horror
+  - Psychological Horror
+  - Third Person
+  - Local Multiplayer
+  - Nudity
+  - Action
+  - Sexual Content
+  - Female Protagonist
 game-genre:
   - Adventure
 game-modes:

@@ -3,6 +3,28 @@ class: game
 title: "Metaphor: ReFantazio"
 igdb-id: 26602
 cover: co8d9t
+steam-id: 2679460
+steam-tags:
+  - RPG
+  - Turn-Based Combat
+  - JRPG
+  - Anime
+  - Story Rich
+  - Adventure
+  - Singleplayer
+  - Time Management
+  - Turn-Based Strategy
+  - Fantasy
+  - Party-Based RPG
+  - Dark Fantasy
+  - Action RPG
+  - Third Person
+  - Colorful
+  - Strategy RPG
+  - Strategy
+  - Turn-Based Tactics
+  - Choose Your Own Adventure
+  - 3D
 game-genre:
   - Role-playing (RPG)
   - Turn-based strategy (TBS)

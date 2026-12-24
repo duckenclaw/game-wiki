@@ -3,6 +3,28 @@ class: game
 title: Rogue Voltage
 igdb-id: 211857
 cover: co81k3
+steam-id: 1494560
+steam-tags:
+  - Deckbuilding
+  - Automation
+  - Card Battler
+  - Roguelike
+  - Strategy
+  - Programming
+  - Replay Value
+  - Roguelike Deckbuilder
+  - Roguelite
+  - Turn-Based
+  - Singleplayer
+  - Turn-Based Tactics
+  - Pixel Graphics
+  - JRPG
+  - Simulation
+  - Auto Battler
+  - Turn-Based Combat
+  - Strategy RPG
+  - Management
+  - Trading Card Game
 game-genre:
   - Role-playing (RPG)
   - Simulator

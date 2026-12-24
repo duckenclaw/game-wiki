@@ -3,6 +3,28 @@ class: game
 title: Gamedec
 igdb-id: 121531
 cover: co9fwi
+steam-id: 917720
+steam-tags:
+  - Singleplayer
+  - Story Rich
+  - Cyberpunk
+  - Exploration
+  - RPG
+  - Choices Matter
+  - Adventure
+  - Detective
+  - Atmospheric
+  - Espionage
+  - Mystery
+  - Nonlinear
+  - Multiple Endings
+  - Visual Novel
+  - Noir
+  - Lore-Rich
+  - Isometric
+  - CRPG
+  - Investigation
+  - Text-Based
 game-genre:
   - Point-and-click
   - Puzzle

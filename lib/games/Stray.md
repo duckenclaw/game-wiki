@@ -3,6 +3,28 @@ class: game
 title: Stray
 igdb-id: 110248
 cover: co4tt2
+steam-id: 1332010
+steam-tags:
+  - Cats
+  - Adventure
+  - Atmospheric
+  - Singleplayer
+  - Cyberpunk
+  - Exploration
+  - Cute
+  - Robots
+  - Puzzle
+  - Beautiful
+  - Third Person
+  - Horror
+  - Indie
+  - Sci-fi
+  - "Dystopian "
+  - Open World
+  - Mystery
+  - Action
+  - Colorful
+  - Stealth
 game-genre:
   - Role-playing (RPG)
   - Simulator

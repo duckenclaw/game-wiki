@@ -3,6 +3,28 @@ class: game
 title: Mass Effect 3
 igdb-id: 75
 cover: co1x7q
+steam-id: 1238020
+steam-tags:
+  - Sci-fi
+  - Action
+  - Choices Matter
+  - Singleplayer
+  - Third-Person Shooter
+  - Story Rich
+  - Space
+  - Action RPG
+  - Shooter
+  - Third Person
+  - Character Customization
+  - RPG
+  - Strategy
+  - Multiplayer
+  - Cinematic
+  - Online Co-Op
+  - Co-op
+  - Real-Time with Pause
+  - Romance
+  - Violent
 game-genre:
   - Role-playing (RPG)
   - Strategy

@@ -3,6 +3,28 @@ class: game
 title: Unrailed!
 igdb-id: 115201
 cover: co2jx0
+steam-id: 1016920
+steam-tags:
+  - Multiplayer
+  - Co-op
+  - Online Co-Op
+  - Local Co-Op
+  - Casual
+  - Trains
+  - Local Multiplayer
+  - Action
+  - Procedural Generation
+  - Indie
+  - 4 Player Local
+  - Voxel
+  - Family Friendly
+  - Funny
+  - Survival
+  - Isometric
+  - Controller
+  - Cute
+  - Competitive
+  - Pixel Graphics
 game-genre:
   - Indie
   - Arcade

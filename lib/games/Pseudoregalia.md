@@ -3,6 +3,28 @@ class: game
 title: Pseudoregalia
 igdb-id: 242148
 cover: co7tz1
+steam-id: 2365810
+steam-tags:
+  - 3D Platformer
+  - Metroidvania
+  - Female Protagonist
+  - Parkour
+  - Exploration
+  - Platformer
+  - Old School
+  - 3D
+  - Singleplayer
+  - Third Person
+  - Stylized
+  - Nonlinear
+  - Surreal
+  - Fantasy
+  - Adventure
+  - Abstract
+  - Controller
+  - Indie
+  - Retro
+  - Magic
 game-genre:
   - Platform
   - Adventure

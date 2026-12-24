@@ -3,6 +3,28 @@ class: game
 title: Arcane Blast
 igdb-id: 270868
 cover: co8od4
+steam-id: 2628230
+steam-tags:
+  - Action Roguelike
+  - Third-Person Shooter
+  - Roguelike
+  - Looter Shooter
+  - Co-op
+  - Roguelite
+  - Multiplayer
+  - Action
+  - Indie
+  - Online Co-Op
+  - Loot
+  - Shooter
+  - Difficult
+  - Magic
+  - Anime
+  - Fast-Paced
+  - Third Person
+  - Stylized
+  - Singleplayer
+  - Replay Value
 game-genre:
   - Indie
 game-modes:

@@ -9,6 +9,8 @@ games:
   - "[[Assassins-Creed-Unity]]"
   - "[[Far-Cry-3]]"
   - "[[Child-of-Light]]"
+  - "[[For-Honor]]"
+  - "[[Rainbow-Six-Siege]]"
 studios:
 ---
 # Overview

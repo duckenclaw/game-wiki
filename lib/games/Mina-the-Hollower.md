@@ -3,6 +3,28 @@ class: game
 title: Mina the Hollower
 igdb-id: 189781
 cover: co4g15
+steam-id: 1875580
+steam-tags:
+  - Action-Adventure
+  - Top-Down
+  - Female Protagonist
+  - Pixel Graphics
+  - 2D Platformer
+  - 2D
+  - Platformer
+  - Gothic
+  - Souls-like
+  - Action
+  - Controller
+  - Dark Fantasy
+  - Horror
+  - Colorful
+  - Fantasy
+  - Adventure
+  - Atmospheric
+  - Science
+  - Difficult
+  - Singleplayer
 game-genre:
   - Platform
   - Role-playing (RPG)

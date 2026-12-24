@@ -3,6 +3,28 @@ class: game
 title: World of Horror
 igdb-id: 26869
 cover: co1xh7
+steam-id: 913740
+steam-tags:
+  - Horror
+  - Lovecraftian
+  - Pixel Graphics
+  - Psychological Horror
+  - Survival Horror
+  - Point & Click
+  - Roguelite
+  - Difficult
+  - 2D
+  - RPG
+  - Roguelike
+  - Turn-Based Combat
+  - Anime
+  - Survival
+  - Atmospheric
+  - Mystery
+  - Card Game
+  - Moddable
+  - Adventure
+  - Singleplayer
 game-genre:
   - Role-playing (RPG)
   - Adventure

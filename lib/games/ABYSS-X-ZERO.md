@@ -3,6 +3,28 @@ class: game
 title: Abyss X Zero
 igdb-id: 289706
 cover: co7uop
+steam-id: 2872300
+steam-tags:
+  - Action
+  - Adventure
+  - RPG
+  - 3D Platformer
+  - Metroidvania
+  - Action-Adventure
+  - 3D
+  - Exploration
+  - Female Protagonist
+  - Third Person
+  - Indie
+  - Retro
+  - 1990's
+  - Violent
+  - Singleplayer
+  - Combat
+  - Anime
+  - Pixel Graphics
+  - LGBTQ+
+  - Hack and Slash
 game-genre:
   - Role-playing (RPG)
   - Adventure

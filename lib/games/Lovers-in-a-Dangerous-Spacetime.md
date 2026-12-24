@@ -3,6 +3,28 @@ class: game
 title: Lovers in a Dangerous Spacetime
 igdb-id: 12520
 cover: co2543
+steam-id: 252110
+steam-tags:
+  - Local Co-Op
+  - 4 Player Local
+  - Co-op
+  - Local Multiplayer
+  - Multiplayer
+  - Co-op Campaign
+  - Space
+  - Action
+  - Indie
+  - Cute
+  - 2D
+  - Colorful
+  - Shoot 'Em Up
+  - Sci-fi
+  - Casual
+  - Stylized
+  - Shooter
+  - Action-Adventure
+  - Cartoony
+  - Combat
 game-genre:
   - Shooter
   - Puzzle

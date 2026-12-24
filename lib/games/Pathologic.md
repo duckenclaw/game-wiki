@@ -3,6 +3,28 @@ class: game
 title: Pathologic
 igdb-id: 8074
 cover: co3qvl
+steam-id: 384110
+steam-tags:
+  - Atmospheric
+  - Story Rich
+  - Survival
+  - Psychological Horror
+  - Dark
+  - First-Person
+  - Horror
+  - Singleplayer
+  - RPG
+  - Great Soundtrack
+  - Difficult
+  - Indie
+  - Adventure
+  - Choices Matter
+  - Classic
+  - Walking Simulator
+  - Open World
+  - Action
+  - Immersive Sim
+  - Surreal
 game-genre:
   - Shooter
   - Role-playing (RPG)

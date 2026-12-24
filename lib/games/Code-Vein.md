@@ -3,6 +3,28 @@ class: game
 title: Code Vein
 igdb-id: 28168
 cover: co1r69
+steam-id: 678960
+steam-tags:
+  - Souls-like
+  - Anime
+  - Character Customization
+  - Action RPG
+  - Co-op
+  - JRPG
+  - Third Person
+  - Singleplayer
+  - Vampires
+  - Action
+  - Difficult
+  - RPG
+  - Multiplayer
+  - Dark Fantasy
+  - Post-apocalyptic
+  - Online Co-Op
+  - Hack and Slash
+  - Violent
+  - Adventure
+  - Gore
 game-genre:
   - Role-playing (RPG)
 game-modes:

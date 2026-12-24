@@ -3,6 +3,28 @@ class: game
 title: Persona 5 Strikers
 igdb-id: 117731
 cover: co2zoq
+steam-id: 1382330
+steam-tags:
+  - Anime
+  - Hack and Slash
+  - JRPG
+  - Great Soundtrack
+  - Adventure
+  - Singleplayer
+  - Story Rich
+  - RPG
+  - Action
+  - Musou
+  - Action-Adventure
+  - Third Person
+  - 3D
+  - Action RPG
+  - Colorful
+  - Atmospheric
+  - Funny
+  - 3D Platformer
+  - Simulation
+  - 2D
 game-genre:
   - Role-playing (RPG)
   - Hack and slash/Beat 'em up

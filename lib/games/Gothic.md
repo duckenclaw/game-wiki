@@ -3,6 +3,28 @@ class: game
 title: Gothic
 igdb-id: 2261
 cover: co25r2
+steam-id: 65540
+steam-tags:
+  - RPG
+  - Open World
+  - Classic
+  - Atmospheric
+  - Singleplayer
+  - Gothic
+  - Fantasy
+  - Third Person
+  - Action
+  - Medieval
+  - Dark Fantasy
+  - Adventure
+  - Story Rich
+  - Magic
+  - Great Soundtrack
+  - Action RPG
+  - Retro
+  - Difficult
+  - Choices Matter
+  - Nostalgia
 game-genre:
   - Role-playing (RPG)
   - Strategy

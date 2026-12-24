@@ -3,6 +3,28 @@ class: game
 title: "Kingdom Come: Deliverance"
 igdb-id: 4843
 cover: co4aqi
+steam-id: 379430
+steam-tags:
+  - Medieval
+  - RPG
+  - Open World
+  - Singleplayer
+  - Realistic
+  - Historical
+  - Story Rich
+  - First-Person
+  - Adventure
+  - Swordplay
+  - Nudity
+  - Action
+  - Choices Matter
+  - Choose Your Own Adventure
+  - Atmospheric
+  - Horses
+  - Action RPG
+  - Indie
+  - Great Soundtrack
+  - Multiplayer
 game-genre:
   - Role-playing (RPG)
   - Simulator

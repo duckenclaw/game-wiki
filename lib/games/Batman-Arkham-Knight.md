@@ -3,6 +3,28 @@ class: game
 title: "Batman: Arkham Knight"
 igdb-id: 5503
 cover: coagib
+steam-id: 208650
+steam-tags:
+  - Action
+  - Open World
+  - Superhero
+  - Stealth
+  - Singleplayer
+  - Third Person
+  - Adventure
+  - Detective
+  - Story Rich
+  - Fighting
+  - Atmospheric
+  - Dark
+  - Comic Book
+  - Beat 'em up
+  - Puzzle
+  - Horror
+  - Sandbox
+  - Epic
+  - Strategy
+  - Multiplayer
 game-genre:
   - Hack and slash/Beat 'em up
   - Adventure

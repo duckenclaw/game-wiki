@@ -3,6 +3,28 @@ class: game
 title: Heartbound
 igdb-id: 26974
 cover: co27pt
+steam-id: 567380
+steam-tags:
+  - Adventure
+  - RPG
+  - Story Rich
+  - Indie
+  - Pixel Graphics
+  - Early Access
+  - 2D
+  - Psychological Horror
+  - Choices Matter
+  - Singleplayer
+  - Walking Simulator
+  - Puzzle
+  - Horror
+  - Funny
+  - Atmospheric
+  - Great Soundtrack
+  - Action
+  - Anime
+  - Comedy
+  - Cute
 game-genre:
   - Adventure
   - Indie

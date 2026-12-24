@@ -3,6 +3,28 @@ class: game
 title: Silicon Dreams
 igdb-id: 132497
 cover: co2i8c
+steam-id: 1272070
+steam-tags:
+  - Choices Matter
+  - Story Rich
+  - Investigation
+  - Cyberpunk
+  - Dialogue Heavy
+  - Multiple Endings
+  - Adventure
+  - Emotional
+  - Detective
+  - Atmospheric
+  - Experimental
+  - Sci-fi
+  - "Dystopian "
+  - Futuristic
+  - Visual Novel
+  - Singleplayer
+  - First-Person
+  - Indie
+  - Point & Click
+  - Simulation
 game-genre:
   - Point-and-click
   - Simulator

@@ -3,6 +3,28 @@ class: game
 title: The Longing
 igdb-id: 107927
 cover: co5wkm
+steam-id: 893850
+steam-tags:
+  - Point & Click
+  - Walking Simulator
+  - Idler
+  - Choose Your Own Adventure
+  - 2D
+  - Underground
+  - Multiple Endings
+  - Exploration
+  - Atmospheric
+  - Choices Matter
+  - Hand-drawn
+  - Story Rich
+  - RPG
+  - Puzzle
+  - Singleplayer
+  - Dark
+  - Mystery
+  - Adventure
+  - Indie
+  - Experimental
 game-genre:
   - Puzzle
   - Adventure

@@ -3,6 +3,28 @@ class: game
 title: Genesis Noir
 igdb-id: 27413
 cover: co2y2b
+steam-id: 735290
+steam-tags:
+  - Noir
+  - Point & Click
+  - Story Rich
+  - Exploration
+  - Puzzle
+  - Surreal
+  - Atmospheric
+  - Stylized
+  - Hand-drawn
+  - Space
+  - Adventure
+  - Indie
+  - Singleplayer
+  - Beautiful
+  - Great Soundtrack
+  - Puzzle Platformer
+  - Soundtrack
+  - Sci-fi
+  - Animation & Modeling
+  - Platformer
 game-genre:
   - Point-and-click
   - Adventure

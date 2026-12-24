@@ -3,6 +3,28 @@ class: game
 title: Wandersong
 igdb-id: 23851
 cover: co1oey
+steam-id: 530320
+steam-tags:
+  - Music
+  - Adventure
+  - Comedy
+  - Indie
+  - Emotional
+  - Story Rich
+  - Great Soundtrack
+  - Colorful
+  - Cute
+  - Funny
+  - Casual
+  - Platformer
+  - Family Friendly
+  - Stylized
+  - Side Scroller
+  - 2D
+  - Rhythm
+  - Cartoony
+  - LGBTQ+
+  - Exploration
 game-genre:
   - Music
   - Platform

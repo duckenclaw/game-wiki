@@ -3,6 +3,28 @@ class: game
 title: Mordhau
 igdb-id: 27729
 cover: co1qrx
+steam-id: 629760
+steam-tags:
+  - Medieval
+  - Multiplayer
+  - First-Person
+  - Gore
+  - Swordplay
+  - PvP
+  - Online Co-Op
+  - Action
+  - Fighting
+  - Hack and Slash
+  - Character Customization
+  - PvE
+  - Third Person
+  - Team-Based
+  - Realistic
+  - Competitive
+  - Historical
+  - Indie
+  - Survival
+  - FPS
 game-genre:
   - Fighting
   - Hack and slash/Beat 'em up

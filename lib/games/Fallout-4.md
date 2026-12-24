@@ -3,6 +3,28 @@ class: game
 title: Fallout 4
 igdb-id: 9630
 cover: co1yc6
+steam-id: 377160
+steam-tags:
+  - Open World
+  - Post-apocalyptic
+  - Singleplayer
+  - Exploration
+  - RPG
+  - Adventure
+  - Atmospheric
+  - Shooter
+  - First-Person
+  - Story Rich
+  - Action
+  - FPS
+  - Sci-fi
+  - Sandbox
+  - Action RPG
+  - Great Soundtrack
+  - Survival
+  - Third Person
+  - Third-Person Shooter
+  - Character Customization
 game-genre:
   - Shooter
   - Role-playing (RPG)

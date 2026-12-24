@@ -3,6 +3,28 @@ class: game
 title: Rue Valley
 igdb-id: 217012
 cover: co8xsk
+steam-id: 2126190
+steam-tags:
+  - Story Rich
+  - Adventure
+  - Isometric
+  - Point & Click
+  - Psychological
+  - Visual Novel
+  - Singleplayer
+  - Atmospheric
+  - Emotional
+  - Exploration
+  - Interactive Fiction
+  - Narrative
+  - Choose Your Own Adventure
+  - Choices Matter
+  - Surreal
+  - Casual
+  - Time Travel
+  - Mystery
+  - Colorful
+  - 2D
 game-genre:
   - Puzzle
   - Role-playing (RPG)

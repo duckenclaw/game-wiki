@@ -3,6 +3,28 @@ class: game
 title: Quantum Beast
 igdb-id: 295526
 cover: co812q
+steam-id: 2893000
+steam-tags:
+  - Combat
+  - Action RPG
+  - Beat 'em up
+  - Violent
+  - Spectacle fighter
+  - RPG
+  - PvP
+  - Online Co-Op
+  - Action-Adventure
+  - Souls-like
+  - Sci-fi
+  - Resource Management
+  - Hack and Slash
+  - 3D Fighter
+  - Cartoony
+  - 3D
+  - Exploration
+  - Third Person
+  - Cyberpunk
+  - Action
 game-genre:
   - Role-playing (RPG)
   - Indie

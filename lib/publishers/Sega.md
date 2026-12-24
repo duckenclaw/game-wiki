@@ -11,6 +11,10 @@ games:
   - "[[Persona-3-Reload]]"
   - "[[Persona-4-Revival]]"
   - "[[Stranger-Than-Heaven]]"
+  - "[[Vanquish]]"
+  - "[[Yakuza-6-The-Song-of-Life]]"
+  - "[[Yakuza-0]]"
+  - "[[Shin-Megami-Tensei-III-Nocturne-HD-Remaster]]"
 studios:
   - "[[Gearbox-Software]]"
   - "[[Rebellion-Developments]]"
@@ -21,5 +25,6 @@ studios:
   - "[[Atlus]]"
   - "[[Studio-Zero]]"
   - "[[Ryu-Ga-Gotoku-Studio]]"
+  - "[[Sega-Games]]"
 ---
 # Overview

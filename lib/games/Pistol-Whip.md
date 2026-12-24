@@ -3,6 +3,28 @@ class: game
 title: Pistol Whip
 igdb-id: 119341
 cover: coa0pc
+steam-id: 1079800
+steam-tags:
+  - VR
+  - Action
+  - Rhythm
+  - Shooter
+  - Arcade
+  - On-Rails Shooter
+  - Level Editor
+  - FPS
+  - Music
+  - Bullet Hell
+  - Bullet Time
+  - First-Person
+  - Assassins
+  - Singleplayer
+  - Soundtrack
+  - Colorful
+  - Gun Customization
+  - Cyberpunk
+  - Post-apocalyptic
+  - Futuristic
 game-genre:
   - Shooter
   - Music

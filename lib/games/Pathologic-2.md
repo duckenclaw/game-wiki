@@ -3,6 +3,28 @@ class: game
 title: Pathologic 2
 igdb-id: 55322
 cover: co1ndy
+steam-id: 505230
+steam-tags:
+  - Story Rich
+  - Atmospheric
+  - Choices Matter
+  - Difficult
+  - RPG
+  - Survival
+  - Immersive Sim
+  - Psychological Horror
+  - Detective
+  - Singleplayer
+  - Surreal
+  - Survival Horror
+  - Open World
+  - "Dystopian "
+  - Dark
+  - Indie
+  - Adventure
+  - First-Person
+  - CRPG
+  - Isometric
 game-genre:
   - Role-playing (RPG)
   - Adventure

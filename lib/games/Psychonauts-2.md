@@ -3,6 +3,28 @@ class: game
 title: Psychonauts 2
 igdb-id: 14741
 cover: cob7mx
+steam-id: 607080
+steam-tags:
+  - 3D Platformer
+  - Story Rich
+  - Singleplayer
+  - Comedy
+  - Psychological
+  - Adventure
+  - Funny
+  - Psychedelic
+  - Platformer
+  - Cartoony
+  - Colorful
+  - Action
+  - Surreal
+  - Sequel
+  - Third Person
+  - Action-Adventure
+  - Great Soundtrack
+  - Controller
+  - LGBTQ+
+  - Arcade
 game-genre:
   - Platform
   - Adventure

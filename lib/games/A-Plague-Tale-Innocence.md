@@ -3,6 +3,28 @@ class: game
 title: "A Plague Tale: Innocence"
 igdb-id: 27316
 cover: co1lat
+steam-id: 752590
+steam-tags:
+  - Story Rich
+  - Adventure
+  - Stealth
+  - Female Protagonist
+  - Medieval
+  - Atmospheric
+  - Singleplayer
+  - Third Person
+  - Action
+  - Dark
+  - Horror
+  - Historical
+  - Great Soundtrack
+  - Emotional
+  - Violent
+  - Survival
+  - Puzzle
+  - Dark Fantasy
+  - Post-apocalyptic
+  - Walking Simulator
 game-genre:
   - Adventure
 game-modes:

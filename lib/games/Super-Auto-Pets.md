@@ -3,6 +3,28 @@ class: game
 title: Super Auto Pets
 igdb-id: 146641
 cover: co67qm
+steam-id: 1714040
+steam-tags:
+  - Auto Battler
+  - Free to Play
+  - Strategy
+  - Multiplayer
+  - Cute
+  - PvP
+  - Asynchronous Multiplayer
+  - 2D
+  - Casual
+  - Card Battler
+  - Colorful
+  - Family Friendly
+  - Card Game
+  - Minimalist
+  - Combat
+  - Roguelike
+  - Dogs
+  - Turn-Based
+  - Horses
+  - Deckbuilding
 game-genre:
   - Fighting
   - Strategy

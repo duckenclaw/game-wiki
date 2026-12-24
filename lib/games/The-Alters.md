@@ -3,6 +3,28 @@ class: game
 title: The Alters
 igdb-id: 204634
 cover: coaaju
+steam-id: 1601570
+steam-tags:
+  - Survival
+  - Base Building
+  - Management
+  - Sci-fi
+  - Exploration
+  - Strategy
+  - Action-Adventure
+  - Resource Management
+  - Singleplayer
+  - Crafting
+  - Adventure
+  - Space
+  - Third Person
+  - Action
+  - Science
+  - Story Rich
+  - Time Management
+  - Psychological
+  - 3D
+  - Futuristic
 game-genre:
   - Simulator
   - Adventure

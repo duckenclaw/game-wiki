@@ -3,6 +3,28 @@ class: game
 title: Darksiders
 igdb-id: 1270
 cover: co29t0
+steam-id: 50620
+steam-tags:
+  - Action
+  - Adventure
+  - Hack and Slash
+  - Third Person
+  - Singleplayer
+  - Post-apocalyptic
+  - Fantasy
+  - Controller
+  - Action RPG
+  - Action-Adventure
+  - Puzzle
+  - Open World
+  - Gore
+  - RPG
+  - Spectacle fighter
+  - 3D Platformer
+  - Beat 'em up
+  - Metroidvania
+  - Character Action Game
+  - Platformer
 game-genre:
   - Point-and-click
   - Puzzle

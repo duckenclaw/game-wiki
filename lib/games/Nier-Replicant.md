@@ -3,6 +3,28 @@ class: game
 title: Nier Replicant
 igdb-id: 80468
 cover: coayqc
+steam-id: 1113560
+steam-tags:
+  - Great Soundtrack
+  - Story Rich
+  - Action
+  - RPG
+  - JRPG
+  - Adventure
+  - Hack and Slash
+  - Singleplayer
+  - Post-apocalyptic
+  - Atmospheric
+  - Anime
+  - Dark Fantasy
+  - Nudity
+  - Bullet Hell
+  - Action RPG
+  - Violent
+  - Magic
+  - Character Action Game
+  - Dark Humor
+  - Female Protagonist
 game-genre:
   - Role-playing (RPG)
   - Hack and slash/Beat 'em up

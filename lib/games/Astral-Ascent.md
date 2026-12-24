@@ -3,6 +3,28 @@ class: game
 title: Astral Ascent
 igdb-id: 180876
 cover: cod20z
+steam-id: 1280930
+steam-tags:
+  - Action Roguelike
+  - Roguelite
+  - Hack and Slash
+  - Indie
+  - Atmospheric
+  - Replay Value
+  - Difficult
+  - Anime
+  - Story Rich
+  - Hand-drawn
+  - Roguelike
+  - Magic
+  - Pixel Graphics
+  - Perma Death
+  - Action
+  - Co-op
+  - Fantasy
+  - Platformer
+  - Singleplayer
+  - Local Co-Op
 game-genre:
   - Platform
   - Adventure

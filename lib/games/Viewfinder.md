@@ -3,6 +3,28 @@ class: game
 title: Viewfinder
 igdb-id: 142549
 cover: coaev1
+steam-id: 1382070
+steam-tags:
+  - Puzzle Platformer
+  - First-Person
+  - Puzzle
+  - Singleplayer
+  - Abstract
+  - Surreal
+  - Psychological
+  - Adventure
+  - Physics
+  - Atmospheric
+  - Dark Humor
+  - Action-Adventure
+  - Exploration
+  - 3D Platformer
+  - Colorful
+  - Story Rich
+  - Platformer
+  - Stylized
+  - Retro
+  - Experimental
 game-genre:
   - Platform
   - Puzzle

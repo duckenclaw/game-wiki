@@ -2,6 +2,28 @@
 class: game
 title: Dragon Age II
 cover: co2mw1
+steam-id: 1238040
+steam-tags:
+  - RPG
+  - Fantasy
+  - Adventure
+  - Action
+  - Singleplayer
+  - Character Customization
+  - Combat
+  - Choices Matter
+  - Third Person
+  - Action RPG
+  - Story Rich
+  - Sexual Content
+  - Tactical RPG
+  - Romance
+  - Violent
+  - Gore
+  - Dark Fantasy
+  - Open World
+  - Female Protagonist
+  - Party-Based RPG
 igdb-id: 78
 game-genre:
   - Role-playing (RPG)

@@ -3,6 +3,28 @@ class: game
 title: Persona 4
 igdb-id: 9600
 cover: co1u07
+steam-id: 1113000
+steam-tags:
+  - JRPG
+  - Great Soundtrack
+  - Story Rich
+  - Anime
+  - Turn-Based Combat
+  - RPG
+  - Singleplayer
+  - Party-Based RPG
+  - Mystery
+  - Emotional
+  - Multiple Endings
+  - Turn-Based Strategy
+  - Detective
+  - Dating Sim
+  - Colorful
+  - Adventure
+  - Strategy
+  - Visual Novel
+  - Violent
+  - Turn-Based
 game-genre:
   - Role-playing (RPG)
   - Visual Novel

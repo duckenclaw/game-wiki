@@ -3,6 +3,28 @@ class: game
 title: Neva
 igdb-id: 250621
 cover: co8x5c
+steam-id: 2420660
+steam-tags:
+  - Adventure
+  - Atmospheric
+  - Platformer
+  - Indie
+  - Beautiful
+  - Emotional
+  - Puzzle
+  - Female Protagonist
+  - Colorful
+  - 2D Platformer
+  - Nature
+  - 2D
+  - Relaxing
+  - Puzzle Platformer
+  - Walking Simulator
+  - Singleplayer
+  - Great Soundtrack
+  - Action
+  - Anime
+  - Hand-drawn
 game-genre:
   - Platform
   - Puzzle

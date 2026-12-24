@@ -3,6 +3,28 @@ class: game
 title: "Dragon Age: Origins"
 igdb-id: 76
 cover: co2mvs
+steam-id: 17450
+steam-tags:
+  - RPG
+  - Fantasy
+  - Story Rich
+  - Singleplayer
+  - Multiple Endings
+  - Choices Matter
+  - Adventure
+  - Character Customization
+  - Real-Time with Pause
+  - Atmospheric
+  - Dark Fantasy
+  - Party-Based RPG
+  - Tactical
+  - Romance
+  - Open World
+  - Dragons
+  - Third Person
+  - Action
+  - Female Protagonist
+  - Loot
 game-genre:
   - Role-playing (RPG)
 game-modes:

@@ -3,6 +3,28 @@ class: game
 title: "Borderlands: The Pre-Sequel"
 igdb-id: 6032
 cover: co20tq
+steam-id: 261640
+steam-tags:
+  - Co-op
+  - FPS
+  - Action
+  - Loot
+  - Comedy
+  - Open World
+  - RPG
+  - Multiplayer
+  - Shooter
+  - Online Co-Op
+  - Funny
+  - First-Person
+  - Space
+  - Adventure
+  - Sci-fi
+  - Action RPG
+  - Singleplayer
+  - Looter Shooter
+  - Memes
+  - Atmospheric
 game-genre:
   - Shooter
   - Role-playing (RPG)

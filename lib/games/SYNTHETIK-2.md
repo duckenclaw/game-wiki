@@ -3,6 +3,28 @@ class: game
 title: Synthetik 2
 igdb-id: 158796
 cover: co42tu
+steam-id: 1471410
+steam-tags:
+  - Roguelite
+  - Top-Down Shooter
+  - Action Roguelike
+  - Twin Stick Shooter
+  - Moddable
+  - Top-Down
+  - Shooter
+  - Perma Death
+  - Character Customization
+  - Roguelike
+  - Gun Customization
+  - PvE
+  - Action
+  - Colorful
+  - Sci-fi
+  - Tactical
+  - Class-Based
+  - Controller
+  - 3D
+  - Tutorial
 game-genre:
   - Shooter
   - Indie

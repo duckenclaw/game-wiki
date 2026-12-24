@@ -3,6 +3,28 @@ class: game
 title: "Elite: Dangerous"
 igdb-id: 2955
 cover: co8jkn
+steam-id: 359320
+steam-tags:
+  - Space Sim
+  - Space
+  - Open World
+  - Exploration
+  - Sci-fi
+  - Simulation
+  - Massively Multiplayer
+  - Multiplayer
+  - VR
+  - First-Person
+  - Action
+  - Sandbox
+  - Adventure
+  - Online Co-Op
+  - Singleplayer
+  - Trading
+  - RPG
+  - Difficult
+  - Strategy
+  - TrackIR
 game-genre:
   - Shooter
   - Role-playing (RPG)

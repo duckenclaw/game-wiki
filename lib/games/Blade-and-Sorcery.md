@@ -3,6 +3,28 @@ class: game
 title: Blade & Sorcery
 igdb-id: 111474
 cover: co8zqy
+steam-id: 629730
+steam-tags:
+  - VR
+  - Swordplay
+  - Moddable
+  - Gore
+  - Sandbox
+  - Magic
+  - Action
+  - Violent
+  - Physics
+  - Medieval
+  - Fighting
+  - Simulation
+  - First-Person
+  - Fantasy
+  - Singleplayer
+  - Adventure
+  - RPG
+  - Indie
+  - Early Access
+  - Multiplayer
 game-genre:
   - Fighting
   - Role-playing (RPG)

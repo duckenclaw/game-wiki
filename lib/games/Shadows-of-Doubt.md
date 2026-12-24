@@ -3,6 +3,28 @@ class: game
 title: Shadows of Doubt
 igdb-id: 119273
 cover: co5bat
+steam-id: 986130
+steam-tags:
+  - Detective
+  - Immersive Sim
+  - Sandbox
+  - Noir
+  - Voxel
+  - Procedural Generation
+  - Stealth
+  - Open World
+  - First-Person
+  - Singleplayer
+  - Puzzle
+  - Cyberpunk
+  - Adventure
+  - RPG
+  - Indie
+  - Action
+  - Pixel Graphics
+  - Action RPG
+  - Atmospheric
+  - Hacking
 game-genre:
   - Role-playing (RPG)
   - Simulator

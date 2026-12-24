@@ -3,6 +3,28 @@ class: game
 title: BioShock Infinite
 igdb-id: 538
 cover: co2n12
+steam-id: 8870
+steam-tags:
+  - Action
+  - First-Person
+  - Shooter
+  - FPS
+  - Story Rich
+  - Singleplayer
+  - Adventure
+  - Atmospheric
+  - RPG
+  - Fantasy
+  - Sci-fi
+  - Gore
+  - Alternate History
+  - Steampunk
+  - "Dystopian "
+  - Immersive
+  - Time Travel
+  - Linear
+  - Combat
+  - Dark
 game-genre:
   - Shooter
   - Adventure

@@ -2,6 +2,28 @@
 class: game
 title: The Banner Saga 2
 cover: co27ai
+steam-id: 281640
+steam-tags:
+  - RPG
+  - Story Rich
+  - Strategy
+  - Turn-Based Strategy
+  - Indie
+  - Choices Matter
+  - Atmospheric
+  - Turn-Based
+  - Fantasy
+  - Singleplayer
+  - Tactical
+  - Great Soundtrack
+  - Adventure
+  - Hand-drawn
+  - Vikings
+  - Tactical RPG
+  - Turn-Based Tactics
+  - Turn-Based Combat
+  - Medieval
+  - Dark Fantasy
 igdb-id: 8288
 game-genre:
   - Role-playing (RPG)

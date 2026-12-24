@@ -3,6 +3,28 @@ class: game
 title: Satisfactory
 igdb-id: 90558
 cover: co8tfy
+steam-id: 526870
+steam-tags:
+  - Base Building
+  - Automation
+  - Open World
+  - Crafting
+  - Multiplayer
+  - Co-op
+  - Building
+  - Resource Management
+  - Sandbox
+  - Exploration
+  - Open World Survival Craft
+  - Adventure
+  - Survival
+  - First-Person
+  - Simulation
+  - Strategy
+  - Sci-fi
+  - Singleplayer
+  - Indie
+  - Early Access
 game-genre:
   - Simulator
   - Strategy

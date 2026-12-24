@@ -3,6 +3,28 @@ class: game
 title: Milk Inside a Bag of Milk Inside a Bag of Milk
 igdb-id: 139295
 cover: co66n4
+steam-id: 1392820
+steam-tags:
+  - Visual Novel
+  - Psychological Horror
+  - Horror
+  - Experimental
+  - Psychological
+  - Abstract
+  - Interactive Fiction
+  - Text-Based
+  - Adventure
+  - Anime
+  - Philosophical
+  - Retro
+  - Emotional
+  - Pixel Graphics
+  - Indie
+  - Story Rich
+  - Singleplayer
+  - Surreal
+  - Perma Death
+  - Short
 game-genre:
   - Adventure
   - Indie

@@ -1,6 +1,30 @@
 ---
 class: game
-title: Warhammer Mechanicus 2
+title: "Warhammer 40,000: Mechanicus II"
+igdb-id: 302176
+cover: co9rsp
+steam-id: 2532480
+steam-tags:
+  - Strategy
+  - Action
+  - Turn-Based Tactics
+  - RPG
+  - Turn-Based Strategy
+  - Tactical
+  - Futuristic
+  - Turn-Based
+  - Turn-Based Combat
+  - Sci-fi
+  - Tactical RPG
+  - Singleplayer
+  - Difficult
+  - Character Customization
+  - Choices Matter
+  - Strategy RPG
+  - Dark Fantasy
+  - War
+  - Story Rich
+  - Robots
 game-genre:
   - Role-playing (RPG)
   - Strategy
@@ -8,15 +32,29 @@ game-genre:
 game-modes:
   - Single player
 game-genre-tags:
+  - dark fantasy
+  - futuristic
+  - steam achievements
+  - xbox controller support for pc
+  - steam cloud
+  - tactical turn-based combat
+  - controller support
+  - steam families
+game-themes:
+  - Action
+  - Science fiction
 player-perspective:
   - Bird view / Isometric
-engine: 
+engine: Unity
 developer:
   - "[[Bulwark-Studios]]"
 publisher:
   - "[[Kasedo-Games]]"
 director:
-release: YYYY-MM-DD
+release: 2026-05-21
+release-precision: day
+release-human: "May 21, 2026"
+approximate-time: 
 ---
 
 # Gameplay

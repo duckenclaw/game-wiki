@@ -3,6 +3,28 @@ class: game
 title: Risk of Rain 2
 igdb-id: 28512
 cover: coaavb
+steam-id: 632360
+steam-tags:
+  - Third-Person Shooter
+  - Action Roguelike
+  - Multiplayer
+  - Co-op
+  - Roguelike
+  - Roguelite
+  - Action
+  - Looter Shooter
+  - Loot
+  - Online Co-Op
+  - Shooter
+  - Great Soundtrack
+  - Difficult
+  - Indie
+  - Third Person
+  - Survival
+  - Singleplayer
+  - Soundtrack
+  - Early Access
+  - Bullet Hell
 game-genre:
   - Shooter
   - Adventure

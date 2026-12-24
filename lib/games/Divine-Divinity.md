@@ -3,6 +3,28 @@ class: game
 title: Divine Divinity
 igdb-id: 671
 cover: co26ey
+steam-id: 214170
+steam-tags:
+  - RPG
+  - Fantasy
+  - Isometric
+  - Classic
+  - Action RPG
+  - Singleplayer
+  - Open World
+  - Real-Time with Pause
+  - Hack and Slash
+  - CRPG
+  - Exploration
+  - Adventure
+  - 2D
+  - Action
+  - Atmospheric
+  - Story Rich
+  - Great Soundtrack
+  - Funny
+  - Female Protagonist
+  - Character Customization
 game-genre:
   - Role-playing (RPG)
 game-modes:

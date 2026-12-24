@@ -3,6 +3,28 @@ class: game
 title: Vampyr
 igdb-id: 8729
 cover: co8lrg
+steam-id: 427290
+steam-tags:
+  - Vampires
+  - RPG
+  - Choices Matter
+  - Story Rich
+  - Open World
+  - Singleplayer
+  - Action
+  - Atmospheric
+  - Third Person
+  - Dark Fantasy
+  - Horror
+  - Violent
+  - Dark
+  - Gore
+  - Souls-like
+  - Action RPG
+  - Adventure
+  - Sexual Content
+  - Action-Adventure
+  - Stealth
 game-genre:
   - Role-playing (RPG)
   - Adventure

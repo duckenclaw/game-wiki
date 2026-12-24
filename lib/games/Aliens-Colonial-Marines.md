@@ -3,6 +3,28 @@ class: game
 title: "Aliens: Colonial Marines"
 igdb-id: 1021
 cover: co2sj6
+steam-id: 49540
+steam-tags:
+  - Action
+  - FPS
+  - Aliens
+  - Co-op
+  - Sci-fi
+  - Shooter
+  - Multiplayer
+  - Horror
+  - Space
+  - Online Co-Op
+  - Singleplayer
+  - First-Person
+  - Survival
+  - Atmospheric
+  - Gore
+  - Futuristic
+  - Female Protagonist
+  - Character Customization
+  - Adventure
+  - Great Soundtrack
 game-genre:
   - Shooter
 game-modes:

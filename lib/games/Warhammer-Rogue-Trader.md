@@ -2,6 +2,28 @@
 class: game
 title: "Warhammer 40,000: Rogue Trader"
 cover: co9eew
+steam-id: 2186680
+steam-tags:
+  - RPG
+  - Choices Matter
+  - CRPG
+  - Character Customization
+  - Turn-Based Strategy
+  - Turn-Based Combat
+  - Strategy
+  - Tactical RPG
+  - Adventure
+  - Co-op
+  - Atmospheric
+  - Space
+  - Dark Fantasy
+  - Fantasy
+  - War
+  - Story Rich
+  - Romance
+  - Multiplayer
+  - Sci-fi
+  - Isometric
 igdb-id: 203259
 game-genre:
   - Role-playing (RPG)

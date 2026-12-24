@@ -3,6 +3,28 @@ class: game
 title: Hollow Knight
 igdb-id: 14593
 cover: cobfzp
+steam-id: 367520
+steam-tags:
+  - Metroidvania
+  - Platformer
+  - Souls-like
+  - Difficult
+  - Great Soundtrack
+  - Indie
+  - 2D
+  - Singleplayer
+  - Exploration
+  - Atmospheric
+  - Adventure
+  - Story Rich
+  - Hand-drawn
+  - Multiple Endings
+  - Action
+  - Dark Fantasy
+  - Open World
+  - Cute
+  - Controller
+  - Side Scroller
 game-genre:
   - Platform
   - Adventure

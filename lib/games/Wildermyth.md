@@ -3,6 +3,28 @@ class: game
 title: Wildermyth
 igdb-id: 83504
 cover: co87w9
+steam-id: 763890
+steam-tags:
+  - Party-Based RPG
+  - Character Customization
+  - Choices Matter
+  - Turn-Based Tactics
+  - Story Rich
+  - Procedural Generation
+  - Tactical RPG
+  - Fantasy
+  - Turn-Based Strategy
+  - Roguelite
+  - RPG
+  - Hand-drawn
+  - Turn-Based
+  - Emotional
+  - Moddable
+  - Comic Book
+  - Indie
+  - Strategy
+  - Singleplayer
+  - 2.5D
 game-genre:
   - Role-playing (RPG)
   - Strategy

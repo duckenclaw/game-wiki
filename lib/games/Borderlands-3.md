@@ -3,6 +3,28 @@ class: game
 title: Borderlands 3
 igdb-id: 19164
 cover: co20r3
+steam-id: 397540
+steam-tags:
+  - RPG
+  - Looter Shooter
+  - Multiplayer
+  - FPS
+  - Online Co-Op
+  - Loot
+  - Open World
+  - Co-op
+  - Action
+  - Shooter
+  - Singleplayer
+  - Co-op Campaign
+  - Gore
+  - First-Person
+  - Violent
+  - Nudity
+  - Adventure
+  - Comedy
+  - Great Soundtrack
+  - Epic
 game-genre:
   - Shooter
   - Role-playing (RPG)

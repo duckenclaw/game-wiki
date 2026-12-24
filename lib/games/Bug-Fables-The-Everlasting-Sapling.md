@@ -3,6 +3,28 @@ class: game
 title: "Bug Fables: The Everlasting Sapling"
 igdb-id: 119190
 cover: co6r8x
+steam-id: 1082710
+steam-tags:
+  - Party-Based RPG
+  - Exploration
+  - Turn-Based
+  - RPG
+  - JRPG
+  - 2.5D
+  - Cute
+  - Funny
+  - Story Rich
+  - Turn-Based Combat
+  - Character Customization
+  - Team-Based
+  - Colorful
+  - Anime
+  - Fantasy
+  - Family Friendly
+  - Comedy
+  - Singleplayer
+  - Indie
+  - Crafting
 game-genre:
   - Role-playing (RPG)
   - Turn-based strategy (TBS)

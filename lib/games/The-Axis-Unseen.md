@@ -3,6 +3,28 @@ class: game
 title: The Axis Unseen
 igdb-id: 217404
 cover: co8owc
+steam-id: 1807810
+steam-tags:
+  - Horror
+  - Action
+  - Action-Adventure
+  - Archery
+  - Shooter
+  - Mythology
+  - Hunting
+  - Singleplayer
+  - Stealth
+  - Open World
+  - RPG
+  - First-Person
+  - Simulation
+  - Atmospheric
+  - Indie
+  - Exploration
+  - FPS
+  - Dark
+  - Souls-like
+  - Immersive Sim
 game-genre:
   - Simulator
   - Adventure

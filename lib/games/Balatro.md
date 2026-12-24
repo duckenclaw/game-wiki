@@ -3,6 +3,28 @@ class: game
 title: Balatro
 igdb-id: 251833
 cover: co9f4g
+steam-id: 2379780
+steam-tags:
+  - Card Game
+  - Roguelike
+  - Roguelike Deckbuilder
+  - Deckbuilding
+  - Singleplayer
+  - Pixel Graphics
+  - Strategy
+  - Replay Value
+  - Roguelite
+  - Indie
+  - Turn-Based
+  - Casual
+  - Card Battler
+  - Difficult
+  - 2D
+  - Choices Matter
+  - Relaxing
+  - Turn-Based Strategy
+  - Arcade
+  - Gambling
 game-genre:
   - Strategy
   - Turn-based strategy (TBS)

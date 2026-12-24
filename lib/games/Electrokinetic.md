@@ -3,6 +3,28 @@ class: game
 title: Electrokinetic
 igdb-id: 228286
 cover: co5utp
+steam-id: 2166730
+steam-tags:
+  - 3D Platformer
+  - Action
+  - Action Roguelike
+  - Collectathon
+  - Platformer
+  - Exploration
+  - Singleplayer
+  - Hack and Slash
+  - Roguelite
+  - Female Protagonist
+  - Stylized
+  - Procedural Generation
+  - Third Person
+  - Character Customization
+  - Abstract
+  - Cartoony
+  - 3D
+  - Controller
+  - Sci-fi
+  - Combat
 game-genre:
   - Platform
   - Hack and slash/Beat 'em up

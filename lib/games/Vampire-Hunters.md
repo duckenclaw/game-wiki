@@ -3,6 +3,28 @@ class: game
 title: Vampire Hunters
 igdb-id: 244759
 cover: co6wz9
+steam-id: 2206270
+steam-tags:
+  - Bullet Heaven
+  - Action Roguelike
+  - FPS
+  - Roguelite
+  - Bullet Hell
+  - Boomer Shooter
+  - Survival
+  - Roguelike
+  - Score Attack
+  - Arena Shooter
+  - Shooter
+  - Old School
+  - Indie
+  - Looter Shooter
+  - Action
+  - Retro
+  - Early Access
+  - First-Person
+  - Singleplayer
+  - RPG
 game-genre:
   - Shooter
   - Indie

@@ -3,6 +3,28 @@ class: game
 title: "Detroit: Become Human"
 igdb-id: 14362
 cover: cocot9
+steam-id: 1222140
+steam-tags:
+  - Choices Matter
+  - Story Rich
+  - Multiple Endings
+  - Cinematic
+  - Singleplayer
+  - Emotional
+  - Robots
+  - Futuristic
+  - Sci-fi
+  - Adventure
+  - Beautiful
+  - Atmospheric
+  - Great Soundtrack
+  - Third Person
+  - Replay Value
+  - Dynamic Narration
+  - Cyberpunk
+  - Violent
+  - Female Protagonist
+  - Horror
 game-genre:
   - Adventure
 game-modes:

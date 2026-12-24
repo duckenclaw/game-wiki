@@ -3,6 +3,28 @@ class: game
 title: Cultist Simulator
 igdb-id: 26878
 cover: co288g
+steam-id: 718670
+steam-tags:
+  - Card Game
+  - Lore-Rich
+  - Lovecraftian
+  - Roguelike
+  - Simulation
+  - Management
+  - Board Game
+  - RPG
+  - Resource Management
+  - Tabletop
+  - Roguelite
+  - Strategy
+  - Psychological Horror
+  - Moddable
+  - Crafting
+  - Story Rich
+  - Choose Your Own Adventure
+  - Choices Matter
+  - Magic
+  - Difficult
 game-genre:
   - Role-playing (RPG)
   - Simulator

@@ -3,6 +3,28 @@ class: game
 title: Spore
 igdb-id: 1876
 cover: co2ac9
+steam-id: 17390
+steam-tags:
+  - God Game
+  - Open World
+  - Sandbox
+  - Colony Sim
+  - Simulation
+  - Exploration
+  - Space
+  - Casual
+  - Science
+  - Cute
+  - Funny
+  - Aliens
+  - Sci-fi
+  - Adventure
+  - Cartoony
+  - Colorful
+  - Family Friendly
+  - Resource Management
+  - Comedy
+  - Cartoon
 game-genre:
 game-modes:
 game-genre-tags:

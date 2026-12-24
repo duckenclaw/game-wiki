@@ -3,6 +3,28 @@ class: game
 title: "Pathfinder: Kingmaker"
 igdb-id: 36929
 cover: co29gf
+steam-id: 640820
+steam-tags:
+  - RPG
+  - Party-Based RPG
+  - Fantasy
+  - CRPG
+  - Isometric
+  - Character Customization
+  - Choices Matter
+  - Strategy RPG
+  - Story Rich
+  - Singleplayer
+  - Real-Time with Pause
+  - Adventure
+  - Strategy
+  - Turn-Based
+  - Medieval
+  - Sexual Content
+  - Open World
+  - Turn-Based Strategy
+  - Female Protagonist
+  - Nudity
 game-genre:
   - Role-playing (RPG)
   - Tactical

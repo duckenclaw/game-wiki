@@ -3,6 +3,28 @@ class: game
 title: Atomic Heart
 igdb-id: 76747
 cover: co68ag
+steam-id: 668580
+steam-tags:
+  - Adventure
+  - Sexual Content
+  - FPS
+  - Action
+  - Open World
+  - Singleplayer
+  - Action-Adventure
+  - Horror
+  - Shooter
+  - Sci-fi
+  - Puzzle
+  - First-Person
+  - Alternate History
+  - Cyberpunk
+  - RPG
+  - Mystery
+  - Robots
+  - Atmospheric
+  - Exploration
+  - Gore
 game-genre:
   - Shooter
   - Role-playing (RPG)

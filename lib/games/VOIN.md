@@ -3,6 +3,28 @@ class: game
 title: Voin
 igdb-id: 266585
 cover: co7uj1
+steam-id: 2464530
+steam-tags:
+  - Action
+  - Hack and Slash
+  - Action Roguelike
+  - RPG
+  - Souls-like
+  - Action RPG
+  - First-Person
+  - Action-Adventure
+  - Dark Fantasy
+  - Roguelike
+  - Open World
+  - Roguelite
+  - Stylized
+  - Gothic
+  - Medieval
+  - Singleplayer
+  - Indie
+  - Retro
+  - Gore
+  - Extraction Shooter
 game-genre:
   - Role-playing (RPG)
   - Hack and slash/Beat 'em up

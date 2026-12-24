@@ -3,6 +3,28 @@ class: game
 title: Mass Effect 2
 igdb-id: 74
 cover: co20ac
+steam-id: [24980, 2362420]
+steam-tags:
+  - RPG
+  - Sci-fi
+  - Story Rich
+  - Third-Person Shooter
+  - Action
+  - Space
+  - Singleplayer
+  - Great Soundtrack
+  - Choices Matter
+  - Adventure
+  - Cinematic
+  - Romance
+  - Third Person
+  - Character Customization
+  - Shooter
+  - Atmospheric
+  - Female Protagonist
+  - Action RPG
+  - Real-Time with Pause
+  - Classic
 game-genre:
   - Shooter
   - Role-playing (RPG)

@@ -3,6 +3,28 @@ class: game
 title: Consortium VR
 igdb-id: 235940
 cover: co646c
+steam-id: 1428880
+steam-tags:
+  - Mystery
+  - Simulation
+  - Cyberpunk
+  - RPG
+  - Immersive Sim
+  - Adventure
+  - Combat
+  - VR
+  - Sci-fi
+  - Voice Control
+  - Dialogue Heavy
+  - First-Person
+  - Singleplayer
+  - Shooter
+  - Philosophical
+  - Lore-Rich
+  - Thriller
+  - Nonlinear
+  - Story Rich
+  - Investigation
 game-genre:
   - Role-playing (RPG)
   - Adventure

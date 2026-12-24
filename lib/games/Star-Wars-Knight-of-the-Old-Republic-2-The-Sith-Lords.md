@@ -2,6 +2,28 @@
 class: game
 title: "Star Wars: Knights of the Old Republic II - The Sith Lords"
 cover: co1qrj
+steam-id: 208580
+steam-tags:
+  - RPG
+  - Story Rich
+  - Sci-fi
+  - Singleplayer
+  - Classic
+  - Choices Matter
+  - Real-Time with Pause
+  - Party-Based RPG
+  - Adventure
+  - Character Customization
+  - Moddable
+  - Multiple Endings
+  - Third Person
+  - Space
+  - Atmospheric
+  - Female Protagonist
+  - Action
+  - Turn-Based Combat
+  - Turn-Based
+  - Great Soundtrack
 igdb-id: 118
 game-genre:
   - Role-playing (RPG)

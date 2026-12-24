@@ -3,6 +3,28 @@ class: game
 title: Elden Ring
 igdb-id: 119133
 cover: co4jni
+steam-id: 1245620
+steam-tags:
+  - Souls-like
+  - Open World
+  - Dark Fantasy
+  - RPG
+  - Difficult
+  - Action RPG
+  - Multiplayer
+  - Third Person
+  - Fantasy
+  - Singleplayer
+  - Online Co-Op
+  - Action
+  - Co-op
+  - Atmospheric
+  - Great Soundtrack
+  - PvP
+  - Violent
+  - 3D
+  - Character Customization
+  - Family Friendly
 game-genre:
   - Role-playing (RPG)
   - Adventure

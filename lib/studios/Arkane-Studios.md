@@ -8,6 +8,7 @@ games:
   - "[[Deathloop]]"
   - "[[Arx-Fatalis]]"
   - "[[Dishonored]]"
+  - "[[Dark-Messiah-of-Might-and-Magic]]"
 studios:
 ---
 # Overview

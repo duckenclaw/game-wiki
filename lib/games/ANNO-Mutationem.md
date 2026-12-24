@@ -3,6 +3,28 @@ class: game
 title: "Anno: Mutationem"
 igdb-id: 106980
 cover: co6vn1
+steam-id: 1368030
+steam-tags:
+  - RPG
+  - Cyberpunk
+  - Pixel Graphics
+  - Female Protagonist
+  - 2.5D
+  - Story Rich
+  - Anime
+  - Action-Adventure
+  - Indie
+  - Action
+  - Adventure
+  - Singleplayer
+  - 2D Platformer
+  - Stylized
+  - Action RPG
+  - Exploration
+  - Futuristic
+  - Lore-Rich
+  - Sci-fi
+  - Spectacle fighter
 game-genre:
   - Role-playing (RPG)
   - Hack and slash/Beat 'em up

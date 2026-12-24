@@ -2,6 +2,28 @@
 class: game
 title: The Banner Saga 3
 cover: co1rcv
+steam-id: 485460
+steam-tags:
+  - Strategy
+  - RPG
+  - Turn-Based Tactics
+  - Story Rich
+  - Indie
+  - Turn-Based Strategy
+  - Turn-Based Combat
+  - Tactical RPG
+  - Choices Matter
+  - Turn-Based
+  - Tactical
+  - Singleplayer
+  - Fantasy
+  - Vikings
+  - Hand-drawn
+  - Great Soundtrack
+  - Atmospheric
+  - Adventure
+  - Isometric
+  - Mythology
 igdb-id: 26940
 game-genre:
   - Role-playing (RPG)

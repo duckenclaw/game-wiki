@@ -3,6 +3,28 @@ class: game
 title: Castle Crashers
 igdb-id: 3153
 cover: coaskv
+steam-id: 204360
+steam-tags:
+  - 2D
+  - Online Co-Op
+  - Co-op
+  - Beat 'em up
+  - Hack and Slash
+  - Funny
+  - Adventure
+  - 4 Player Local
+  - Local Co-Op
+  - Multiplayer
+  - Local Multiplayer
+  - Action
+  - Singleplayer
+  - Medieval
+  - Cartoony
+  - Cute
+  - Comedy
+  - Arcade
+  - RPG
+  - Indie
 game-genre:
   - Role-playing (RPG)
   - Hack and slash/Beat 'em up

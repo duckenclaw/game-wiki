@@ -3,6 +3,28 @@ class: game
 title: Deep Rock Galactic
 igdb-id: 27134
 cover: coaat4
+steam-id: 548430
+steam-tags:
+  - Dwarves
+  - Co-op
+  - PvE
+  - FPS
+  - Procedural Generation
+  - Class-Based
+  - Shooter
+  - Exploration
+  - First-Person
+  - Loot
+  - Sci-fi
+  - Action
+  - Space
+  - Atmospheric
+  - Looter Shooter
+  - Combat
+  - Survival
+  - Horror
+  - Dark
+  - Action Roguelike
 game-genre:
   - Shooter
   - Adventure

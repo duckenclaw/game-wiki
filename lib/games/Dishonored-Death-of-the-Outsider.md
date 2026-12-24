@@ -3,6 +3,28 @@ class: game
 title: "Dishonored: Death of the Outsider"
 igdb-id: 37030
 cover: co5pd2
+steam-id: 614570
+steam-tags:
+  - Stealth
+  - Action
+  - First-Person
+  - Assassins
+  - Female Protagonist
+  - Singleplayer
+  - Steampunk
+  - Atmospheric
+  - Story Rich
+  - Violent
+  - Magic
+  - Immersive Sim
+  - Adventure
+  - Dark
+  - Choices Matter
+  - Gore
+  - Open World
+  - FPS
+  - Parkour
+  - Fantasy
 game-genre:
   - Puzzle
   - Role-playing (RPG)

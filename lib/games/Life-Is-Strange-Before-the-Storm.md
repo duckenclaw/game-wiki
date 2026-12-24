@@ -3,6 +3,28 @@ class: game
 title: "Life is Strange: Before the Storm"
 igdb-id: 29004
 cover: co1twj
+steam-id: 554620
+steam-tags:
+  - Story Rich
+  - Choices Matter
+  - Great Soundtrack
+  - Female Protagonist
+  - Atmospheric
+  - Singleplayer
+  - Episodic
+  - Adventure
+  - Choose Your Own Adventure
+  - Multiple Endings
+  - Third Person
+  - Mystery
+  - Action
+  - Indie
+  - LGBTQ+
+  - Walking Simulator
+  - Point & Click
+  - Psychological Horror
+  - Memes
+  - Time Travel
 game-genre:
   - Adventure
   - Indie

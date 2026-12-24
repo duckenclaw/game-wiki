@@ -16,11 +16,21 @@ games:
   - "[[Wolfenstein-The-Old-Blood]]"
   - "[[Wolfenstein-The-New-Colossus]]"
   - "[[Dishonored]]"
+  - "[[Fallout-4-VR]]"
+  - "[[The-Elder-Scrolls-Online]]"
+  - "[[Fallout-2]]"
+  - "[[The-Elder-Scrolls-V-Skyrim-VR]]"
+  - "[[Quake-Champions]]"
+  - "[[Doom-The-Dark-Ages]]"
+  - "[[Indiana-Jones-and-the-Great-Circle]]"
 studios:
   - "[[Arkane-Studios]]"
   - "[[Tango-Gameworks]]"
   - "[[Bethesda-Game-Studios]]"
   - "[[Obsidian-Entertainment]]"
   - "[[MachineGames]]"
+  - "[[ZeniMax-Online-Studios]]"
+  - "[[Black-Isle-Studios]]"
+  - "[[id-Software]]"
 ---
 # Overview

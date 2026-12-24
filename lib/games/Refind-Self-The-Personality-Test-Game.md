@@ -3,6 +3,28 @@ class: game
 title: "Refind Self: The Personality Test Game"
 igdb-id: 265960
 cover: co726c
+steam-id: 2514960
+steam-tags:
+  - Interactive Fiction
+  - Female Protagonist
+  - Visual Novel
+  - Adventure
+  - Story Rich
+  - Pixel Graphics
+  - 2D
+  - Choose Your Own Adventure
+  - Anime
+  - Emotional
+  - Choices Matter
+  - Arcade
+  - LGBTQ+
+  - Cute
+  - Funny
+  - Casual
+  - Exploration
+  - Philosophical
+  - Simulation
+  - Action
 game-genre:
   - Adventure
   - Indie

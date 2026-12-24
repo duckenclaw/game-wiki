@@ -2,6 +2,28 @@
 class: game
 title: "Mount & Blade II: Bannerlord"
 cover: coaar4
+steam-id: 261550
+steam-tags:
+  - Medieval
+  - Strategy
+  - Open World
+  - RPG
+  - War
+  - Multiplayer
+  - Sandbox
+  - Singleplayer
+  - Action
+  - Character Customization
+  - Simulation
+  - Moddable
+  - Adventure
+  - Horses
+  - Realistic
+  - Third Person
+  - Historical
+  - First-Person
+  - Great Soundtrack
+  - Early Access
 igdb-id: 9608
 game-genre:
   - Role-playing (RPG)

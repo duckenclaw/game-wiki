@@ -3,6 +3,28 @@ class: game
 title: Backpack Hero
 igdb-id: 194504
 cover: co7dfh
+steam-id: 1970580
+steam-tags:
+  - Replay Value
+  - Inventory Management
+  - Turn-Based
+  - Roguelike Deckbuilder
+  - Deckbuilding
+  - 2D
+  - Roguelike
+  - Fantasy
+  - Strategy
+  - Building
+  - Choices Matter
+  - Turn-Based Strategy
+  - Roguelite
+  - Casual
+  - Procedural Generation
+  - Singleplayer
+  - Female Protagonist
+  - Card Battler
+  - Controller
+  - Moddable
 game-genre:
   - Fighting
   - Puzzle

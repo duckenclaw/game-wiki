@@ -3,6 +3,28 @@ class: game
 title: The Binding of Isaac
 igdb-id: 2132
 cover: co1qll
+steam-id: 113200
+steam-tags:
+  - Action Roguelike
+  - Roguelike
+  - Indie
+  - Replay Value
+  - Difficult
+  - Procedural Generation
+  - Dark
+  - Action
+  - Top-Down
+  - Great Soundtrack
+  - Singleplayer
+  - Addictive
+  - Adventure
+  - Roguelite
+  - 2D
+  - Dungeon Crawler
+  - Survival
+  - RPG
+  - Perma Death
+  - Bullet Hell
 game-genre:
   - Shooter
   - Role-playing (RPG)

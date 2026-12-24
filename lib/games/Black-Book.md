@@ -3,6 +3,28 @@ class: game
 title: Black Book
 igdb-id: 121894
 cover: cocotd
+steam-id: 1138660
+steam-tags:
+  - Card Battler
+  - Turn-Based Tactics
+  - Female Protagonist
+  - Card Game
+  - Turn-Based
+  - Dungeon Crawler
+  - Mythology
+  - Roguelite
+  - RPG
+  - Strategy RPG
+  - Roguelike
+  - Choices Matter
+  - Story Rich
+  - Deckbuilding
+  - Dark Fantasy
+  - Strategy
+  - 3D
+  - Open World
+  - Fantasy
+  - Turn-Based Combat
 game-genre:
   - Role-playing (RPG)
   - Strategy

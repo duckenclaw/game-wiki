@@ -3,6 +3,28 @@ class: game
 title: "Dragon Age: Inquisition"
 igdb-id: 1887
 cover: co2mvy
+steam-id: 1222690
+steam-tags:
+  - RPG
+  - Character Customization
+  - Open World
+  - Choices Matter
+  - Fantasy
+  - Story Rich
+  - Singleplayer
+  - Sexual Content
+  - Adventure
+  - Action
+  - Dragons
+  - Third Person
+  - Multiplayer
+  - Action RPG
+  - Strategy
+  - Female Protagonist
+  - Great Soundtrack
+  - Atmospheric
+  - Combat
+  - LGBTQ+
 game-genre:
   - Role-playing (RPG)
   - Strategy

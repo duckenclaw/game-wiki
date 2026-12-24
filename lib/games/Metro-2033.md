@@ -3,6 +3,28 @@ class: game
 title: Metro 2033
 igdb-id: 495
 cover: coctol
+steam-id: 286690
+steam-tags:
+  - Post-apocalyptic
+  - FPS
+  - Atmospheric
+  - Story Rich
+  - Horror
+  - Action
+  - Singleplayer
+  - First-Person
+  - Shooter
+  - Stealth
+  - Survival Horror
+  - Based On A Novel
+  - Survival
+  - Adventure
+  - Remake
+  - Gore
+  - Classic
+  - Open World
+  - Psychological Horror
+  - Great Soundtrack
 game-genre:
   - Shooter
   - Role-playing (RPG)

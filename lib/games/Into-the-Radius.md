@@ -3,6 +3,28 @@ class: game
 title: Into the Radius
 igdb-id: 115062
 cover: co5q1l
+steam-id: 1012790
+steam-tags:
+  - VR
+  - FPS
+  - PvE
+  - Surreal
+  - Survival
+  - Horror
+  - Open World
+  - Post-apocalyptic
+  - Atmospheric
+  - Shooter
+  - Singleplayer
+  - Exploration
+  - Realistic
+  - First-Person
+  - Survival Horror
+  - Action
+  - Indie
+  - Simulation
+  - Psychological Horror
+  - Stealth
 game-genre:
   - Shooter
   - Indie

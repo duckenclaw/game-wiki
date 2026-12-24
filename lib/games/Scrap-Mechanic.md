@@ -3,6 +3,28 @@ class: game
 title: Scrap Mechanic
 igdb-id: 16611
 cover: cocxak
+steam-id: 387990
+steam-tags:
+  - Building
+  - Sandbox
+  - Survival
+  - Multiplayer
+  - Open World
+  - Physics
+  - Crafting
+  - Base Building
+  - Co-op
+  - Adventure
+  - First-Person
+  - Singleplayer
+  - Third Person
+  - Simulation
+  - Funny
+  - Action
+  - Early Access
+  - Indie
+  - Moddable
+  - Online Co-Op
 game-genre:
   - Simulator
   - Adventure

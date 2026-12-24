@@ -3,6 +3,28 @@ class: game
 title: Blacktail
 igdb-id: 152129
 cover: co5vul
+steam-id: 1532690
+steam-tags:
+  - Story Rich
+  - Archery
+  - Mythology
+  - Action-Adventure
+  - Open World
+  - Dark Fantasy
+  - Atmospheric
+  - First-Person
+  - Exploration
+  - Female Protagonist
+  - Choices Matter
+  - Dark Humor
+  - Action RPG
+  - Surreal
+  - Singleplayer
+  - Colorful
+  - Medieval
+  - Action
+  - FPS
+  - Multiple Endings
 game-genre:
   - Role-playing (RPG)
   - Adventure

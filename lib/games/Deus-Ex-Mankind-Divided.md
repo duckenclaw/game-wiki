@@ -3,6 +3,28 @@ class: game
 title: "Deus Ex: Mankind Divided"
 igdb-id: 9498
 cover: co25jt
+steam-id: 337000
+steam-tags:
+  - Cyberpunk
+  - Stealth
+  - RPG
+  - Sci-fi
+  - Story Rich
+  - Action
+  - Atmospheric
+  - Immersive Sim
+  - Singleplayer
+  - First-Person
+  - Futuristic
+  - FPS
+  - Great Soundtrack
+  - Open World
+  - Shooter
+  - Conspiracy
+  - "Dystopian "
+  - Transhumanism
+  - Adventure
+  - Third Person
 game-genre:
   - Shooter
   - Puzzle

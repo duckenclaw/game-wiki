@@ -3,6 +3,28 @@ class: game
 title: Valley Peaks
 igdb-id: 177031
 cover: co5v8w
+steam-id: 2107550
+steam-tags:
+  - Cozy
+  - Exploration
+  - Parkour
+  - Open World
+  - Platformer
+  - Cute
+  - First-Person
+  - Nature
+  - Atmospheric
+  - Colorful
+  - 3D Platformer
+  - Puzzle Platformer
+  - Funny
+  - Stylized
+  - Casual
+  - Family Friendly
+  - Adventure
+  - Singleplayer
+  - Wholesome
+  - Indie
 game-genre:
   - Platform
   - Puzzle

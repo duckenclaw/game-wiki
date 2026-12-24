@@ -2,6 +2,28 @@
 class: game
 title: "S.T.A.L.K.E.R. 2: Heart of Chornobyl"
 cover: cocqoz
+steam-id: 1643320
+steam-tags:
+  - Open World
+  - FPS
+  - Post-apocalyptic
+  - Survival
+  - Atmospheric
+  - Singleplayer
+  - Shooter
+  - Exploration
+  - RPG
+  - Story Rich
+  - First-Person
+  - Action
+  - Lore-Rich
+  - Sci-fi
+  - Multiple Endings
+  - Nonlinear
+  - Choices Matter
+  - Realistic
+  - Immersive Sim
+  - Cinematic
 igdb-id: 101440
 game-genre:
   - Shooter

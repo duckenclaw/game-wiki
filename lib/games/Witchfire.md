@@ -3,6 +3,28 @@ class: game
 title: Witchfire
 igdb-id: 76880
 cover: co6lxp
+steam-id: 3156770
+steam-tags:
+  - FPS
+  - Dark Fantasy
+  - Roguelite
+  - Shooter
+  - RPG
+  - Souls-like
+  - Early Access
+  - PvE
+  - Exploration
+  - First-Person
+  - Action RPG
+  - Loot
+  - Singleplayer
+  - Horror
+  - Character Customization
+  - Extraction Shooter
+  - Action
+  - Roguelike
+  - Controller
+  - Action Roguelike
 game-genre:
   - Shooter
   - Adventure

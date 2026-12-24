@@ -3,6 +3,28 @@ class: game
 title: Firewatch
 igdb-id: 9730
 cover: cob1ts
+steam-id: 383870
+steam-tags:
+  - Adventure
+  - Atmospheric
+  - Story Rich
+  - Walking Simulator
+  - Mystery
+  - First-Person
+  - Singleplayer
+  - Exploration
+  - Open World
+  - Indie
+  - Great Soundtrack
+  - Short
+  - Horror
+  - Comedy
+  - Funny
+  - Colorful
+  - Thriller
+  - Casual
+  - Psychological Horror
+  - Multiplayer
 game-genre:
   - Adventure
   - Indie

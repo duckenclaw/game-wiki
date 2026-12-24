@@ -4,6 +4,7 @@ director:
 games:
   - "[[Middle-Earth-Shadows-of-Mordor]]"
   - "[[Middle-Earth-Shadows-of-War]]"
+  - "[[Gotham-City-Impostors]]"
 studios:
 ---
 # Overview

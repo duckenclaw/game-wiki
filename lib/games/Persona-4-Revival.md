@@ -3,6 +3,28 @@ class: game
 title: Persona 4 Revival
 igdb-id: 348210
 cover: coc7iu
+steam-id: 2963950
+steam-tags:
+  - JRPG
+  - RPG
+  - Story Rich
+  - Adventure
+  - Turn-Based Combat
+  - Anime
+  - Great Soundtrack
+  - Singleplayer
+  - Time Management
+  - Turn-Based Strategy
+  - Party-Based RPG
+  - Multiple Endings
+  - Detective
+  - Emotional
+  - Colorful
+  - Exploration
+  - Third Person
+  - Crime
+  - Dark
+  - Dating Sim
 game-genre:
   - Role-playing (RPG)
   - Adventure

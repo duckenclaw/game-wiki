@@ -3,6 +3,28 @@ class: game
 title: Dice 'n Goblins
 igdb-id: 302395
 cover: co8u6a
+steam-id: 2945950
+steam-tags:
+  - Turn-Based Strategy
+  - RPG
+  - Dice
+  - Dungeon Crawler
+  - Grid-Based Movement
+  - Cute
+  - Fantasy
+  - Story Rich
+  - JRPG
+  - Turn-Based
+  - Singleplayer
+  - Turn-Based Combat
+  - Multiple Endings
+  - Hand-drawn
+  - First-Person
+  - Colorful
+  - Exploration
+  - Old School
+  - Cartoony
+  - Deckbuilding
 game-genre:
   - Role-playing (RPG)
   - Adventure

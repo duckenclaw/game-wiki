@@ -3,6 +3,28 @@ class: game
 title: Noita
 igdb-id: 52006
 cover: co1qp1
+steam-id: 881100
+steam-tags:
+  - Physics
+  - Roguelike
+  - Pixel Graphics
+  - Difficult
+  - Dungeon Crawler
+  - Sandbox
+  - Indie
+  - 2D
+  - Open World
+  - Perma Death
+  - Action Roguelike
+  - Action
+  - Gun Customization
+  - Roguelite
+  - 2D Platformer
+  - RPG
+  - Dark Humor
+  - Mythology
+  - Crafting
+  - Action-Adventure
 game-genre:
   - Shooter
   - Role-playing (RPG)

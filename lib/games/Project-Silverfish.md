@@ -3,6 +3,28 @@ class: game
 title: Project Silverfish
 igdb-id: 298641
 cover: coa0t4
+steam-id: 2941710
+steam-tags:
+  - FPS
+  - Immersive Sim
+  - Exploration
+  - Sandbox
+  - Shooter
+  - Horror
+  - 3D
+  - Dark
+  - Sci-fi
+  - Survival Horror
+  - Atmospheric
+  - Open World
+  - Action-Adventure
+  - Action
+  - First-Person
+  - Stealth
+  - Singleplayer
+  - Stylized
+  - Post-apocalyptic
+  - Alternate History
 game-genre:
   - Shooter
   - Adventure

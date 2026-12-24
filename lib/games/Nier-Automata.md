@@ -3,6 +3,28 @@ class: game
 title: "NieR: Automata"
 igdb-id: 11208
 cover: co5pcj
+steam-id: 524220
+steam-tags:
+  - Hack and Slash
+  - RPG
+  - Great Soundtrack
+  - Story Rich
+  - Female Protagonist
+  - Action
+  - Spectacle fighter
+  - Open World
+  - JRPG
+  - Anime
+  - Post-apocalyptic
+  - Singleplayer
+  - Robots
+  - Atmospheric
+  - Sci-fi
+  - Nudity
+  - Adventure
+  - Bullet Hell
+  - Character Action Game
+  - Violent
 game-genre:
   - Role-playing (RPG)
   - Hack and slash/Beat 'em up

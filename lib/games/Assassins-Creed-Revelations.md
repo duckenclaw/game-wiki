@@ -3,6 +3,28 @@ class: game
 title: Assassin's Creed Revelations
 igdb-id: 537
 cover: co1xih
+steam-id: 201870
+steam-tags:
+  - Action
+  - Open World
+  - Parkour
+  - Stealth
+  - Adventure
+  - Assassins
+  - Third Person
+  - Multiplayer
+  - Historical
+  - Singleplayer
+  - Story Rich
+  - Atmospheric
+  - Action-Adventure
+  - Great Soundtrack
+  - Medieval
+  - Conspiracy
+  - Controller
+  - RPG
+  - Sandbox
+  - Sci-fi
 game-genre:
   - Adventure
 game-modes:

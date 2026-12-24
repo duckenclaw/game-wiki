@@ -3,6 +3,28 @@ class: game
 title: "Life is Strange: Double Exposure"
 igdb-id: 305158
 cover: co8bp9
+steam-id: 1874000
+steam-tags:
+  - Choices Matter
+  - LGBTQ+
+  - Female Protagonist
+  - Story Rich
+  - Choose Your Own Adventure
+  - Romance
+  - Third Person
+  - Mystery
+  - Emotional
+  - Action
+  - Atmospheric
+  - Adventure
+  - Stylized
+  - Singleplayer
+  - Cinematic
+  - Supernatural
+  - Narrative
+  - Multiple Endings
+  - Great Soundtrack
+  - Sexual Content
 game-genre:
   - Adventure
 game-modes:

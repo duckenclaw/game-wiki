@@ -3,6 +3,28 @@ class: game
 title: "Thief VR: Legacy of Shadow"
 igdb-id: 347124
 cover: co9ww7
+steam-id: 2800080
+steam-tags:
+  - Adventure
+  - Action
+  - Action-Adventure
+  - VR
+  - Exploration
+  - 3D
+  - First-Person
+  - Archery
+  - Assassins
+  - Heist
+  - Investigation
+  - Stealth
+  - Lore-Rich
+  - Mystery
+  - 6DOF
+  - Combat
+  - Female Protagonist
+  - Story Rich
+  - Singleplayer
+  - Conspiracy
 game-genre:
   - Shooter
   - Adventure

@@ -3,6 +3,28 @@ class: game
 title: "Sekiro: Shadows Die Twice"
 igdb-id: 76882
 cover: co2a23
+steam-id: 814380
+steam-tags:
+  - Souls-like
+  - Difficult
+  - Action
+  - Singleplayer
+  - Ninja
+  - Stealth
+  - Adventure
+  - Third Person
+  - Open World
+  - Story Rich
+  - Violent
+  - Assassins
+  - Atmospheric
+  - Dark Fantasy
+  - Hack and Slash
+  - RPG
+  - Gore
+  - Great Soundtrack
+  - Rhythm
+  - Dark
 game-genre:
   - Adventure
 game-modes:

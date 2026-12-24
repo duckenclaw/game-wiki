@@ -3,6 +3,20 @@ class: game
 title: "Sang-Froid: Tales of Werewolves"
 igdb-id: 5446
 cover: co2211
+steam-id: 227220
+steam-tags:
+  - Strategy
+  - Werewolves
+  - Tower Defense
+  - Action
+  - Indie
+  - RPG
+  - Adventure
+  - Great Soundtrack
+  - Singleplayer
+  - Atmospheric
+  - Third Person
+  - Free to Play
 game-genre:
   - Role-playing (RPG)
   - Strategy

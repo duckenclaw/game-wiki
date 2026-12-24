@@ -3,6 +3,28 @@ class: game
 title: Adaca
 igdb-id: 197542
 cover: co506b
+steam-id: 1765780
+steam-tags:
+  - FPS
+  - Old School
+  - Atmospheric
+  - Exploration
+  - Horror
+  - Retro
+  - Action
+  - "Dystopian "
+  - Open World
+  - PvE
+  - Shooter
+  - Lore-Rich
+  - Sci-fi
+  - Linear
+  - Story Rich
+  - Colorful
+  - Combat
+  - First-Person
+  - 3D
+  - Stylized
 game-genre:
   - Shooter
   - Indie

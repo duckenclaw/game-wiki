@@ -3,6 +3,28 @@ class: game
 title: My Friend Pedro
 igdb-id: 25901
 cover: coa4j0
+steam-id: 557340
+steam-tags:
+  - Action
+  - Indie
+  - Shooter
+  - Gore
+  - Parkour
+  - Bullet Time
+  - Violent
+  - Great Soundtrack
+  - Singleplayer
+  - Side Scroller
+  - Platformer
+  - Fast-Paced
+  - Funny
+  - Comedy
+  - 2D
+  - 2.5D
+  - Physics
+  - Controller
+  - Multiplayer
+  - Difficult
 game-genre:
   - Shooter
   - Platform

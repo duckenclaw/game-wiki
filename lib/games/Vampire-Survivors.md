@@ -3,6 +3,28 @@ class: game
 title: Vampire Survivors
 igdb-id: 186725
 cover: co4bzv
+steam-id: 1794680
+steam-tags:
+  - Action Roguelike
+  - Bullet Hell
+  - Roguelite
+  - Pixel Graphics
+  - Vampires
+  - 2D
+  - Indie
+  - Singleplayer
+  - Roguelike
+  - Casual
+  - Arcade
+  - Action
+  - Local Co-Op
+  - RPG
+  - Controller
+  - Retro
+  - Score Attack
+  - Dark Fantasy
+  - Action RPG
+  - Co-op
 game-genre:
   - Hack and slash/Beat 'em up
 game-modes:

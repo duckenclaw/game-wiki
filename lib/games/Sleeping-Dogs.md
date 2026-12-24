@@ -3,6 +3,28 @@ class: game
 title: Sleeping Dogs
 igdb-id: 1267
 cover: co2e3z
+steam-id: 307690
+steam-tags:
+  - Open World
+  - Action
+  - Martial Arts
+  - Crime
+  - Singleplayer
+  - Third Person
+  - Story Rich
+  - Parkour
+  - Adventure
+  - Multiplayer
+  - Gore
+  - Racing
+  - Atmospheric
+  - Shooter
+  - Third-Person Shooter
+  - Sandbox
+  - Great Soundtrack
+  - Fighting
+  - Remake
+  - Beat 'em up
 game-genre:
   - Shooter
   - Hack and slash/Beat 'em up

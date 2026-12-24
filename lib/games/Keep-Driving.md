@@ -3,6 +3,28 @@ class: game
 title: Keep Driving
 igdb-id: 310904
 cover: co8yiy
+steam-id: 2756920
+steam-tags:
+  - Pixel Graphics
+  - Atmospheric
+  - RPG
+  - Driving
+  - Inventory Management
+  - Adventure
+  - Indie
+  - Exploration
+  - Multiple Endings
+  - Resource Management
+  - Singleplayer
+  - 2D
+  - Procedural Generation
+  - Open World
+  - Party-Based RPG
+  - 1990's
+  - Simulation
+  - Turn-Based Tactics
+  - Automobile Sim
+  - Character Customization
 game-genre:
   - Role-playing (RPG)
   - Simulator

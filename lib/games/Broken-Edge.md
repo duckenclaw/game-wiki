@@ -3,6 +3,28 @@ class: game
 title: Broken Edge
 igdb-id: 204335
 cover: co4unj
+steam-id: 1947070
+steam-tags:
+  - VR
+  - PvP
+  - Class-Based
+  - Swordplay
+  - Multiplayer
+  - Fighting
+  - 6DOF
+  - Historical
+  - Martial Arts
+  - 3D Fighter
+  - 3D
+  - First-Person
+  - Action
+  - Surreal
+  - Stylized
+  - Fantasy
+  - Medieval
+  - Combat
+  - Singleplayer
+  - Tutorial
 game-genre:
   - Fighting
 game-modes:

@@ -3,6 +3,28 @@ class: game
 title: Loop Hero
 igdb-id: 141533
 cover: co2mfy
+steam-id: 1282730
+steam-tags:
+  - Tactical
+  - Roguelike
+  - Pixel Graphics
+  - Deckbuilding
+  - Roguelite
+  - Indie
+  - Choices Matter
+  - Resource Management
+  - Card Game
+  - Strategy RPG
+  - Dark Fantasy
+  - 2D
+  - Old School
+  - Fantasy
+  - Story Rich
+  - RPG
+  - Time Management
+  - Turn-Based Tactics
+  - Minimalist
+  - Adventure
 game-genre:
   - Role-playing (RPG)
   - Strategy

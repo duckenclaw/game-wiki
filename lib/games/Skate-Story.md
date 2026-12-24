@@ -3,6 +3,28 @@ class: game
 title: Skate Story
 igdb-id: 129964
 cover: co4xg0
+steam-id: 1263240
+steam-tags:
+  - Indie
+  - Adventure
+  - Action
+  - Sports
+  - Skateboarding
+  - RPG
+  - Surreal
+  - Atmospheric
+  - Great Soundtrack
+  - Skating
+  - Demons
+  - Psychedelic
+  - Stylized
+  - Singleplayer
+  - Abstract
+  - Story Rich
+  - Dark
+  - Dark Fantasy
+  - Beautiful
+  - 3D Platformer
 game-genre:
   - Simulator
   - Sport

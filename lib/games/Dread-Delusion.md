@@ -3,6 +3,28 @@ class: game
 title: Dread Delusion
 igdb-id: 159735
 cover: co3oxx
+steam-id: 1574240
+steam-tags:
+  - RPG
+  - Open World
+  - Dark Fantasy
+  - Exploration
+  - Adventure
+  - First-Person
+  - Story Rich
+  - Magic
+  - 3D
+  - Pixel Graphics
+  - Character Customization
+  - Medieval
+  - Stylized
+  - 1990's
+  - Metroidvania
+  - Fantasy
+  - Souls-like
+  - Action-Adventure
+  - Action RPG
+  - Post-apocalyptic
 game-genre:
   - Role-playing (RPG)
   - Adventure

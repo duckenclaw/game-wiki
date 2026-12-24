@@ -3,6 +3,28 @@ class: game
 title: Prey
 igdb-id: 19531
 cover: co9aoh
+steam-id: 480490
+steam-tags:
+  - Sci-fi
+  - Immersive Sim
+  - Space
+  - Singleplayer
+  - Horror
+  - Atmospheric
+  - FPS
+  - First-Person
+  - Story Rich
+  - Exploration
+  - Action
+  - Aliens
+  - Survival Horror
+  - Futuristic
+  - Stealth
+  - Psychological Horror
+  - Adventure
+  - RPG
+  - Open World
+  - Great Soundtrack
 game-genre:
   - Shooter
   - Puzzle

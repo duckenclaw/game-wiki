@@ -3,6 +3,28 @@ class: game
 title: Alan Wake
 igdb-id: 1062
 cover: co2dft
+steam-id: 108710
+steam-tags:
+  - Action
+  - Horror
+  - Story Rich
+  - Third Person
+  - Adventure
+  - Thriller
+  - Atmospheric
+  - Singleplayer
+  - Psychological Horror
+  - Great Soundtrack
+  - Mystery
+  - Episodic
+  - Third-Person Shooter
+  - Supernatural
+  - Dark
+  - Cinematic
+  - Survival Horror
+  - Shooter
+  - Multiplayer
+  - Survival
 game-genre:
   - Shooter
   - Adventure

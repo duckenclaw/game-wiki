@@ -3,6 +3,28 @@ class: game
 title: Unsighted
 igdb-id: 111815
 cover: co3bt4
+steam-id: 1062110
+steam-tags:
+  - Action
+  - Adventure
+  - Metroidvania
+  - Female Protagonist
+  - Pixel Graphics
+  - Indie
+  - RPG
+  - Souls-like
+  - LGBTQ+
+  - 2D
+  - Exploration
+  - Action RPG
+  - Singleplayer
+  - Sci-fi
+  - Post-apocalyptic
+  - Atmospheric
+  - Platformer
+  - Co-op
+  - Puzzle Platformer
+  - Local Co-Op
 game-genre:
   - Shooter
   - Platform

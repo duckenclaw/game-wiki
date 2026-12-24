@@ -2,6 +2,28 @@
 class: game
 title: "Warhammer 40,000: Mechanicus"
 cover: co1quf
+steam-id: 673880
+steam-tags:
+  - Strategy
+  - Turn-Based Tactics
+  - Turn-Based Combat
+  - Sci-fi
+  - Great Soundtrack
+  - Turn-Based
+  - Singleplayer
+  - Atmospheric
+  - Tactical
+  - Turn-Based Strategy
+  - Indie
+  - Robots
+  - RPG
+  - Dungeon Crawler
+  - Difficult
+  - Story Rich
+  - Character Customization
+  - Board Game
+  - Tabletop
+  - Co-op
 igdb-id: 88461
 game-genre:
   - Role-playing (RPG)

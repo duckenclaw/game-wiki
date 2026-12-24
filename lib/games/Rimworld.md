@@ -3,6 +3,28 @@ class: game
 title: RimWorld
 igdb-id: 9789
 cover: coaaqj
+steam-id: 294100
+steam-tags:
+  - Colony Sim
+  - Base Building
+  - Survival
+  - Strategy
+  - Sandbox
+  - Management
+  - Singleplayer
+  - Moddable
+  - Simulation
+  - Sci-fi
+  - Story Rich
+  - Replay Value
+  - Open World
+  - 2D
+  - Procedural Generation
+  - City Builder
+  - Building
+  - Indie
+  - Tactical RPG
+  - Atmospheric
 game-genre:
   - Real Time Strategy (RTS)
   - Simulator

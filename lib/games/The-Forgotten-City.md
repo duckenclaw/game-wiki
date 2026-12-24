@@ -3,6 +3,28 @@ class: game
 title: The Forgotten City
 igdb-id: 103320
 cover: co3muu
+steam-id: 874260
+steam-tags:
+  - Adventure
+  - Time Travel
+  - Mystery
+  - Exploration
+  - Choices Matter
+  - Investigation
+  - Story Rich
+  - Indie
+  - First-Person
+  - RPG
+  - Multiple Endings
+  - Walking Simulator
+  - Atmospheric
+  - Philosophical
+  - Great Soundtrack
+  - Rome
+  - Fantasy
+  - Remake
+  - Open World
+  - Silent Protagonist
 game-genre:
   - Role-playing (RPG)
   - Adventure

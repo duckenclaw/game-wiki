@@ -3,6 +3,28 @@ class: game
 title: Kerbal Space Program
 igdb-id: 3102
 cover: co26n5
+steam-id: 220200
+steam-tags:
+  - Space
+  - Simulation
+  - Sandbox
+  - Physics
+  - Science
+  - Space Sim
+  - Building
+  - Moddable
+  - Education
+  - Indie
+  - Singleplayer
+  - Open World
+  - Exploration
+  - Funny
+  - Sci-fi
+  - Difficult
+  - Adventure
+  - Strategy
+  - Replay Value
+  - Comedy
 game-genre:
   - Simulator
   - Indie

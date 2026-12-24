@@ -12,6 +12,10 @@ games:
   - "[[Kingdoms-of-Amalur-Reckoning]]"
   - "[[Spore]]"
   - "[[System-Shock]]"
+  - "[[Left-4-Dead-2]]"
+  - "[[The-Sims-3]]"
+  - "[[Mass-Effect-Legendary-Edition]]"
+  - "[[Mirrors-Edge]]"
 studios:
   - "[[Troika-Games]]"
   - "[[BioWare]]"
@@ -22,5 +26,9 @@ studios:
   - "[[Big-Huge-Games]]"
   - "[[GameFlow]]"
   - "[[Looking-Glass-Studios]]"
+  - "[[Turtle-Rock-Studios]]"
+  - "[[Valve]]"
+  - "[[The-Sims-Studio]]"
+  - "[[EA-Digital-Illusions-CE]]"
 ---
 # Overview

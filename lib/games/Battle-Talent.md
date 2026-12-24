@@ -3,6 +3,28 @@ class: game
 title: Battle Talent
 igdb-id: 163454
 cover: co6m70
+steam-id: 1331510
+steam-tags:
+  - VR
+  - Swordplay
+  - Moddable
+  - Gore
+  - Sandbox
+  - Action Roguelike
+  - Combat
+  - Dungeon Crawler
+  - Action-Adventure
+  - Hack and Slash
+  - Roguelite
+  - Physics
+  - Fantasy
+  - Realistic
+  - Singleplayer
+  - Fighting
+  - Mod
+  - Magic
+  - Violent
+  - Simulation
 game-genre:
   - Fighting
   - Simulator

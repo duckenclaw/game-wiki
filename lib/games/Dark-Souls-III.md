@@ -3,6 +3,28 @@ class: game
 title: Dark Souls III
 igdb-id: 11133
 cover: cob9ed
+steam-id: 374320
+steam-tags:
+  - Souls-like
+  - Dark Fantasy
+  - Difficult
+  - RPG
+  - Atmospheric
+  - Lore-Rich
+  - Third Person
+  - Exploration
+  - Story Rich
+  - Action RPG
+  - Co-op
+  - Great Soundtrack
+  - Adventure
+  - Action
+  - Multiplayer
+  - PvP
+  - Open World
+  - Singleplayer
+  - Character Customization
+  - Replay Value
 game-genre:
   - Role-playing (RPG)
   - Adventure

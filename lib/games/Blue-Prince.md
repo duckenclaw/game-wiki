@@ -3,6 +3,28 @@ class: game
 title: Blue Prince
 igdb-id: 149657
 cover: co9mzd
+steam-id: 1569580
+steam-tags:
+  - Puzzle
+  - Mystery
+  - Exploration
+  - Investigation
+  - Roguelite
+  - Singleplayer
+  - Story Rich
+  - First-Person
+  - Indie
+  - Adventure
+  - Atmospheric
+  - Roguelike
+  - Escape Room
+  - 3D
+  - Strategy
+  - Nonlinear
+  - Simulation
+  - Stylized
+  - Replay Value
+  - Level Editor
 game-genre:
   - Puzzle
   - Strategy

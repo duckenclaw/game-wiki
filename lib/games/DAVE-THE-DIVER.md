@@ -3,6 +3,28 @@ class: game
 title: Dave the Diver
 igdb-id: 203722
 cover: cocdlv
+steam-id: 1868140
+steam-tags:
+  - Pixel Graphics
+  - Management
+  - Casual
+  - Adventure
+  - Relaxing
+  - Exploration
+  - Singleplayer
+  - Fishing
+  - Underwater
+  - RPG
+  - Simulation
+  - Farming Sim
+  - Story Rich
+  - Roguelite
+  - 2D
+  - Crafting
+  - Funny
+  - Agriculture
+  - Action
+  - Indie
 game-genre:
   - Role-playing (RPG)
   - Simulator

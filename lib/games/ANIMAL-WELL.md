@@ -3,6 +3,28 @@ class: game
 title: Animal Well
 igdb-id: 191435
 cover: co4hdh
+steam-id: 813230
+steam-tags:
+  - Metroidvania
+  - Exploration
+  - Puzzle
+  - Pixel Graphics
+  - Puzzle Platformer
+  - Platformer
+  - Horror
+  - 2D
+  - Atmospheric
+  - Adventure
+  - Indie
+  - Mystery
+  - Surreal
+  - Action
+  - Nonlinear
+  - Relaxing
+  - Cute
+  - Singleplayer
+  - Retro
+  - Controller
 game-genre:
   - Platform
   - Puzzle

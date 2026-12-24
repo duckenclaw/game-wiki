@@ -3,6 +3,28 @@ class: game
 title: "Life is Strange: True Colors"
 igdb-id: 144765
 cover: co2vpp
+steam-id: 936790
+steam-tags:
+  - Choices Matter
+  - Story Rich
+  - LGBTQ+
+  - Female Protagonist
+  - Multiple Endings
+  - Choose Your Own Adventure
+  - Romance
+  - Emotional
+  - Third Person
+  - Atmospheric
+  - Adventure
+  - Singleplayer
+  - Mystery
+  - Action
+  - Cinematic
+  - Stylized
+  - Narrative
+  - Supernatural
+  - Great Soundtrack
+  - Sexual Content
 game-genre:
   - Adventure
 game-modes:

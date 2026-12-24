@@ -3,6 +3,28 @@ class: game
 title: Carrion
 igdb-id: 90055
 cover: co2eau
+steam-id: 953490
+steam-tags:
+  - Gore
+  - Villain Protagonist
+  - Pixel Graphics
+  - Metroidvania
+  - Action
+  - Horror
+  - Indie
+  - Violent
+  - 2D
+  - Singleplayer
+  - Adventure
+  - Puzzle
+  - Physics
+  - Lovecraftian
+  - Sci-fi
+  - Atmospheric
+  - Platformer
+  - Great Soundtrack
+  - Stealth
+  - Hentai
 game-genre:
   - Platform
   - Adventure

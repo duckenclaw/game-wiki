@@ -2,6 +2,28 @@
 class: game
 title: "Middle-earth: Shadow of War"
 cover: co20pq
+steam-id: 356190
+steam-tags:
+  - Open World
+  - Action
+  - RPG
+  - Singleplayer
+  - Fantasy
+  - Adventure
+  - Third Person
+  - Violent
+  - Gore
+  - Stealth
+  - Story Rich
+  - War
+  - Hack and Slash
+  - Action RPG
+  - Medieval
+  - Dark Fantasy
+  - Magic
+  - Atmospheric
+  - Strategy
+  - Multiplayer
 igdb-id: 27421
 game-genre:
   - Role-playing (RPG)

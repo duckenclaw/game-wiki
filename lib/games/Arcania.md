@@ -2,6 +2,24 @@
 class: game
 title: "Arcania: Gothic 4"
 cover: co20kx
+steam-id: 39690
+steam-tags:
+  - RPG
+  - Open World
+  - Singleplayer
+  - Fantasy
+  - Third Person
+  - Adventure
+  - Action RPG
+  - Action
+  - Gothic
+  - Medieval
+  - Magic
+  - Hack and Slash
+  - Story Rich
+  - Great Soundtrack
+  - Casual
+  - Atmospheric
 igdb-id: 3234
 game-genre:
   - Role-playing (RPG)

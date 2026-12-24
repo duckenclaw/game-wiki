@@ -3,6 +3,28 @@ class: game
 title: Stellar Blade
 igdb-id: 117170
 cover: co9s0t
+steam-id: 3489700
+steam-tags:
+  - Female Protagonist
+  - Action
+  - Sexual Content
+  - Hack and Slash
+  - Souls-like
+  - Singleplayer
+  - Third Person
+  - Action RPG
+  - Post-apocalyptic
+  - Adventure
+  - Action-Adventure
+  - Combat
+  - Futuristic
+  - 3D
+  - Story Rich
+  - Multiple Endings
+  - "Dystopian "
+  - Quick-Time Events
+  - Stylized
+  - PvE
 game-genre:
   - Role-playing (RPG)
   - Hack and slash/Beat em up

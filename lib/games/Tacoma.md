@@ -3,6 +3,28 @@ class: game
 title: Tacoma
 igdb-id: 8259
 cover: co2tge
+steam-id: 343860
+steam-tags:
+  - Walking Simulator
+  - Story Rich
+  - Adventure
+  - Sci-fi
+  - Indie
+  - Space
+  - Female Protagonist
+  - Exploration
+  - First-Person
+  - Atmospheric
+  - Mystery
+  - Singleplayer
+  - Short
+  - LGBTQ+
+  - Futuristic
+  - Cyberpunk
+  - Narrative
+  - Casual
+  - Great Soundtrack
+  - VR
 game-genre:
   - Adventure
   - Indie

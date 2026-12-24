@@ -3,6 +3,28 @@ class: game
 title: Borderlands
 igdb-id: 498
 cover: co20tx
+steam-id: 729040
+steam-tags:
+  - FPS
+  - Shooter
+  - Co-op
+  - First-Person
+  - Loot
+  - Online Co-Op
+  - Action
+  - RPG
+  - Looter Shooter
+  - Dark Humor
+  - Comedy
+  - Action RPG
+  - Gore
+  - Singleplayer
+  - Multiplayer
+  - Sci-fi
+  - Atmospheric
+  - Funny
+  - Violent
+  - Character Action Game
 game-genre:
   - Shooter
   - Role-playing (RPG)

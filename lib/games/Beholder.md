@@ -3,6 +3,28 @@ class: game
 title: Beholder
 igdb-id: 24905
 cover: co1qlk
+steam-id: 475550
+steam-tags:
+  - Choices Matter
+  - "Dystopian "
+  - Political Sim
+  - Strategy
+  - Singleplayer
+  - Atmospheric
+  - Dark
+  - Story Rich
+  - Simulation
+  - Multiple Endings
+  - Point & Click
+  - Indie
+  - Dark Humor
+  - Great Soundtrack
+  - 3D
+  - Adventure
+  - 2D
+  - RPG
+  - Violent
+  - Stealth
 game-genre:
   - Indie
 game-modes:

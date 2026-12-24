@@ -3,6 +3,28 @@ class: game
 title: Pacific Drive
 igdb-id: 217592
 cover: co7t2e
+steam-id: 1458140
+steam-tags:
+  - Driving
+  - Survival
+  - Exploration
+  - Story Rich
+  - Survival Horror
+  - Crafting
+  - Atmospheric
+  - Sci-fi
+  - Adventure
+  - First-Person
+  - Post-apocalyptic
+  - Action
+  - Base Building
+  - Transportation
+  - 3D
+  - Sandbox
+  - Simulation
+  - Horror
+  - Building
+  - Action-Adventure
 game-genre:
   - Simulator
   - Adventure

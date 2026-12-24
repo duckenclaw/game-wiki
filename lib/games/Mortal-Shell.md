@@ -3,6 +3,28 @@ class: game
 title: Mortal Shell
 igdb-id: 132050
 cover: co227z
+steam-id: 1110910
+steam-tags:
+  - Souls-like
+  - Dark Fantasy
+  - Action
+  - RPG
+  - Difficult
+  - Singleplayer
+  - Violent
+  - Action RPG
+  - Third Person
+  - Hack and Slash
+  - Atmospheric
+  - Open World
+  - Adventure
+  - Indie
+  - Gore
+  - Multiplayer
+  - Horror
+  - Sexual Content
+  - Nudity
+  - Co-op
 game-genre:
   - Role-playing (RPG)
   - Indie

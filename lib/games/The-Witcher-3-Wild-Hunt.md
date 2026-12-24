@@ -3,6 +3,28 @@ class: game
 title: "The Witcher 3: Wild Hunt"
 igdb-id: 1942
 cover: coaarl
+steam-id: 292030
+steam-tags:
+  - Open World
+  - RPG
+  - Story Rich
+  - Atmospheric
+  - Fantasy
+  - Adventure
+  - Singleplayer
+  - Nudity
+  - Choices Matter
+  - Third Person
+  - Great Soundtrack
+  - Medieval
+  - Action
+  - Multiple Endings
+  - Action RPG
+  - Dark Fantasy
+  - Magic
+  - Dark
+  - Sandbox
+  - Sexual Content
 game-genre:
   - Role-playing (RPG)
   - Adventure

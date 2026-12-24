@@ -3,6 +3,28 @@ class: game
 title: A Short Hike
 igdb-id: 116753
 cover: co6e83
+steam-id: 1055540
+steam-tags:
+  - Exploration
+  - Relaxing
+  - Indie
+  - Adventure
+  - Cute
+  - Pixel Graphics
+  - Open World
+  - Casual
+  - Nature
+  - Short
+  - Singleplayer
+  - Great Soundtrack
+  - 3D Platformer
+  - Family Friendly
+  - Beautiful
+  - Female Protagonist
+  - Flight
+  - Cozy
+  - Walking Simulator
+  - Funny
 game-genre:
   - Adventure
   - Indie

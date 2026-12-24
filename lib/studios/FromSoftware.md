@@ -9,6 +9,7 @@ games:
   - "[[Sekiro-Shadows-Die-Twice]]"
   - "[[Elden-Ring]]"
   - "[[Armored-Core-VI-Fires-of-Rubicon]]"
+  - "[[Elden-Ring-Nightreign]]"
 studios:
 ---
 # Overview

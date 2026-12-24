@@ -3,6 +3,28 @@ class: game
 title: Superliminal
 igdb-id: 68447
 cover: co1uqz
+steam-id: 1049410
+steam-tags:
+  - Puzzle
+  - First-Person
+  - Surreal
+  - Psychological
+  - Physics
+  - Singleplayer
+  - Thriller
+  - Story Rich
+  - Psychedelic
+  - Psychological Horror
+  - Adventure
+  - Funny
+  - Exploration
+  - Puzzle Platformer
+  - Minimalist
+  - Cinematic
+  - Dark Humor
+  - Colorful
+  - Stylized
+  - Horror
 game-genre:
   - Puzzle
   - Adventure

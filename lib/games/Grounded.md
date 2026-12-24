@@ -3,6 +3,28 @@ class: game
 title: Grounded
 igdb-id: 125624
 cover: co5d1l
+steam-id: 962130
+steam-tags:
+  - Survival
+  - Multiplayer
+  - Co-op
+  - Open World Survival Craft
+  - Base Building
+  - Crafting
+  - Open World
+  - Adventure
+  - Online Co-Op
+  - Horror
+  - Exploration
+  - Action
+  - Sandbox
+  - Singleplayer
+  - First-Person
+  - RPG
+  - Third Person
+  - Cute
+  - Funny
+  - Souls-like
 game-genre:
   - Simulator
 game-modes:

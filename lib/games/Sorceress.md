@@ -1,6 +1,28 @@
 ---
 class: game
 title: Sorceress
+steam-id: 2168070
+steam-tags:
+  - FPS
+  - Immersive Sim
+  - Magic
+  - Action-Adventure
+  - Action
+  - Physics
+  - Female Protagonist
+  - First-Person
+  - 3D Platformer
+  - Fantasy
+  - Adventure
+  - 3D
+  - Swordplay
+  - Funny
+  - Stylized
+  - Platformer
+  - Medieval
+  - Dark Fantasy
+  - Old School
+  - Retro
 game-genre:
   - Adventure
 game-modes:

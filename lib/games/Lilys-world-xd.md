@@ -3,6 +3,28 @@ class: game
 title: Lily's World XD
 igdb-id: 323462
 cover: coc67x
+steam-id: 3195580
+steam-tags:
+  - Psychological Horror
+  - Investigation
+  - Retro
+  - Puzzle
+  - Mystery
+  - Simulation
+  - Choices Matter
+  - Story Rich
+  - Cult
+  - Logic
+  - 1990's
+  - Horror
+  - Thriller
+  - Visual Novel
+  - Detective
+  - Singleplayer
+  - Female Protagonist
+  - Emotional
+  - FMV
+  - Psychological
 game-genre:
   - Point-and-click
   - Puzzle

@@ -3,6 +3,28 @@ class: game
 title: "Chicory: A Colorful Tale"
 igdb-id: 117266
 cover: coayhk
+steam-id: 1123450
+steam-tags:
+  - Indie
+  - Adventure
+  - RPG
+  - Great Soundtrack
+  - Cute
+  - Colorful
+  - Emotional
+  - Story Rich
+  - Puzzle
+  - Relaxing
+  - Local Co-Op
+  - Funny
+  - Singleplayer
+  - 2D
+  - LGBTQ+
+  - Metroidvania
+  - Casual
+  - Co-op
+  - Family Friendly
+  - Psychological Horror
 game-genre:
   - Puzzle
   - Role-playing (RPG)

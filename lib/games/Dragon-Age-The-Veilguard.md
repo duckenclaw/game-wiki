@@ -3,6 +3,28 @@ class: game
 title: "Dragon Age: The Veilguard"
 igdb-id: 30208
 cover: co8gj5
+steam-id: 1845910
+steam-tags:
+  - LGBTQ+
+  - Fantasy
+  - Singleplayer
+  - RPG
+  - Action RPG
+  - Strategy
+  - CRPG
+  - Turn-Based Tactics
+  - Character Customization
+  - Third Person
+  - Action
+  - Romance
+  - Dragons
+  - Adventure
+  - Magic
+  - Story Rich
+  - Multiple Endings
+  - Lore-Rich
+  - Choices Matter
+  - Psychological Horror
 game-genre:
   - Role-playing (RPG)
   - Strategy

@@ -3,6 +3,28 @@ class: game
 title: Magicka
 igdb-id: 2042
 cover: co1qru
+steam-id: 42910
+steam-tags:
+  - Comedy
+  - Co-op
+  - Action
+  - Fantasy
+  - Magic
+  - Online Co-Op
+  - Multiplayer
+  - RPG
+  - Adventure
+  - Funny
+  - Local Co-Op
+  - 4 Player Local
+  - Indie
+  - Local Multiplayer
+  - Singleplayer
+  - Difficult
+  - Action RPG
+  - Team-Based
+  - Arcade
+  - Strategy
 game-genre:
   - Role-playing (RPG)
   - Strategy

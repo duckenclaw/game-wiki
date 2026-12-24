@@ -3,6 +3,16 @@ class: game
 title: Enenra
 igdb-id: 182458
 cover: co9ek0
+steam-id: 1963690
+steam-tags:
+  - Hack and Slash
+  - Character Action Game
+  - Spectacle fighter
+  - Action
+  - Adventure
+  - Indie
+  - Ninja
+  - Cyberpunk
 game-genre:
   - Role-playing (RPG)
   - Hack and slash/Beat em up

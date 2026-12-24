@@ -3,6 +3,28 @@ class: game
 title: No More Heroes
 igdb-id: 2272
 cover: cobloo
+steam-id: 1420290
+steam-tags:
+  - Action
+  - Gore
+  - Hack and Slash
+  - Comedy
+  - Assassins
+  - Beat 'em up
+  - Violent
+  - Cats
+  - Singleplayer
+  - Motorbike
+  - Third Person
+  - 3D
+  - Combat
+  - Great Soundtrack
+  - Anime
+  - Sexual Content
+  - Character Action Game
+  - Open World
+  - Nudity
+  - Controller
 game-genre:
   - Simulator
 game-modes:

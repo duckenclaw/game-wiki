@@ -3,6 +3,28 @@ class: game
 title: Metro Awakening VR
 igdb-id: 284720
 cover: co7paw
+steam-id: 2669410
+steam-tags:
+  - VR
+  - Shooter
+  - Exploration
+  - Story Rich
+  - FPS
+  - Post-apocalyptic
+  - Futuristic
+  - Dark
+  - Cinematic
+  - Action-Adventure
+  - Shoot 'Em Up
+  - First-Person
+  - 3D
+  - Action
+  - Cold War
+  - Realistic
+  - Adventure
+  - Horror
+  - 6DOF
+  - Singleplayer
 game-genre:
   - Shooter
   - Adventure

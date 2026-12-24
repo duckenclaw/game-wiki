@@ -3,6 +3,28 @@ class: game
 title: Spelunky
 igdb-id: 3029
 cover: co47m4
+steam-id: 239350
+steam-tags:
+  - Platformer
+  - Roguelike
+  - Action Roguelike
+  - Indie
+  - Difficult
+  - 2D
+  - Local Co-Op
+  - Replay Value
+  - Procedural Generation
+  - Arcade
+  - Addictive
+  - Action
+  - Perma Death
+  - Singleplayer
+  - Adventure
+  - Co-op
+  - Local Multiplayer
+  - Great Soundtrack
+  - Controller
+  - Side Scroller
 game-genre:
   - Platform
   - Adventure

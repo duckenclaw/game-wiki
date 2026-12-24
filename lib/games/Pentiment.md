@@ -3,6 +3,28 @@ class: game
 title: Pentiment
 igdb-id: 204623
 cover: co4v1e
+steam-id: 1205520
+steam-tags:
+  - Story Rich
+  - Historical
+  - Investigation
+  - Adventure
+  - Hand-drawn
+  - Interactive Fiction
+  - Stylized
+  - Mystery
+  - Exploration
+  - Multiple Endings
+  - Choose Your Own Adventure
+  - Medieval
+  - Singleplayer
+  - Detective
+  - 2D
+  - Point & Click
+  - Choices Matter
+  - Conspiracy
+  - Casual
+  - Narrative
 game-genre:
   - Puzzle
   - Role-playing (RPG)

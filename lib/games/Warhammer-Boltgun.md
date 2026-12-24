@@ -2,6 +2,28 @@
 class: game
 title: "Warhammer 40,000: Boltgun"
 cover: co6j5y
+steam-id: 2005010
+steam-tags:
+  - Boomer Shooter
+  - FPS
+  - Retro
+  - Pixel Graphics
+  - Shooter
+  - Action
+  - Old School
+  - First-Person
+  - Gore
+  - Arcade
+  - 1990's
+  - Singleplayer
+  - Violent
+  - Sci-fi
+  - Demons
+  - Fantasy
+  - Indie
+  - Arena Shooter
+  - Fast-Paced
+  - Adventure
 igdb-id: 203258
 game-genre:
   - Shooter

@@ -2,6 +2,28 @@
 class: game
 title: "Star Wars: Knights of the Old Republic"
 cover: co1tmz
+steam-id: 32370
+steam-tags:
+  - RPG
+  - Sci-fi
+  - Story Rich
+  - Singleplayer
+  - Classic
+  - Adventure
+  - Party-Based RPG
+  - Real-Time with Pause
+  - Choices Matter
+  - Third Person
+  - Action
+  - Space
+  - Exploration
+  - Fantasy
+  - Atmospheric
+  - Turn-Based
+  - Great Soundtrack
+  - Moddable
+  - Female Protagonist
+  - Open World
 igdb-id: 116
 game-genre:
   - Role-playing (RPG)

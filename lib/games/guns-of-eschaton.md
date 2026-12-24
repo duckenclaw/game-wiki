@@ -3,6 +3,28 @@ class: game
 title: Guns of Eschaton
 igdb-id: 408607
 cover: cocrqy
+steam-id: 3734220
+steam-tags:
+  - Co-op
+  - Souls-like
+  - Western
+  - FPS
+  - Action
+  - Alternate History
+  - Online Co-Op
+  - Realistic
+  - Stylized
+  - Shooter
+  - First-Person
+  - 3D
+  - Atmospheric
+  - Investigation
+  - Lore-Rich
+  - Bullet Time
+  - Character Customization
+  - Choices Matter
+  - Combat
+  - Controller
 game-genre:
   - Shooter
   - Role-playing (RPG)

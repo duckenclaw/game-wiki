@@ -3,6 +3,28 @@ class: game
 title: Dusk
 igdb-id: 25260
 cover: co4b39
+steam-id: 519860
+steam-tags:
+  - Boomer Shooter
+  - FPS
+  - Retro
+  - Shooter
+  - Fast-Paced
+  - Horror
+  - Old School
+  - Gore
+  - First-Person
+  - Great Soundtrack
+  - Lovecraftian
+  - 1990's
+  - Action
+  - Singleplayer
+  - Dark Humor
+  - Classic
+  - Atmospheric
+  - Arena Shooter
+  - Level Editor
+  - PvP
 game-genre:
   - Adventure
 game-modes:

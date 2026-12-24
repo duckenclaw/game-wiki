@@ -3,6 +3,28 @@ class: game
 title: "S.T.A.L.K.E.R.: Shadow of Chernobyl"
 igdb-id: 320
 cover: coa4s4
+steam-id: 4500
+steam-tags:
+  - Atmospheric
+  - Post-apocalyptic
+  - Open World
+  - FPS
+  - Survival
+  - Action
+  - Survival Horror
+  - Shooter
+  - RPG
+  - Horror
+  - First-Person
+  - Singleplayer
+  - Classic
+  - Moddable
+  - Based On A Novel
+  - Adventure
+  - Immersive
+  - Sci-fi
+  - Inventory Management
+  - Difficult
 game-genre:
   - Shooter
   - Role-playing (RPG)

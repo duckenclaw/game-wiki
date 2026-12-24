@@ -3,6 +3,28 @@ class: game
 title: Deus Ex
 igdb-id: 41
 cover: cocc3x
+steam-id: 6910
+steam-tags:
+  - Cyberpunk
+  - RPG
+  - Stealth
+  - Immersive Sim
+  - Classic
+  - FPS
+  - Sci-fi
+  - Action
+  - Singleplayer
+  - "Dystopian "
+  - Story Rich
+  - Great Soundtrack
+  - Inventory Management
+  - First-Person
+  - Conspiracy
+  - Atmospheric
+  - Moddable
+  - Action RPG
+  - Shooter
+  - Adventure
 game-genre:
   - Shooter
   - Role-playing (RPG)

@@ -3,6 +3,28 @@ class: game
 title: SuperHot VR
 igdb-id: 25632
 cover: co7ybq
+steam-id: 617830
+steam-tags:
+  - VR
+  - Shooter
+  - Bullet Time
+  - FPS
+  - Puzzle
+  - Time Manipulation
+  - First-Person
+  - Atmospheric
+  - Cyberpunk
+  - Action
+  - Cinematic
+  - Singleplayer
+  - Minimalist
+  - Sci-fi
+  - Adventure
+  - Combat
+  - Artificial Intelligence
+  - Hero Shooter
+  - Old School
+  - Retro
 game-genre:
   - Shooter
   - Puzzle

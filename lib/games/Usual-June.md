@@ -3,6 +3,28 @@ class: game
 title: Usual June
 igdb-id: 279615
 cover: co7h9e
+steam-id: 2702430
+steam-tags:
+  - Action
+  - Action-Adventure
+  - 3D
+  - Third Person
+  - Combat
+  - Hack and Slash
+  - Story Rich
+  - Colorful
+  - Stylized
+  - Conspiracy
+  - Controller
+  - Adventure
+  - Dark Comedy
+  - Funny
+  - Mystery
+  - Detective
+  - Supernatural
+  - Choices Matter
+  - Dialogue Heavy
+  - LGBTQ+
 game-genre:
   - Hack and slash/Beat 'em up
 game-modes:

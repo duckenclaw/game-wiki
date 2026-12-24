@@ -15,6 +15,12 @@ games:
   - "[[Weird-West]]"
   - "[[Ruiner]]"
   - "[[Skate-Story]]"
+  - "[[Shadow-Warrior]]"
+  - "[[Baby-Steps]]"
+  - "[[The-Messenger]]"
+  - "[[Viscera-Cleanup-Detail-Shadow-Warrior]]"
+  - "[[Hotline-Miami]]"
+  - "[[Mycopunk]]"
 studios:
   - "[[Nomada-Studio]]"
   - "[[Sloclap]]"
@@ -29,5 +35,13 @@ studios:
   - "[[Wolfeye-Studios]]"
   - "[[Reikon-Games]]"
   - "[[Sam-Eng]]"
+  - "[[Flying-Wild-Hog]]"
+  - "[[Bennett-Foddy]]"
+  - "[[Gabe-Cuzzillo]]"
+  - "[[Maxi-Boch]]"
+  - "[[Sabotage]]"
+  - "[[RuneStorm]]"
+  - "[[Dennaton-Games]]"
+  - "[[Pigeons-at-Play]]"
 ---
 # Overview

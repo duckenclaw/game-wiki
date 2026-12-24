@@ -3,6 +3,28 @@ class: game
 title: Red Dead Redemption 2
 igdb-id: 25076
 cover: co1q1f
+steam-id: 1174180
+steam-tags:
+  - Open World
+  - Story Rich
+  - Western
+  - Multiplayer
+  - Adventure
+  - Action
+  - Realistic
+  - Singleplayer
+  - Shooter
+  - Horses
+  - Beautiful
+  - Atmospheric
+  - Third-Person Shooter
+  - Great Soundtrack
+  - Third Person
+  - Gore
+  - Sandbox
+  - First-Person
+  - FPS
+  - Sexual Content
 game-genre:
   - Shooter
   - Role-playing (RPG)

@@ -3,6 +3,28 @@ class: game
 title: Life Is Strange 2
 igdb-id: 62151
 cover: co1r7p
+steam-id: 532210
+steam-tags:
+  - Choices Matter
+  - Story Rich
+  - Adventure
+  - Singleplayer
+  - Great Soundtrack
+  - Atmospheric
+  - Episodic
+  - Choose Your Own Adventure
+  - Sexual Content
+  - LGBTQ+
+  - Point & Click
+  - Third Person
+  - Walking Simulator
+  - Mystery
+  - Nudity
+  - Puzzle
+  - Comedy
+  - Funny
+  - Emotional
+  - Classic
 game-genre:
   - Adventure
 game-modes:

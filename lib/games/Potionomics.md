@@ -3,6 +3,28 @@ class: game
 title: Potionomics
 igdb-id: 75994
 cover: co2kdr
+steam-id: 1874490
+steam-tags:
+  - Deckbuilding
+  - Dating Sim
+  - Capitalism
+  - Simulation
+  - Fantasy
+  - Female Protagonist
+  - Indie
+  - RPG
+  - Crafting
+  - Resource Management
+  - Card Game
+  - Management
+  - Strategy
+  - Romance
+  - Time Management
+  - Life Sim
+  - LGBTQ+
+  - Wholesome
+  - Singleplayer
+  - Anime
 game-genre:
   - Role-playing (RPG)
   - Simulator

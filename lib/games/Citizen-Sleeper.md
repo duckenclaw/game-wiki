@@ -3,6 +3,28 @@ class: game
 title: Citizen Sleeper
 igdb-id: 152271
 cover: co4zl5
+steam-id: 1578650
+steam-tags:
+  - RPG
+  - Story Rich
+  - Dice
+  - Cyberpunk
+  - Sci-fi
+  - Narrative
+  - Tabletop
+  - Interactive Fiction
+  - "Dystopian "
+  - Text-Based
+  - Indie
+  - Hand-drawn
+  - Space
+  - Multiple Endings
+  - Futuristic
+  - Atmospheric
+  - Exploration
+  - Adventure
+  - Dialogue Heavy
+  - Point & Click
 game-genre:
   - Role-playing (RPG)
   - Adventure

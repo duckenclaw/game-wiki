@@ -3,6 +3,28 @@ class: game
 title: Another Crab's Treasure
 igdb-id: 200903
 cover: co6mrs
+steam-id: 1887840
+steam-tags:
+  - Souls-like
+  - 3D Platformer
+  - Funny
+  - Action RPG
+  - Cartoony
+  - Action-Adventure
+  - Third Person
+  - Atmospheric
+  - Nonlinear
+  - Dark Humor
+  - Open World
+  - RPG
+  - Cute
+  - 3D
+  - Dark Fantasy
+  - Underwater
+  - Lore-Rich
+  - Story Rich
+  - Action
+  - Beat 'em up
 game-genre:
   - Platform
   - Role-playing (RPG)

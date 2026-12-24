@@ -3,6 +3,12 @@ class: game
 title: God Hand
 igdb-id: 114865
 cover: co2kru
+steam-id: 978970
+steam-tags:
+  - Free to Play
+  - Simulation
+  - Action
+  - VR
 game-genre:
   - Simulator
 game-modes:

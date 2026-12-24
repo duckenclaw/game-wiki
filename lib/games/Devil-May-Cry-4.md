@@ -3,6 +3,28 @@ class: game
 title: Devil May Cry 4
 igdb-id: 112
 cover: co1u6n
+steam-id: 329050
+steam-tags:
+  - Action
+  - Hack and Slash
+  - Character Action Game
+  - Great Soundtrack
+  - Singleplayer
+  - Spectacle fighter
+  - Third Person
+  - Stylized
+  - Difficult
+  - Classic
+  - Story Rich
+  - Anime
+  - Adventure
+  - Atmospheric
+  - Beat 'em up
+  - Replay Value
+  - Controller
+  - Female Protagonist
+  - Remake
+  - Demons
 game-genre:
   - Hack and slash/Beat 'em up
   - Adventure

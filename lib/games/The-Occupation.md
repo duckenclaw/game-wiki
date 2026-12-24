@@ -3,6 +3,28 @@ class: game
 title: The Occupation
 igdb-id: 27931
 cover: co1k59
+steam-id: 765880
+steam-tags:
+  - Immersive Sim
+  - Detective
+  - Stealth
+  - Adventure
+  - Indie
+  - Mystery
+  - 1980s
+  - Choices Matter
+  - Thriller
+  - Story Rich
+  - First-Person
+  - Female Protagonist
+  - Puzzle
+  - Singleplayer
+  - Exploration
+  - Alternate History
+  - Atmospheric
+  - Investigation
+  - 3D
+  - Cinematic
 game-genre:
   - Puzzle
   - Adventure

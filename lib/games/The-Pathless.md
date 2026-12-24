@@ -3,6 +3,28 @@ class: game
 title: The Pathless
 igdb-id: 113118
 cover: co2hm5
+steam-id: 1492680
+steam-tags:
+  - Adventure
+  - Exploration
+  - Archery
+  - Singleplayer
+  - Story Rich
+  - Female Protagonist
+  - Atmospheric
+  - Music
+  - 3D Platformer
+  - Family Friendly
+  - Action
+  - Open World
+  - Stylized
+  - Nature
+  - Fantasy
+  - Action-Adventure
+  - Third Person
+  - 3D
+  - Indie
+  - Soundtrack
 game-genre:
   - Role-playing (RPG)
   - Adventure

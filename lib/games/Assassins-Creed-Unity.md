@@ -3,6 +3,28 @@ class: game
 title: Assassin's Creed Unity
 igdb-id: 5606
 cover: co1xiq
+steam-id: 289650
+steam-tags:
+  - Open World
+  - Assassins
+  - Parkour
+  - Co-op
+  - Stealth
+  - Historical
+  - Action
+  - Adventure
+  - Multiplayer
+  - Third Person
+  - Online Co-Op
+  - Singleplayer
+  - Atmospheric
+  - Story Rich
+  - Great Soundtrack
+  - RPG
+  - Action RPG
+  - Tactical
+  - Simulation
+  - Beautiful
 game-genre:
   - Role-playing (RPG)
   - Adventure

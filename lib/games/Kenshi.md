@@ -3,6 +3,28 @@ class: game
 title: Kenshi
 igdb-id: 30225
 cover: coclf6
+steam-id: 233860
+steam-tags:
+  - Open World
+  - Sandbox
+  - Survival
+  - RPG
+  - Immersive Sim
+  - Strategy RPG
+  - Post-apocalyptic
+  - Simulation
+  - Crafting
+  - Management
+  - Samurai
+  - Base Building
+  - Building
+  - Swordplay
+  - Character Customization
+  - Stealth
+  - RTS
+  - Real Time Tactics
+  - Action RPG
+  - Party-Based RPG
 game-genre:
   - Real Time Strategy (RTS)
   - Role-playing (RPG)

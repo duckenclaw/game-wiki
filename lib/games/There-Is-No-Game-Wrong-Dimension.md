@@ -3,6 +3,28 @@ class: game
 title: "There Is No Game: Wrong Dimension"
 igdb-id: 132907
 cover: co2etp
+steam-id: 1240210
+steam-tags:
+  - Indie
+  - Puzzle
+  - Point & Click
+  - Adventure
+  - Pixel Graphics
+  - Funny
+  - Comedy
+  - Casual
+  - Story Rich
+  - Singleplayer
+  - 2D
+  - "Parody "
+  - Interactive Fiction
+  - Romance
+  - Great Soundtrack
+  - Simulation
+  - Remake
+  - RPG
+  - Action
+  - Free to Play
 game-genre:
   - Point-and-click
   - Puzzle

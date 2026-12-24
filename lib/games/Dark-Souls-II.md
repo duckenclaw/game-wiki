@@ -3,6 +3,28 @@ class: game
 title: Dark Souls II
 igdb-id: 2368
 cover: cobysr
+steam-id: 236430
+steam-tags:
+  - Souls-like
+  - RPG
+  - Difficult
+  - Dark Fantasy
+  - Action RPG
+  - Action
+  - Adventure
+  - Exploration
+  - Atmospheric
+  - Co-op
+  - Multiplayer
+  - Fantasy
+  - Epic
+  - PvP
+  - Immersive
+  - Third Person
+  - Replay Value
+  - Open World
+  - Dark
+  - Medieval
 game-genre:
   - Role-playing (RPG)
   - Adventure

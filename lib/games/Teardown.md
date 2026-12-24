@@ -3,6 +3,28 @@ class: game
 title: Teardown
 igdb-id: 122666
 cover: co7avn
+steam-id: 1167630
+steam-tags:
+  - Destruction
+  - Physics
+  - Sandbox
+  - Voxel
+  - Multiplayer
+  - Heist
+  - Singleplayer
+  - First-Person
+  - Indie
+  - Replay Value
+  - Co-op
+  - Mod
+  - 3D
+  - Co-op Campaign
+  - Simulation
+  - Action
+  - Driving
+  - Realistic
+  - Puzzle
+  - Racing
 game-genre:
   - Puzzle
   - Simulator

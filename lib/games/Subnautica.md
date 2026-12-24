@@ -3,6 +3,28 @@ class: game
 title: Subnautica
 igdb-id: 9254
 cover: coa938
+steam-id: 264710
+steam-tags:
+  - Open World Survival Craft
+  - Survival
+  - Horror
+  - Underwater
+  - Open World
+  - Exploration
+  - Crafting
+  - Singleplayer
+  - Base Building
+  - Adventure
+  - First-Person
+  - Multiplayer
+  - Sci-fi
+  - Atmospheric
+  - Aliens
+  - Sandbox
+  - Survival Horror
+  - VR
+  - Indie
+  - Action
 game-genre:
   - Adventure
   - Indie

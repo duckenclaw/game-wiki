@@ -3,6 +3,28 @@ class: game
 title: Dying Light
 igdb-id: 3042
 cover: co65yq
+steam-id: 239140
+steam-tags:
+  - Zombies
+  - Survival Horror
+  - Horror
+  - Online Co-Op
+  - Open World
+  - Parkour
+  - First-Person
+  - Survival
+  - Gore
+  - Open World Survival Craft
+  - Action
+  - FPS
+  - Multiplayer
+  - PvE
+  - Stealth
+  - PvP
+  - Post-apocalyptic
+  - Story Rich
+  - Action RPG
+  - Hack and Slash
 game-genre:
   - Shooter
   - Role-playing (RPG)

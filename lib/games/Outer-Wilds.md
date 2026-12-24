@@ -3,6 +3,28 @@ class: game
 title: Outer Wilds
 igdb-id: 11737
 cover: co65ac
+steam-id: 753640
+steam-tags:
+  - Exploration
+  - Space
+  - Mystery
+  - Story Rich
+  - Adventure
+  - Great Soundtrack
+  - Atmospheric
+  - Puzzle
+  - Open World
+  - Singleplayer
+  - Indie
+  - Horror
+  - Sci-fi
+  - First-Person
+  - Beautiful
+  - Psychological Horror
+  - Epic
+  - 3D
+  - Simulation
+  - Action
 game-genre:
   - Puzzle
   - Simulator

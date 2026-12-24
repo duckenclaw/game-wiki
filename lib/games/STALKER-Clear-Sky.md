@@ -3,6 +3,28 @@ class: game
 title: "S.T.A.L.K.E.R.: Clear Sky"
 igdb-id: 4840
 cover: co5pz9
+steam-id: 20510
+steam-tags:
+  - Open World
+  - Atmospheric
+  - Post-apocalyptic
+  - FPS
+  - Survival
+  - Action
+  - First-Person
+  - RPG
+  - Shooter
+  - Singleplayer
+  - Survival Horror
+  - Adventure
+  - Horror
+  - Multiplayer
+  - Sci-fi
+  - Classic
+  - Moddable
+  - Zombies
+  - Inventory Management
+  - Sandbox
 game-genre:
   - Shooter
   - Role-playing (RPG)

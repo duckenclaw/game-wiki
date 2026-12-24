@@ -2,6 +2,28 @@
 class: game
 title: Baldur's Gate III
 cover: co670h
+steam-id: 1086940
+steam-tags:
+  - RPG
+  - Character Customization
+  - Choices Matter
+  - Turn-Based Combat
+  - Story Rich
+  - Sexual Content
+  - CRPG
+  - Fantasy
+  - Adventure
+  - Romance
+  - Online Co-Op
+  - Multiplayer
+  - Nudity
+  - Strategy
+  - Singleplayer
+  - Co-op Campaign
+  - Class-Based
+  - Dark Fantasy
+  - Combat
+  - LGBTQ+
 igdb-id: 119171
 game-genre:
   - Role-playing (RPG)

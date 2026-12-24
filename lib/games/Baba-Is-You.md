@@ -3,6 +3,28 @@ class: game
 title: Baba Is You
 igdb-id: 76638
 cover: co2hqt
+steam-id: 736260
+steam-tags:
+  - Puzzle
+  - Indie
+  - Difficult
+  - Singleplayer
+  - Logic
+  - Pixel Graphics
+  - Cute
+  - Sokoban
+  - 2D
+  - Programming
+  - Great Soundtrack
+  - Minimalist
+  - Level Editor
+  - Casual
+  - Top-Down
+  - Surreal
+  - Strategy
+  - Retro
+  - Atmospheric
+  - Funny
 game-genre:
   - Puzzle
   - Strategy

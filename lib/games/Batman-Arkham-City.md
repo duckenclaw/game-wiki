@@ -3,6 +3,28 @@ class: game
 title: "Batman: Arkham City"
 igdb-id: 501
 cover: co1voh
+steam-id: 200260
+steam-tags:
+  - Action
+  - Open World
+  - Stealth
+  - Superhero
+  - Adventure
+  - Third Person
+  - Singleplayer
+  - Beat 'em up
+  - Comic Book
+  - Detective
+  - Story Rich
+  - Atmospheric
+  - Fighting
+  - Action-Adventure
+  - Cinematic
+  - Controller
+  - Sandbox
+  - Metroidvania
+  - Great Soundtrack
+  - RPG
 game-genre:
   - Hack and slash/Beat 'em up
   - Adventure

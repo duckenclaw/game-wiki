@@ -5,6 +5,7 @@ games:
   - "[[Metaphor-ReFantazio]]"
   - "[[Persona-3-Reload]]"
   - "[[Persona-4-Revival]]"
+  - "[[Shin-Megami-Tensei-III-Nocturne-HD-Remaster]]"
 studios:
   - "[[Atlus]]"
   - "[[Studio-Zero]]"

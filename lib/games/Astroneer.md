@@ -3,6 +3,28 @@ class: game
 title: Astroneer
 igdb-id: 13205
 cover: cobyfe
+steam-id: 361420
+steam-tags:
+  - Multiplayer
+  - Open World Survival Craft
+  - Open World
+  - Space
+  - Survival
+  - Exploration
+  - Base Building
+  - Co-op
+  - Sandbox
+  - Adventure
+  - Building
+  - Crafting
+  - Automation
+  - Sci-fi
+  - Singleplayer
+  - Third Person
+  - Colorful
+  - Atmospheric
+  - Simulation
+  - Indie
 game-genre:
   - Simulator
   - Adventure

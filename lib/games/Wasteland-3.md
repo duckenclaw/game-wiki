@@ -3,6 +3,28 @@ class: game
 title: Wasteland 3
 igdb-id: 24863
 cover: co2620
+steam-id: 719040
+steam-tags:
+  - CRPG
+  - Character Customization
+  - Choices Matter
+  - Story Rich
+  - Post-apocalyptic
+  - RPG
+  - Sexual Content
+  - Violent
+  - Tactical RPG
+  - Turn-Based Tactics
+  - Party-Based RPG
+  - Isometric
+  - Turn-Based
+  - Turn-Based Combat
+  - Strategy
+  - Open World
+  - Tactical
+  - Sci-fi
+  - Co-op
+  - Online Co-Op
 game-genre:
   - Role-playing (RPG)
   - Strategy

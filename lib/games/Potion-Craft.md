@@ -3,6 +3,28 @@ class: game
 title: Potion Craft
 igdb-id: 142941
 cover: co2pow
+steam-id: 1210320
+steam-tags:
+  - Crafting
+  - Singleplayer
+  - Relaxing
+  - Simulation
+  - Medieval
+  - Management
+  - Indie
+  - 2D
+  - Resource Management
+  - Sandbox
+  - Casual
+  - Life Sim
+  - RPG
+  - Hand-drawn
+  - Trading
+  - Farming Sim
+  - Point & Click
+  - Choices Matter
+  - Historical
+  - Capitalism
 game-genre:
   - Puzzle
   - Role-playing (RPG)

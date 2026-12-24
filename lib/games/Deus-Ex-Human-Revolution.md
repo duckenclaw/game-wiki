@@ -3,6 +3,28 @@ class: game
 title: "Deus Ex: Human Revolution"
 igdb-id: 43
 cover: co1rd2
+steam-id: 238010
+steam-tags:
+  - Cyberpunk
+  - Stealth
+  - RPG
+  - Sci-fi
+  - FPS
+  - Action
+  - Singleplayer
+  - Story Rich
+  - Great Soundtrack
+  - Transhumanism
+  - "Dystopian "
+  - First-Person
+  - Atmospheric
+  - Immersive Sim
+  - Adventure
+  - Inventory Management
+  - Immersive
+  - Shooter
+  - Futuristic
+  - Replay Value
 game-genre:
   - Shooter
   - Puzzle

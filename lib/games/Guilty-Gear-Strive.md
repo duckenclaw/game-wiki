@@ -3,6 +3,28 @@ class: game
 title: "Guilty Gear: Strive"
 igdb-id: 125764
 cover: co2lby
+steam-id: 1384160
+steam-tags:
+  - Fighting
+  - 2D Fighter
+  - Great Soundtrack
+  - Anime
+  - PvP
+  - 2.5D
+  - Arcade
+  - Multiplayer
+  - Lore-Rich
+  - Action
+  - 2D
+  - Local Multiplayer
+  - Story Rich
+  - LGBTQ+
+  - 3D
+  - Combat
+  - Fantasy
+  - Cinematic
+  - Casual
+  - Singleplayer
 game-genre:
 game-modes:
   - Single player

@@ -3,6 +3,28 @@ class: game
 title: "Clair Obscur: Expedition 33"
 igdb-id: 305152
 cover: co9gam
+steam-id: 1903340
+steam-tags:
+  - Turn-Based Combat
+  - Story Rich
+  - Fantasy
+  - Great Soundtrack
+  - RPG
+  - Singleplayer
+  - JRPG
+  - Exploration
+  - Lore-Rich
+  - Adventure
+  - Party-Based RPG
+  - Dark Fantasy
+  - 3D
+  - Action RPG
+  - Souls-like
+  - Character Customization
+  - Post-apocalyptic
+  - Action
+  - Indie
+  - Artificial Intelligence
 game-genre:
   - Role-playing (RPG)
   - Adventure

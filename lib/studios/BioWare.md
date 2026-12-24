@@ -7,6 +7,7 @@ games:
   - "[[Mass-Effect-3]]"
   - "[[Dragon-Age-The-Veilguard]]"
   - "[[Star-Wars-Knight-of-the-Old-Republic]]"
+  - "[[Mass-Effect-Legendary-Edition]]"
 studios:
 ---
 # Overview

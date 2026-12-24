@@ -3,6 +3,28 @@ class: game
 title: Stranger Than Heaven
 igdb-id: 325599
 cover: cobu6l
+steam-id: 4260840
+steam-tags:
+  - Action-Adventure
+  - Action RPG
+  - Story Rich
+  - Combat
+  - Open World
+  - Crime
+  - Historical
+  - Realistic
+  - Dark
+  - Noir
+  - Cinematic
+  - Fighting
+  - Spectacle fighter
+  - Atmospheric
+  - Third Person
+  - 3D
+  - Action
+  - Singleplayer
+  - Adventure
+  - Great Soundtrack
 game-genre:
   - Fighting
   - Puzzle

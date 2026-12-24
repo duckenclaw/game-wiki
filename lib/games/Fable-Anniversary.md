@@ -3,6 +3,28 @@ class: game
 title: Fable Anniversary
 igdb-id: 7658
 cover: co22lr
+steam-id: 288470
+steam-tags:
+  - RPG
+  - Open World
+  - Fantasy
+  - Singleplayer
+  - Adventure
+  - Classic
+  - Choices Matter
+  - Action RPG
+  - Remake
+  - Atmospheric
+  - Third Person
+  - Story Rich
+  - Character Customization
+  - Action
+  - Comedy
+  - Great Soundtrack
+  - Medieval
+  - Magic
+  - Sandbox
+  - Funny
 game-genre:
   - Role-playing (RPG)
   - Adventure

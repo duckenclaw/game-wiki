@@ -3,6 +3,28 @@ class: game
 title: "Enderal: Forgotten Stories"
 igdb-id: 109367
 cover: co2vjz
+steam-id: [933480, 976620]
+steam-tags:
+  - RPG
+  - Adventure
+  - Free to Play
+  - Action
+  - Open World
+  - Story Rich
+  - Singleplayer
+  - Fantasy
+  - Mod
+  - Atmospheric
+  - Great Soundtrack
+  - Dark Fantasy
+  - Lore-Rich
+  - Exploration
+  - First-Person
+  - Psychological
+  - Violent
+  - Gore
+  - Dark
+  - Replay Value
 game-genre:
   - Role-playing (RPG)
   - Adventure

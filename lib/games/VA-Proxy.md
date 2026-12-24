@@ -3,6 +3,28 @@ class: game
 title: V.A Proxy
 igdb-id: 207718
 cover: co8xy3
+steam-id: 2063390
+steam-tags:
+  - Hack and Slash
+  - Action RPG
+  - Souls-like
+  - Open World
+  - Action-Adventure
+  - 3D
+  - Post-apocalyptic
+  - Immersive Sim
+  - Action
+  - Mechs
+  - "Dystopian "
+  - Choices Matter
+  - Multiple Endings
+  - Sci-fi
+  - Stylized
+  - Combat
+  - Futuristic
+  - Singleplayer
+  - Adventure
+  - Fighting
 game-genre:
   - Hack and slash/Beat 'em up
   - Adventure

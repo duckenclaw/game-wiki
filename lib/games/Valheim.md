@@ -3,6 +3,28 @@ class: game
 title: Valheim
 igdb-id: 104967
 cover: cocygu
+steam-id: 892970
+steam-tags:
+  - Open World Survival Craft
+  - Survival
+  - Online Co-Op
+  - Open World
+  - Multiplayer
+  - Building
+  - Crafting
+  - Base Building
+  - Exploration
+  - Co-op
+  - Adventure
+  - Difficult
+  - Mythology
+  - Sandbox
+  - PvE
+  - Third Person
+  - Action
+  - Singleplayer
+  - Indie
+  - Early Access
 game-genre:
   - Role-playing (RPG)
   - Adventure

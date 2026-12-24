@@ -3,6 +3,28 @@ class: game
 title: Disco Elysium
 igdb-id: 26472
 cover: co1sfj
+steam-id: 632470
+steam-tags:
+  - RPG
+  - Story Rich
+  - Choices Matter
+  - Detective
+  - Isometric
+  - Atmospheric
+  - Singleplayer
+  - Point & Click
+  - CRPG
+  - Noir
+  - Surreal
+  - Visual Novel
+  - Funny
+  - Exploration
+  - Indie
+  - Adventure
+  - Open World
+  - Character Customization
+  - Sexual Content
+  - Great Soundtrack
 game-genre:
   - Role-playing (RPG)
   - Adventure

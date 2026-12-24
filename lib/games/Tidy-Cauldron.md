@@ -3,6 +3,28 @@ class: game
 title: Tidy Cauldron
 igdb-id: 288613
 cover: co83g5
+steam-id: 2708320
+steam-tags:
+  - Puzzle
+  - Casual
+  - Magic
+  - Pixel Graphics
+  - Relaxing
+  - Cozy
+  - Cute
+  - Funny
+  - Atmospheric
+  - Horror
+  - Wholesome
+  - Colorful
+  - Cats
+  - Dogs
+  - Family Friendly
+  - Singleplayer
+  - Dark
+  - Comedy
+  - 2D
+  - Stylized
 game-genre:
   - Puzzle
   - Indie

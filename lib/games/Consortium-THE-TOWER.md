@@ -3,6 +3,21 @@ class: game
 title: "Consortium: The Tower"
 igdb-id: 18736
 cover: co23mp
+steam-id: 626250
+steam-tags:
+  - RPG
+  - Early Access
+  - Immersive Sim
+  - Indie
+  - Action
+  - Adventure
+  - Simulation
+  - Sci-fi
+  - Choices Matter
+  - Singleplayer
+  - Story Rich
+  - FPS
+  - First-Person
 game-genre:
   - Shooter
   - Role-playing (RPG)

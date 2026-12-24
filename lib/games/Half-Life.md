@@ -3,6 +3,28 @@ class: game
 title: Half-Life
 igdb-id: 231
 cover: coc2ea
+steam-id: 70
+steam-tags:
+  - FPS
+  - Classic
+  - 1990's
+  - Sci-fi
+  - Singleplayer
+  - Multiplayer
+  - Shooter
+  - Action
+  - First-Person
+  - Aliens
+  - Silent Protagonist
+  - Story Rich
+  - Atmospheric
+  - Gore
+  - Retro
+  - Moddable
+  - Adventure
+  - Action-Adventure
+  - Difficult
+  - PvP
 game-genre:
   - Shooter
   - Adventure

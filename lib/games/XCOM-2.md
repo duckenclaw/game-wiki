@@ -3,6 +3,28 @@ class: game
 title: XCOM 2
 igdb-id: 10919
 cover: co1mvj
+steam-id: 268500
+steam-tags:
+  - Strategy
+  - Turn-Based Combat
+  - Tactical
+  - Character Customization
+  - RPG
+  - Turn-Based Tactics
+  - Singleplayer
+  - Sci-fi
+  - War
+  - Military
+  - PvE
+  - Isometric
+  - Perma Death
+  - Post-apocalyptic
+  - Turn-Based Strategy
+  - Turn-Based
+  - Alternate History
+  - Grid-Based Movement
+  - Top-Down
+  - Logic
 game-genre:
   - Role-playing (RPG)
   - Strategy

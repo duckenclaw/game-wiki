@@ -3,6 +3,28 @@ class: game
 title: Coral Island
 igdb-id: 143061
 cover: co5ftd
+steam-id: 1158160
+steam-tags:
+  - Farming Sim
+  - Life Sim
+  - Dating Sim
+  - Relaxing
+  - Simulation
+  - Agriculture
+  - RPG
+  - Character Customization
+  - Crafting
+  - Singleplayer
+  - Open World
+  - Building
+  - Sandbox
+  - Casual
+  - Indie
+  - Adventure
+  - LGBTQ+
+  - Fishing
+  - Mining
+  - Multiplayer
 game-genre:
   - Role-playing (RPG)
   - Simulator

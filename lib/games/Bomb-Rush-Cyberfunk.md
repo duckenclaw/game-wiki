@@ -3,6 +3,28 @@ class: game
 title: Bomb Rush Cyberfunk
 igdb-id: 135940
 cover: co6ya8
+steam-id: 1353230
+steam-tags:
+  - 3D Platformer
+  - Action
+  - Stylized
+  - Adventure
+  - Parkour
+  - Colorful
+  - Great Soundtrack
+  - Cyberpunk
+  - 3D
+  - Futuristic
+  - Cartoon
+  - Anime
+  - Flight
+  - Walking Simulator
+  - Relaxing
+  - Indie
+  - Singleplayer
+  - Transhumanism
+  - Skating
+  - Score Attack
 game-genre:
   - Platform
   - Role-playing (RPG)

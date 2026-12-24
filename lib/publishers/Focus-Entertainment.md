@@ -10,6 +10,7 @@ games:
   - "[[A-Plague-Tale-Innocence]]"
   - "[[A-Plague-Tale-Requiem]]"
   - "[[Vampyr]]"
+  - "[[Call-of-Juarez]]"
 studios:
   - "[[Mundfish]]"
   - "[[Auroch-Digital]]"
@@ -20,5 +21,6 @@ studios:
   - "[[Asobo-Studio]]"
   - "[[Dontnod-Eleven]]"
   - "[[DON'T-NOD]]"
+  - "[[Techland]]"
 ---
 # Overview

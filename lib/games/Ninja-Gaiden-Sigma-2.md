@@ -3,6 +3,24 @@ class: game
 title: Ninja Gaiden Sigma 2
 igdb-id: 7385
 cover: co2ymx
+steam-id: 1580790
+steam-tags:
+  - Action
+  - Violent
+  - Gore
+  - Hack and Slash
+  - Adventure
+  - Ninja
+  - Singleplayer
+  - Character Action Game
+  - Difficult
+  - Spectacle fighter
+  - Sexual Content
+  - Nudity
+  - Controller
+  - Third Person
+  - Female Protagonist
+  - Action-Adventure
 game-genre:
   - Hack and slash/Beat em up
   - Adventure

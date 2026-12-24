@@ -3,6 +3,28 @@ class: game
 title: CrossCode
 igdb-id: 35282
 cover: co28wy
+steam-id: 368340
+steam-tags:
+  - Action RPG
+  - Pixel Graphics
+  - RPG
+  - Female Protagonist
+  - Puzzle
+  - Singleplayer
+  - Indie
+  - 2D
+  - Great Soundtrack
+  - Story Rich
+  - Adventure
+  - Sci-fi
+  - Action
+  - Retro
+  - Anime
+  - JRPG
+  - Action-Adventure
+  - Difficult
+  - Cyberpunk
+  - Open World
 game-genre:
   - Shooter
   - Puzzle

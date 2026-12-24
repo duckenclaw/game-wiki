@@ -3,6 +3,28 @@ class: game
 title: "Citizen Sleeper 2: Starward Vector"
 igdb-id: 252853
 cover: co9hpi
+steam-id: 2442460
+steam-tags:
+  - RPG
+  - Cyberpunk
+  - Story Rich
+  - Dice
+  - Sci-fi
+  - Narrative
+  - Tabletop
+  - Hand-drawn
+  - Interactive Fiction
+  - "Dystopian "
+  - Text-Based
+  - Multiple Endings
+  - Space
+  - Futuristic
+  - Exploration
+  - Atmospheric
+  - Dialogue Heavy
+  - Indie
+  - Adventure
+  - Point & Click
 game-genre:
   - Role-playing (RPG)
   - Adventure

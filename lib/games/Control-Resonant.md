@@ -3,6 +3,28 @@ class: game
 title: Control Resonant
 igdb-id: 225582
 cover: coc64f
+steam-id: 3669870
+steam-tags:
+  - Hack and Slash
+  - Action RPG
+  - Story Rich
+  - Supernatural
+  - Lore-Rich
+  - Cinematic
+  - Third Person
+  - Atmospheric
+  - Surreal
+  - Sci-fi
+  - Action
+  - Open World
+  - Post-apocalyptic
+  - Action-Adventure
+  - 3D Platformer
+  - Superhero
+  - Singleplayer
+  - RPG
+  - Sequel
+  - Adventure
 game-genre:
   - Role-playing (RPG)
   - Hack and slash/Beat em up

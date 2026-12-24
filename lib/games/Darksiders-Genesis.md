@@ -3,6 +3,28 @@ class: game
 title: Darksiders Genesis
 igdb-id: 119244
 cover: co1n1f
+steam-id: 710920
+steam-tags:
+  - Action
+  - Adventure
+  - Hack and Slash
+  - Co-op
+  - Local Co-Op
+  - Multiplayer
+  - Isometric
+  - Top-Down
+  - Action RPG
+  - RPG
+  - Dungeon Crawler
+  - Loot
+  - Gore
+  - Split Screen
+  - Top-Down Shooter
+  - Singleplayer
+  - Fantasy
+  - Great Soundtrack
+  - Puzzle
+  - Twin Stick Shooter
 game-genre:
   - Role-playing (RPG)
   - Hack and slash/Beat em up

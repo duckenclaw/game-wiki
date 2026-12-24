@@ -3,6 +3,22 @@ class: game
 title: Diceomancer
 igdb-id: 267805
 cover: co7qf8
+steam-id: 2501600
+steam-tags:
+  - Strategy
+  - Card Game
+  - Card Battler
+  - Roguelike Deckbuilder
+  - Colorful
+  - Deckbuilding
+  - Roguelike
+  - First-Person
+  - Singleplayer
+  - Indie
+  - Casual
+  - Dice
+  - Roguelite
+  - Hand-drawn
 game-genre:
   - Strategy
   - Indie

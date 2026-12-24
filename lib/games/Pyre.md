@@ -3,6 +3,28 @@ class: game
 title: Pyre
 igdb-id: 18822
 cover: co9ttv
+steam-id: 462770
+steam-tags:
+  - Indie
+  - RPG
+  - Great Soundtrack
+  - Story Rich
+  - Action
+  - Visual Novel
+  - Atmospheric
+  - Fantasy
+  - Hand-drawn
+  - Choices Matter
+  - Singleplayer
+  - Colorful
+  - Adventure
+  - Party-Based RPG
+  - Local Multiplayer
+  - Lore-Rich
+  - Multiple Endings
+  - Interactive Fiction
+  - Stylized
+  - Music
 game-genre:
   - Role-playing (RPG)
   - Adventure

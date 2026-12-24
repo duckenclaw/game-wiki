@@ -3,6 +3,28 @@ class: game
 title: Darkest Dungeon
 igdb-id: 8965
 cover: coaaw2
+steam-id: 262060
+steam-tags:
+  - Turn-Based Combat
+  - Dungeon Crawler
+  - Dark Fantasy
+  - Roguelike
+  - RPG
+  - Lovecraftian
+  - Difficult
+  - Turn-Based
+  - Singleplayer
+  - Perma Death
+  - Strategy
+  - Atmospheric
+  - Dark
+  - Indie
+  - 2D
+  - Roguelite
+  - Horror
+  - Gothic
+  - Fantasy
+  - Great Soundtrack
 game-genre:
   - Role-playing (RPG)
   - Strategy

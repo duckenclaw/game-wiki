@@ -3,6 +3,28 @@ class: game
 title: Pillars of Eternity
 igdb-id: 1593
 cover: co8tzg
+steam-id: 291650
+steam-tags:
+  - RPG
+  - Isometric
+  - Fantasy
+  - Story Rich
+  - CRPG
+  - Singleplayer
+  - Party-Based RPG
+  - Real-Time with Pause
+  - Adventure
+  - Character Customization
+  - Dark Fantasy
+  - Atmospheric
+  - Open World
+  - Exploration
+  - Classic
+  - Great Soundtrack
+  - Strategy
+  - Indie
+  - Choices Matter
+  - Dwarves
 game-genre:
   - Role-playing (RPG)
   - Strategy

@@ -1,0 +1,86 @@
+---
+class: game
+title: FireFall
+igdb-id: 3013
+cover: co2jkf
+steam-id: 227700
+game-genre:
+  - Shooter
+  - Role-playing (RPG)
+  - Adventure
+game-modes:
+  - Multiplayer
+  - Co-operative
+  - Massively Multiplayer Online (MMO)
+game-genre-tags:
+  - futuristic warfare
+  - future
+  - soldier
+  - robots
+  - run and gun
+  - steam
+  - online
+  - class-based
+  - giant insects
+  - day/night cycle
+  - steam achievements
+  - digital distribution
+  - pre-release public testing
+  - leveling up
+  - voice acting
+  - upgradeable weapons
+  - loot gathering
+  - microtransaction
+  - player vs player
+  - player vs environment
+  - useable vehicles
+  - gamescom 2013
+  - squad
+  - british accent
+  - splash damage
+  - pax east 2012
+  - pax prime 2012
+  - persistent world
+  - raiding
+  - pax prime 2010
+  - pax prime 2011
+  - pax east 2011
+  - in-app purchases
+game-themes:
+  - Action
+  - Fantasy
+  - Science fiction
+  - Sandbox
+  - Open world
+  - Warfare
+player-perspective:
+  - First person
+  - Third person
+engine: Offset Engine
+developer:
+  - "[[Red-5-Studios]]"
+publisher:
+  - "[[Red-5-Studios]]"
+director:
+release: 2013-07-09
+release-precision: day
+release-human: "Jul 09, 2013"
+approximate-time: 
+---
+
+# Gameplay
+Firefall is a massively multiplayer online team-based action shooter role-playing computer game from Red 5 Studios, a studio founded by Mark Kern. It is currently in its open beta stage and it will attempt to mix elements from the MMORPG and MMOFPS genres when it is released.
+
+This game should not be confused with the Macintosh game from Pangea Software that was rereleased as shareware on June 13 in 2000.
+
+# Synopsis
+Firefall is an event that takes place almost 200 years in the future. An asteroid was predicted to fly right next to Earth and be a near miss. However, the asteroid instead entered the gravity well of the Moon and shattered. Many of these shards began to slam into the Earth while the bulk of the asteroid entered a low, descending orbit around the Earth, pelting it with even more debris that continued to break off of the asteroid. Eventually the asteroid itself crashed into the Earth, and with this event, plummeted mankind into a new dark age known as the Nine Year Winter. Many of the larger governments fragmented during this time, while other nations bound together, forming a strong, unified alliance.
+However, during this dark age, scientists in Japan stumbled upon a new element called crystite. What they first observed was not real crystite, but seed crystite. Only later when sifting through the crash site were they able to find this new element, but only a gram or two was actually uncovered through the sifting of the earth. Many of the studies on crystite showed that it turns the known laws of physics on their head, and crystite quickly became a way to generate a massive amount of power with almost unlimited potential. Soon it became the primary power source in the world and a new golden age came to pass. However, crystite is a foreign element that came from the asteroid that impacted into the Earth, and although it is a resource potentially without limits, the world wanted more.
+Humanity was able to plot the trajectory of the asteroid and figure out that the asteroid came from the star system of Alpha Centauri. Space-faring ships were then built and sent out on the long journey to discover the source of the original crystite. After four years of space travel, the first colonists arrive and find a world with an abundance of crystite. The first colony was created and established with the name Alpha Prime. As the first massive load of crystite arrived back on earth, seven more ships were created and began to ferry resources between the two star systems.
+Despite this new source of energy, the world governments begin to fear that with their reliance on crystite, if there was ever a revolt on Alpha Prime, they could potentially bring Earth to its knees. Fearing this, they began to create and perfect a technology called arcfolding which effectively creates a wormhole capable of transporting matter large distances in a short time. The first tests, however, showed that whatever was moved using arcfolding technology would freeze to almost absolute zero. Eventually, an energy field was created and was able to shield organic life; the first successful test was a mouse sent from Cambridge to San Francisco with only a location deviation of 0.2 millimeters. With this technology, instead of ships taking an eight-year round trip voyage, a ship could do each leg of the journey in as little as eight days.
+And so the creation of the Arclight came to pass. With the resources and collaboration of the entire world, the creation of the ship took only a few years from start to finish. A huge ship roughly the size of a small city with two massive crystite reactors to assist with safely arcfolding the crew and all those inside. It was meant to be a symbol of power over Alpha Prime and to serve as a headquarters from which Earth could secure its future. However, something went dreadfully wrong with its maiden launch.
+The Arclight attempted its first arcfold from a Lagrange point in its orbit for stability purposes. As the Arclight began to fold space it created what seemed to be a large tear in the fabric of the universe from which The Melding, a giant energy storm, began to pour out of the rift. The Melding itself has now settled in swaths across the Earth, leaving only small pockets of the Earth habitable.
+The Melding mutates and transforms all life and even the terrain of the planet. Recently, humanity has come under attack by a race calling themselves The Chosen, who have emerged from The Melding. The player takes on the role of a surviving member of the human race in the fight to push back The Chosen and to rid the Earth of The Melding.[1]
+At this point in time it is known that the Arclight itself crashed in Fortaleza, Brazil, but the field the Arclight generates from the seed crystite powering its still active engines has been able to keep The Melding at bay. Engineers are scared to cannibalize the Arclight because the field residue, known as a STIZ bubble, is vital to Fortaleza and doing so would surely jeopardize all those living under its protection.
+
+# Mechanics

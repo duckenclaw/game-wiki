@@ -3,6 +3,28 @@ class: game
 title: "NeoDuel: Backpack Monsters"
 igdb-id: 280123
 cover: co8swi
+steam-id: 2693940
+steam-tags:
+  - Resource Management
+  - Retro
+  - RPG
+  - 1990's
+  - Party-Based RPG
+  - Board Game
+  - Auto Battler
+  - Inventory Management
+  - Strategy
+  - Turn-Based Tactics
+  - Asynchronous Multiplayer
+  - Turn-Based Strategy
+  - PvP
+  - Deckbuilding
+  - Colorful
+  - Creature Collector
+  - Anime
+  - Tactical
+  - Casual
+  - Cute
 game-genre:
   - Role-playing (RPG)
   - Strategy

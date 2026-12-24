@@ -3,6 +3,28 @@ class: game
 title: Absolver
 igdb-id: 19333
 cover: co45wq
+steam-id: 473690
+steam-tags:
+  - Fighting
+  - Martial Arts
+  - Action
+  - Multiplayer
+  - PvP
+  - Open World
+  - Adventure
+  - Indie
+  - PvE
+  - Online Co-Op
+  - RPG
+  - Character Customization
+  - Difficult
+  - Co-op
+  - Swordplay
+  - Singleplayer
+  - MMORPG
+  - Massively Multiplayer
+  - Souls-like
+  - Atmospheric
 game-genre:
   - Fighting
   - Role-playing (RPG)

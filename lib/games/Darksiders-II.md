@@ -3,6 +3,28 @@ class: game
 title: Darksiders II
 igdb-id: 1269
 cover: co1wi5
+steam-id: 50650
+steam-tags:
+  - Action
+  - Adventure
+  - RPG
+  - Hack and Slash
+  - Third Person
+  - Open World
+  - Fantasy
+  - Singleplayer
+  - Loot
+  - Action RPG
+  - Great Soundtrack
+  - Controller
+  - Spectacle fighter
+  - Puzzle
+  - Stylized
+  - Metroidvania
+  - Beat 'em up
+  - Action-Adventure
+  - Post-apocalyptic
+  - Platformer
 game-genre:
   - Role-playing (RPG)
   - Hack and slash/Beat 'em up

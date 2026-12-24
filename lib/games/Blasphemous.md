@@ -3,6 +3,28 @@ class: game
 title: Blasphemous
 igdb-id: 26820
 cover: cob0xj
+steam-id: 774361
+steam-tags:
+  - Metroidvania
+  - Souls-like
+  - Pixel Graphics
+  - Dark Fantasy
+  - Gore
+  - 2D
+  - Violent
+  - Indie
+  - Difficult
+  - Action
+  - Platformer
+  - Singleplayer
+  - Adventure
+  - Gothic
+  - Horror
+  - Lore-Rich
+  - Great Soundtrack
+  - Side Scroller
+  - Nudity
+  - Hack and Slash
 game-genre:
   - Platform
   - Role-playing (RPG)

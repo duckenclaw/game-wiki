@@ -3,6 +3,28 @@ class: game
 title: Life Is Strange
 igdb-id: 7599
 cover: co1r8e
+steam-id: 319630
+steam-tags:
+  - Story Rich
+  - Choices Matter
+  - Great Soundtrack
+  - Female Protagonist
+  - Time Travel
+  - Atmospheric
+  - Episodic
+  - Singleplayer
+  - Adventure
+  - Time Manipulation
+  - Multiple Endings
+  - Mystery
+  - Third Person
+  - Point & Click
+  - Indie
+  - Walking Simulator
+  - Casual
+  - Action
+  - LGBTQ+
+  - Memes
 game-genre:
   - Adventure
 game-modes:

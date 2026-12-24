@@ -2,6 +2,28 @@
 class: game
 title: "Warhammer 40,000: Battle Sister"
 cover: coa0a7
+steam-id: 1733890
+steam-tags:
+  - Action
+  - VR
+  - FPS
+  - Shooter
+  - Action-Adventure
+  - Story Rich
+  - Singleplayer
+  - Online Co-Op
+  - PvE
+  - Female Protagonist
+  - 6DOF
+  - Sci-fi
+  - Atmospheric
+  - Dark
+  - Adventure
+  - Dark Fantasy
+  - Combat
+  - Tactical
+  - Bullet Time
+  - Gothic
 igdb-id: 146646
 game-genre:
   - Shooter

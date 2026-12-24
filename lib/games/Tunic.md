@@ -3,6 +3,28 @@ class: game
 title: Tunic
 igdb-id: 23733
 cover: td1t8kb33gyo8mvhl2pc
+steam-id: 553420
+steam-tags:
+  - Exploration
+  - Puzzle
+  - Souls-like
+  - Metroidvania
+  - Cute
+  - Isometric
+  - Action-Adventure
+  - Difficult
+  - RPG
+  - 3D
+  - Action RPG
+  - Top-Down
+  - Atmospheric
+  - Colorful
+  - Nonlinear
+  - Fantasy
+  - Indie
+  - Action
+  - Stylized
+  - Controller
 game-genre:
   - Puzzle
   - Role-playing (RPG)

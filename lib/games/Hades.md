@@ -3,6 +3,28 @@ class: game
 title: Hades
 igdb-id: 113112
 cover: cob9kr
+steam-id: 1145360
+steam-tags:
+  - Action Roguelike
+  - Roguelite
+  - Hack and Slash
+  - Indie
+  - Mythology
+  - Action
+  - Roguelike
+  - Singleplayer
+  - Great Soundtrack
+  - Story Rich
+  - Dungeon Crawler
+  - RPG
+  - Replay Value
+  - Isometric
+  - Difficult
+  - Hand-drawn
+  - Action RPG
+  - Atmospheric
+  - LGBTQ+
+  - Perma Death
 game-genre:
   - Role-playing (RPG)
   - Hack and slash/Beat 'em up

@@ -3,6 +3,28 @@ class: game
 title: Indika
 igdb-id: 166824
 cover: co85mc
+steam-id: 1373960
+steam-tags:
+  - Surreal
+  - Puzzle
+  - Story Rich
+  - Horror
+  - Third Person
+  - Psychedelic
+  - Psychological
+  - Dark
+  - Exploration
+  - Cinematic
+  - Mystery
+  - Female Protagonist
+  - Adventure
+  - Walking Simulator
+  - Linear
+  - Singleplayer
+  - Atmospheric
+  - Dialogue Heavy
+  - Stealth
+  - Noir
 game-genre:
   - Puzzle
   - Adventure

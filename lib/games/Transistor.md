@@ -3,6 +3,28 @@ class: game
 title: Transistor
 igdb-id: 3022
 cover: cob23o
+steam-id: 237930
+steam-tags:
+  - Great Soundtrack
+  - Female Protagonist
+  - Indie
+  - Cyberpunk
+  - Story Rich
+  - Sci-fi
+  - Action RPG
+  - Singleplayer
+  - RPG
+  - Beautiful
+  - Isometric
+  - Atmospheric
+  - Action
+  - Strategy
+  - Tactical
+  - Adventure
+  - Turn-Based
+  - Short
+  - Hack and Slash
+  - Soundtrack
 game-genre:
   - Role-playing (RPG)
   - Strategy

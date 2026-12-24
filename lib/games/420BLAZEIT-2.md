@@ -2,6 +2,28 @@
 class: game
 title: "420Blaze It 2: Game of the Year"
 cover: co913m
+steam-id: 2624280
+steam-tags:
+  - Boomer Shooter
+  - FPS
+  - Shooter
+  - 3D
+  - First-Person
+  - Comedy
+  - Surreal
+  - Action
+  - Funny
+  - "Parody "
+  - Linear
+  - Colorful
+  - Psychedelic
+  - Aliens
+  - Memes
+  - Satire
+  - Combat
+  - Singleplayer
+  - Sequel
+  - Hero Shooter
 igdb-id: 298607
 game-genre:
   - Shooter

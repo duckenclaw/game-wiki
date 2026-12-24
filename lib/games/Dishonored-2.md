@@ -3,6 +3,28 @@ class: game
 title: Dishonored 2
 igdb-id: 11118
 cover: co9e29
+steam-id: 403640
+steam-tags:
+  - Stealth
+  - First-Person
+  - Action
+  - Assassins
+  - Singleplayer
+  - Steampunk
+  - Story Rich
+  - Atmospheric
+  - Female Protagonist
+  - Magic
+  - Parkour
+  - Supernatural
+  - Open World
+  - Immersive Sim
+  - Adventure
+  - Exploration
+  - Gore
+  - Great Soundtrack
+  - Heist
+  - "Dystopian "
 game-genre:
   - Shooter
   - Role-playing (RPG)

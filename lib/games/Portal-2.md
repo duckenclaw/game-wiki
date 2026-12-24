@@ -3,6 +3,28 @@ class: game
 title: Portal 2
 igdb-id: 72
 cover: co1rs4
+steam-id: 620
+steam-tags:
+  - Singleplayer
+  - Platformer
+  - Puzzle
+  - First-Person
+  - Dark Humor
+  - Story Rich
+  - Puzzle Platformer
+  - Funny
+  - Female Protagonist
+  - 3D Platformer
+  - Co-op
+  - Action-Adventure
+  - Action
+  - FPS
+  - Physics
+  - Sci-fi
+  - Level Editor
+  - Science
+  - Comedy
+  - Atmospheric
 game-genre:
   - Shooter
   - Platform

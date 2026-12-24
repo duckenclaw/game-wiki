@@ -1,8 +1,8 @@
 ---
 class: publisher
 games:
-  - "[[Duck-Game]]"
+  - "[[Valor-Mortis]]"
 studios:
-  - "[[osuika]]"
+  - "[[One-More-Level]]"
 ---
 # Overview

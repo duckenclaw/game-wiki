@@ -3,6 +3,28 @@ class: game
 title: Weird West
 igdb-id: 127350
 cover: co4no1
+steam-id: 1097350
+steam-tags:
+  - Western
+  - Isometric
+  - RPG
+  - Immersive Sim
+  - Story Rich
+  - Tactical RPG
+  - Action
+  - Atmospheric
+  - Stealth
+  - Dark Fantasy
+  - Action RPG
+  - Multiple Endings
+  - Supernatural
+  - Choices Matter
+  - Indie
+  - Top-Down
+  - Violent
+  - Singleplayer
+  - Adventure
+  - Dark
 game-genre:
   - Role-playing (RPG)
   - Simulator

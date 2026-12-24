@@ -3,6 +3,28 @@ class: game
 title: Celeste
 igdb-id: 26226
 cover: cob9dh
+steam-id: 504230
+steam-tags:
+  - Precision Platformer
+  - Difficult
+  - Pixel Graphics
+  - Great Soundtrack
+  - Indie
+  - Platformer
+  - 2D Platformer
+  - Female Protagonist
+  - Singleplayer
+  - 2D
+  - Story Rich
+  - Adventure
+  - Cute
+  - LGBTQ+
+  - Puzzle Platformer
+  - Atmospheric
+  - Action
+  - Retro
+  - Side Scroller
+  - Exploration
 game-genre:
   - Platform
   - Adventure

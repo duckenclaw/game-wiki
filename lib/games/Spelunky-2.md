@@ -3,6 +3,28 @@ class: game
 title: Spelunky 2
 igdb-id: 75239
 cover: co2f66
+steam-id: 418530
+steam-tags:
+  - Platformer
+  - 2D Platformer
+  - Difficult
+  - Online Co-Op
+  - Perma Death
+  - Co-op
+  - Replay Value
+  - Indie
+  - Procedural Generation
+  - Local Co-Op
+  - 4 Player Local
+  - PvP
+  - Action
+  - 2D
+  - Roguelike
+  - Side Scroller
+  - Cute
+  - Action Roguelike
+  - Funny
+  - Roguelite
 game-genre:
   - Platform
   - Adventure

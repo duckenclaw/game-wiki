@@ -3,6 +3,28 @@ class: game
 title: The Cosmic Wheel Sisterhood
 igdb-id: 247578
 cover: co6llx
+steam-id: 1340480
+steam-tags:
+  - Female Protagonist
+  - Magic
+  - LGBTQ+
+  - Interactive Fiction
+  - Visual Novel
+  - Choices Matter
+  - Pixel Graphics
+  - Story Rich
+  - Adventure
+  - Indie
+  - Casual
+  - Fantasy
+  - 2D
+  - Narrative
+  - Colorful
+  - Singleplayer
+  - Mystery
+  - Sexual Content
+  - Great Soundtrack
+  - Atmospheric
 game-genre:
   - Adventure
   - Indie

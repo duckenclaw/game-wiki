@@ -3,6 +3,28 @@ class: game
 title: "Deus Ex: The Fall"
 igdb-id: 5591
 cover: co2ojo
+steam-id: 258180
+steam-tags:
+  - Cyberpunk
+  - RPG
+  - Action
+  - Stealth
+  - Sci-fi
+  - Singleplayer
+  - Adventure
+  - First-Person
+  - FPS
+  - Episodic
+  - Shooter
+  - "Dystopian "
+  - Transhumanism
+  - Short
+  - Atmospheric
+  - Futuristic
+  - Great Soundtrack
+  - Story Rich
+  - Action RPG
+  - Immersive Sim
 game-genre:
   - Shooter
   - Role-playing (RPG)

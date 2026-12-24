@@ -3,6 +3,16 @@ class: game
 title: Sparkour
 igdb-id: 34852
 cover: co2rdh
+steam-id: 386470
+steam-tags:
+  - Racing
+  - Parkour
+  - Casual
+  - Indie
+  - Multiplayer
+  - Free to Play
+  - First-Person
+  - Action
 game-genre:
   - Racing
   - Indie

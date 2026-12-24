@@ -3,6 +3,28 @@ class: game
 title: "Fallout: New Vegas"
 igdb-id: 16
 cover: co1u60
+steam-id: [22380, 22490]
+steam-tags:
+  - Open World
+  - RPG
+  - Post-apocalyptic
+  - Singleplayer
+  - Moddable
+  - Story Rich
+  - Exploration
+  - First-Person
+  - Action
+  - Adventure
+  - FPS
+  - Sci-fi
+  - Western
+  - Atmospheric
+  - Action RPG
+  - Character Customization
+  - Survival
+  - Shooter
+  - Sandbox
+  - Third Person
 game-genre:
   - Shooter
   - Role-playing (RPG)

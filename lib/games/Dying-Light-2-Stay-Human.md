@@ -3,6 +3,28 @@ class: game
 title: "Dying Light 2: Stay Human"
 igdb-id: 102584
 cover: co65yk
+steam-id: 534380
+steam-tags:
+  - Open World
+  - Co-op
+  - Zombies
+  - Parkour
+  - Multiplayer
+  - Horror
+  - Gore
+  - Post-apocalyptic
+  - Survival
+  - First-Person
+  - Combat
+  - Exploration
+  - Singleplayer
+  - Action RPG
+  - Action
+  - Adventure
+  - Action-Adventure
+  - Violent
+  - Choices Matter
+  - Multiple Endings
 game-genre:
   - Role-playing (RPG)
   - Adventure

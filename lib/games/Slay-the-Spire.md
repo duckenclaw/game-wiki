@@ -3,6 +3,28 @@ class: game
 title: Slay the Spire
 igdb-id: 40477
 cover: co1iyf
+steam-id: 646570
+steam-tags:
+  - Roguelike Deckbuilder
+  - Card Game
+  - Card Battler
+  - Roguelike
+  - Deckbuilding
+  - Turn-Based
+  - Strategy
+  - Singleplayer
+  - Roguelite
+  - Replay Value
+  - Indie
+  - Difficult
+  - Dungeon Crawler
+  - Mouse Only
+  - RPG
+  - 2D
+  - Fantasy
+  - Procedural Generation
+  - Great Soundtrack
+  - Casual
 game-genre:
   - Strategy
   - Indie

@@ -3,6 +3,28 @@ class: game
 title: "Arcanum: of Steamworks and Magick Obscura"
 igdb-id: 255
 cover: co26ed
+steam-id: 500810
+steam-tags:
+  - RPG
+  - Steampunk
+  - Story Rich
+  - Isometric
+  - Classic
+  - CRPG
+  - Fantasy
+  - Open World
+  - Singleplayer
+  - Atmospheric
+  - Magic
+  - Character Customization
+  - Choices Matter
+  - Turn-Based Combat
+  - Great Soundtrack
+  - Adventure
+  - Turn-Based
+  - Real-Time with Pause
+  - Dwarves
+  - Female Protagonist
 game-genre:
   - Role-playing (RPG)
 game-modes:

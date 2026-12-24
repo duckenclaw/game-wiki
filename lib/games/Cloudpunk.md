@@ -3,6 +3,28 @@ class: game
 title: Cloudpunk
 igdb-id: 111837
 cover: co2jbz
+steam-id: 746850
+steam-tags:
+  - Cyberpunk
+  - Open World
+  - Atmospheric
+  - Sci-fi
+  - Futuristic
+  - Story Rich
+  - Driving
+  - Female Protagonist
+  - Exploration
+  - Singleplayer
+  - Voxel
+  - Walking Simulator
+  - Adventure
+  - Third Person
+  - RPG
+  - First-Person
+  - Indie
+  - Action
+  - Great Soundtrack
+  - Choices Matter
 game-genre:
   - Role-playing (RPG)
   - Simulator

@@ -3,6 +3,28 @@ class: game
 title: Rain World
 igdb-id: 14761
 cover: co24pm
+steam-id: 312520
+steam-tags:
+  - Difficult
+  - Atmospheric
+  - Survival
+  - Exploration
+  - Indie
+  - Pixel Graphics
+  - Platformer
+  - 2D
+  - Open World
+  - Post-apocalyptic
+  - Adventure
+  - 2D Platformer
+  - Metroidvania
+  - Cute
+  - Survival Horror
+  - Singleplayer
+  - Physics
+  - Simulation
+  - Action
+  - Souls-like
 game-genre:
   - Platform
   - Adventure

@@ -3,6 +3,26 @@ class: game
 title: Immortals of Aveum
 igdb-id: 228531
 cover: co6dtk
+steam-id: 2009100
+steam-tags:
+  - Action
+  - Adventure
+  - FPS
+  - Magic
+  - Fantasy
+  - Singleplayer
+  - Action-Adventure
+  - Fast-Paced
+  - Sci-fi
+  - Open World
+  - Shooter
+  - PvE
+  - Dragons
+  - Atmospheric
+  - Story Rich
+  - First-Person
+  - RPG
+  - LGBTQ+
 game-genre:
   - Shooter
   - Adventure

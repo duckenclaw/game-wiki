@@ -2,6 +2,28 @@
 class: game
 title: Gothic 1 Remake
 cover: co9lfu
+steam-id: 1297900
+steam-tags:
+  - RPG
+  - Adventure
+  - Exploration
+  - Action
+  - Third Person
+  - Dark Fantasy
+  - Atmospheric
+  - Action RPG
+  - Gothic
+  - Fantasy
+  - Realistic
+  - 3D
+  - Medieval
+  - Magic
+  - Singleplayer
+  - Combat
+  - Story Rich
+  - Remake
+  - Crafting
+  - Open World
 igdb-id: 148227
 game-genre:
   - Role-playing (RPG)

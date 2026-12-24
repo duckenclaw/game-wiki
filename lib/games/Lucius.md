@@ -3,6 +3,28 @@ class: game
 title: Lucius
 igdb-id: 5778
 cover: co2iqn
+steam-id: 218640
+steam-tags:
+  - Horror
+  - Adventure
+  - Villain Protagonist
+  - Gore
+  - Nudity
+  - Indie
+  - Singleplayer
+  - Puzzle
+  - Third Person
+  - Action
+  - Stealth
+  - Dark
+  - Psychological Horror
+  - Atmospheric
+  - Violent
+  - Difficult
+  - Story Rich
+  - Funny
+  - Open World
+  - Point & Click
 game-genre:
   - Puzzle
   - Adventure

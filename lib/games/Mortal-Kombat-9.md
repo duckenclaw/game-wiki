@@ -2,6 +2,28 @@
 class: game
 title: "Mortal Kombat: Komplete Edition"
 cover: co1xzx
+steam-id: 237110
+steam-tags:
+  - Fighting
+  - Gore
+  - Action
+  - Violent
+  - Multiplayer
+  - Classic
+  - Co-op
+  - Arcade
+  - Nostalgia
+  - Singleplayer
+  - 2D Fighter
+  - Local Multiplayer
+  - Competitive
+  - Local Co-Op
+  - Replay Value
+  - 2.5D
+  - Remake
+  - Beat 'em up
+  - 2D
+  - Controller
 igdb-id: 2977
 game-genre:
   - Fighting

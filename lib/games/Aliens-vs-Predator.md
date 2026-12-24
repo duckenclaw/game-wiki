@@ -3,6 +3,28 @@ class: game
 title: Aliens vs. Predator
 igdb-id: 560
 cover: co2a29
+steam-id: 10680
+steam-tags:
+  - Action
+  - FPS
+  - Aliens
+  - Multiplayer
+  - Sci-fi
+  - Horror
+  - Gore
+  - Shooter
+  - Singleplayer
+  - First-Person
+  - Stealth
+  - Atmospheric
+  - Survival
+  - Co-op
+  - Hunting
+  - Survival Horror
+  - Adventure
+  - Online Co-Op
+  - Strategy
+  - Villain Protagonist
 game-genre:
   - Shooter
 game-modes:

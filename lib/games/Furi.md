@@ -3,6 +3,28 @@ class: game
 title: Furi
 igdb-id: 17026
 cover: cobkn1
+steam-id: 423230
+steam-tags:
+  - Bullet Hell
+  - Hack and Slash
+  - Difficult
+  - Boss Rush
+  - Shoot 'Em Up
+  - Beat 'em up
+  - Top-Down
+  - Sci-fi
+  - Third Person
+  - Action
+  - Atmospheric
+  - Fast-Paced
+  - Controller
+  - Cyberpunk
+  - Story Rich
+  - Singleplayer
+  - Violent
+  - Replay Value
+  - Great Soundtrack
+  - Indie
 game-genre:
   - Strategy
   - Card & Board Game

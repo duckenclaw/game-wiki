@@ -3,6 +3,28 @@ class: game
 title: Shady Knight
 igdb-id: 125289
 cover: co8zm1
+steam-id: 1155650
+steam-tags:
+  - Action
+  - Dark Fantasy
+  - First-Person
+  - Fast-Paced
+  - Bullet Time
+  - Parkour
+  - Swordplay
+  - Difficult
+  - Hack and Slash
+  - 3D Platformer
+  - Shooter
+  - Archery
+  - 3D
+  - FPS
+  - Platformer
+  - Spectacle fighter
+  - Linear
+  - Character Action Game
+  - Stylized
+  - Medieval
 game-genre:
   - Fighting
   - Hack and slash/Beat 'em up

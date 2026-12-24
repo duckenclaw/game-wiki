@@ -3,6 +3,28 @@ class: game
 title: Ruiner
 igdb-id: 18857
 cover: co6knu
+steam-id: 464060
+steam-tags:
+  - Cyberpunk
+  - Action
+  - Top-Down Shooter
+  - Great Soundtrack
+  - Indie
+  - Violent
+  - Gore
+  - Twin Stick Shooter
+  - Isometric
+  - Difficult
+  - Atmospheric
+  - Singleplayer
+  - Sci-fi
+  - Shooter
+  - Top-Down
+  - "Dystopian "
+  - Hack and Slash
+  - Third Person
+  - Fast-Paced
+  - Open World
 game-genre:
   - Shooter
   - Strategy

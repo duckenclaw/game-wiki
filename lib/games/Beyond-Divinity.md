@@ -3,6 +3,21 @@ class: game
 title: Beyond Divinity
 igdb-id: 9781
 cover: co1qq6
+steam-id: 219760
+steam-tags:
+  - RPG
+  - Singleplayer
+  - Isometric
+  - Fantasy
+  - Classic
+  - Action RPG
+  - Hack and Slash
+  - Adventure
+  - Atmospheric
+  - Action
+  - CRPG
+  - Great Soundtrack
+  - Real-Time with Pause
 game-genre:
   - Role-playing (RPG)
 game-modes:

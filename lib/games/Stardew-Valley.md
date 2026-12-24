@@ -3,6 +3,28 @@ class: game
 title: Stardew Valley
 igdb-id: 17000
 cover: coa93h
+steam-id: 413150
+steam-tags:
+  - Farming Sim
+  - Pixel Graphics
+  - Multiplayer
+  - Life Sim
+  - Relaxing
+  - RPG
+  - Simulation
+  - Agriculture
+  - Sandbox
+  - Crafting
+  - Indie
+  - Building
+  - Open World
+  - Casual
+  - Singleplayer
+  - Dating Sim
+  - 2D
+  - Cute
+  - Great Soundtrack
+  - Fishing
 game-genre:
   - Role-playing (RPG)
   - Simulator

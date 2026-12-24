@@ -3,6 +3,28 @@ class: game
 title: Mass Effect
 igdb-id: 73
 cover: co1x7o
+steam-id: 17460
+steam-tags:
+  - RPG
+  - Sci-fi
+  - Story Rich
+  - Action
+  - Space
+  - Third-Person Shooter
+  - Singleplayer
+  - Choices Matter
+  - Great Soundtrack
+  - Third Person
+  - Character Customization
+  - Shooter
+  - Adventure
+  - Female Protagonist
+  - Romance
+  - Atmospheric
+  - Open World
+  - Action RPG
+  - Real-Time with Pause
+  - Immersive
 game-genre:
   - Role-playing (RPG)
 game-modes:

@@ -8,6 +8,8 @@ games:
   - "[[Ori-and-the-Will-of-the-Wisps]]"
   - "[[Fable]]"
   - "[[Ninja-Gaiden-4]]"
+  - "[[The-Outer-Worlds-2]]"
+  - "[[South-of-Midnight]]"
 studios:
   - "[[Double-Fine-Productions]]"
   - "[[Obsidian-Entertainment]]"
@@ -15,5 +17,6 @@ studios:
   - "[[Playground-Games]]"
   - "[[Team-NINJA]]"
   - "[[PlatinumGames]]"
+  - "[[Compulsion-Games]]"
 ---
 # Overview

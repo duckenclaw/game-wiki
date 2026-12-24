@@ -3,6 +3,28 @@ class: game
 title: Neon White
 igdb-id: 143612
 cover: co2tgh
+steam-id: 1533420
+steam-tags:
+  - FPS
+  - 3D Platformer
+  - Fast-Paced
+  - Parkour
+  - Platformer
+  - Action
+  - Shooter
+  - Anime
+  - Indie
+  - Singleplayer
+  - Precision Platformer
+  - Stylized
+  - First-Person
+  - Great Soundtrack
+  - Adventure
+  - 3D
+  - Dating Sim
+  - Story Rich
+  - Card Game
+  - Combat
 game-genre:
   - Shooter
   - Platform

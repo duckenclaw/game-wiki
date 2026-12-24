@@ -3,6 +3,28 @@ class: game
 title: Buckshot Roulette
 igdb-id: 281275
 cover: co85h5
+steam-id: 2835570
+steam-tags:
+  - Multiplayer
+  - Gambling
+  - Dark
+  - Horror
+  - First-Person
+  - Strategy
+  - Singleplayer
+  - Indie
+  - Psychological
+  - 3D
+  - Psychological Horror
+  - Gore
+  - Puzzle
+  - Action
+  - Roguelike
+  - Experimental
+  - Simulation
+  - Surreal
+  - FPS
+  - Roguelite
 game-genre:
   - Simulator
   - Strategy

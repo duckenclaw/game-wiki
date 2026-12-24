@@ -2,6 +2,28 @@
 class: game
 title: The Thaumaturge
 cover: cob3e3
+steam-id: 1684350
+steam-tags:
+  - RPG
+  - Isometric
+  - Singleplayer
+  - Story Rich
+  - CRPG
+  - Choices Matter
+  - Detective
+  - Turn-Based Combat
+  - Narrative
+  - Dark Fantasy
+  - Atmospheric
+  - Exploration
+  - Investigation
+  - Point & Click
+  - Mystery
+  - Multiple Endings
+  - Visual Novel
+  - Fantasy
+  - Demons
+  - Adventure
 igdb-id: 239942
 game-genre:
   - Role-playing (RPG)

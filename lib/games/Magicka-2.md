@@ -3,6 +3,28 @@ class: game
 title: Magicka 2
 igdb-id: 9807
 cover: co1qrv
+steam-id: 238370
+steam-tags:
+  - Magic
+  - Co-op
+  - Adventure
+  - Multiplayer
+  - Comedy
+  - Action
+  - Online Co-Op
+  - Funny
+  - Local Co-Op
+  - RPG
+  - Team-Based
+  - Atmospheric
+  - Fantasy
+  - PvP
+  - Local Multiplayer
+  - Open World
+  - Singleplayer
+  - Gore
+  - Isometric
+  - Memes
 game-genre:
   - Role-playing (RPG)
   - Adventure

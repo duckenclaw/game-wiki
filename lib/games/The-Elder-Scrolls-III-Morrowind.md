@@ -3,6 +3,28 @@ class: game
 title: "The Elder Scrolls III: Morrowind"
 igdb-id: 56
 cover: co2knd
+steam-id: 22320
+steam-tags:
+  - RPG
+  - Open World
+  - Fantasy
+  - Classic
+  - Great Soundtrack
+  - Moddable
+  - Singleplayer
+  - First-Person
+  - Adventure
+  - Atmospheric
+  - Magic
+  - Exploration
+  - Story Rich
+  - Sandbox
+  - Character Customization
+  - Action RPG
+  - Medieval
+  - Action
+  - Third Person
+  - Lore-Rich
 game-genre:
   - Role-playing (RPG)
   - Adventure

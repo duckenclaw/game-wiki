@@ -3,6 +3,24 @@ class: game
 title: Penny's Big Breakaway
 igdb-id: 254336
 cover: co6nmg
+steam-id: 1955230
+steam-tags:
+  - Adventure
+  - 3D Platformer
+  - Platformer
+  - Colorful
+  - 3D
+  - Third Person
+  - Family Friendly
+  - Female Protagonist
+  - Funny
+  - Singleplayer
+  - Controller
+  - Precision Platformer
+  - Indie
+  - Cartoon
+  - Great Soundtrack
+  - Time Attack
 game-genre:
   - Platform
   - Adventure

@@ -3,6 +3,28 @@ class: game
 title: "Kingdoms of Amalur: Reckoning"
 igdb-id: 1059
 cover: co25rk
+steam-id: 102500
+steam-tags:
+  - RPG
+  - Fantasy
+  - Open World
+  - Singleplayer
+  - Action RPG
+  - Action
+  - Adventure
+  - Third Person
+  - Loot
+  - Story Rich
+  - Magic
+  - Character Customization
+  - Hack and Slash
+  - Exploration
+  - Controller
+  - Sandbox
+  - Atmospheric
+  - Crafting
+  - Female Protagonist
+  - Great Soundtrack
 game-genre:
   - Role-playing (RPG)
   - Hack and slash/Beat 'em up

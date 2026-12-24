@@ -3,6 +3,28 @@ class: game
 title: "Flintlock: The Siege of Dawn"
 igdb-id: 194436
 cover: co84rp
+steam-id: 1832040
+steam-tags:
+  - Foxes
+  - Magic
+  - Souls-like
+  - Action
+  - Singleplayer
+  - Adventure
+  - Action RPG
+  - Third Person
+  - Combat
+  - Dark Fantasy
+  - RPG
+  - Fantasy
+  - Hack and Slash
+  - Action-Adventure
+  - Exploration
+  - Female Protagonist
+  - 3D
+  - Cinematic
+  - Alternate History
+  - Story Rich
 game-genre:
   - Role-playing (RPG)
   - Adventure

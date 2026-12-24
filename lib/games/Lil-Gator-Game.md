@@ -3,6 +3,28 @@ class: game
 title: Lil Gator Game
 igdb-id: 145796
 cover: co4uz2
+steam-id: 1586800
+steam-tags:
+  - Casual
+  - Cozy
+  - Cute
+  - Relaxing
+  - Wholesome
+  - Family Friendly
+  - Funny
+  - Short
+  - Colorful
+  - Indie
+  - LGBTQ+
+  - 3D Platformer
+  - Adventure
+  - 3D
+  - Collectathon
+  - Third Person
+  - Singleplayer
+  - Action-Adventure
+  - Comedy
+  - RPG
 game-genre:
   - Platform
   - Adventure

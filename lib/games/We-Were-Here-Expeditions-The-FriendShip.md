@@ -3,6 +3,28 @@ class: game
 title: "We Were Here Expeditions: The FriendShip"
 igdb-id: 266676
 cover: co72yn
+steam-id: 2296990
+steam-tags:
+  - Co-op
+  - Puzzle
+  - Online Co-Op
+  - Multiplayer
+  - Adventure
+  - Casual
+  - Emotional
+  - Atmospheric
+  - First-Person
+  - Team-Based
+  - Cute
+  - 3D
+  - Mystery
+  - Story Rich
+  - Controller
+  - Multiple Endings
+  - Linear
+  - Asynchronous Multiplayer
+  - Indie
+  - Horror
 game-genre:
   - Puzzle
   - Adventure

@@ -3,6 +3,28 @@ class: game
 title: "F.I.S.T.: Forged In Shadow Torch"
 igdb-id: 115851
 cover: co3ua0
+steam-id: 1330470
+steam-tags:
+  - Metroidvania
+  - Platformer
+  - Action
+  - Steampunk
+  - Adventure
+  - 2D Platformer
+  - Singleplayer
+  - Story Rich
+  - Exploration
+  - Action-Adventure
+  - Retro
+  - Linear
+  - Indie
+  - 2.5D
+  - Combat
+  - Simulation
+  - Old School
+  - Third Person
+  - Stylized
+  - Great Soundtrack
 game-genre:
   - Platform
   - Role-playing (RPG)

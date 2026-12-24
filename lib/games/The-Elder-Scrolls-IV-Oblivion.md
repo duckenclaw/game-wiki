@@ -3,6 +3,28 @@ class: game
 title: "The Elder Scrolls IV: Oblivion"
 igdb-id: 59
 cover: co8fpz
+steam-id: [22330, 2623190]
+steam-tags:
+  - RPG
+  - Open World
+  - Fantasy
+  - Singleplayer
+  - Moddable
+  - First-Person
+  - Adventure
+  - Exploration
+  - Great Soundtrack
+  - Character Customization
+  - Magic
+  - Action
+  - Story Rich
+  - Atmospheric
+  - Medieval
+  - Sandbox
+  - Classic
+  - Action RPG
+  - Third Person
+  - Dark Fantasy
 game-genre:
   - Role-playing (RPG)
   - Adventure

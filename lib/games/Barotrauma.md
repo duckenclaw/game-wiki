@@ -3,6 +3,28 @@ class: game
 title: Barotrauma
 igdb-id: 27344
 cover: coa97f
+steam-id: 602960
+steam-tags:
+  - Co-op
+  - Multiplayer
+  - Survival
+  - Submarine
+  - Survival Horror
+  - 2D
+  - Horror
+  - Underwater
+  - Simulation
+  - Sci-fi
+  - Management
+  - Strategy
+  - Action
+  - Difficult
+  - Moddable
+  - Gore
+  - Violent
+  - Singleplayer
+  - Naval
+  - Psychological Horror
 game-genre:
   - Simulator
   - Strategy

@@ -3,6 +3,28 @@ class: game
 title: Tactical Breach Wizards
 igdb-id: 86286
 cover: cocc5z
+steam-id: 1043810
+steam-tags:
+  - Turn-Based Tactics
+  - Puzzle
+  - Story Rich
+  - Turn-Based Strategy
+  - Turn-Based
+  - Funny
+  - Tactical
+  - Singleplayer
+  - Strategy RPG
+  - Tactical RPG
+  - RPG
+  - Military
+  - Adventure
+  - Indie
+  - Isometric
+  - Comedy
+  - Mystery
+  - Fantasy
+  - Strategy
+  - Satire
 game-genre:
   - Strategy
   - Turn-based strategy (TBS)

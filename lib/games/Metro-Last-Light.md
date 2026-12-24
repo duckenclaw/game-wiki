@@ -3,6 +3,28 @@ class: game
 title: "Metro: Last Light"
 igdb-id: 539
 cover: co2h9d
+steam-id: 287390
+steam-tags:
+  - Post-apocalyptic
+  - FPS
+  - Atmospheric
+  - Action
+  - Story Rich
+  - Horror
+  - Singleplayer
+  - First-Person
+  - Shooter
+  - Stealth
+  - Survival
+  - Based On A Novel
+  - Adventure
+  - Survival Horror
+  - Nudity
+  - Remake
+  - Sci-fi
+  - Difficult
+  - Open World
+  - Sexual Content
 game-genre:
   - Shooter
 game-modes:

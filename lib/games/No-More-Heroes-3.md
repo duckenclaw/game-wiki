@@ -3,6 +3,28 @@ class: game
 title: No More Heroes III
 igdb-id: 119387
 cover: co2th2
+steam-id: 1744330
+steam-tags:
+  - Action
+  - Hack and Slash
+  - Comedy
+  - Beat 'em up
+  - Assassins
+  - Anime
+  - Stylized
+  - Funny
+  - Aliens
+  - Violent
+  - Gore
+  - Third Person
+  - 3D
+  - Motorbike
+  - Singleplayer
+  - Combat
+  - Cats
+  - Great Soundtrack
+  - Character Action Game
+  - Open World
 game-genre:
   - Role-playing (RPG)
   - Arcade

@@ -2,6 +2,28 @@
 class: game
 title: "Wolfenstein II: The New Colossus"
 cover: co21c5
+steam-id: 612880
+steam-tags:
+  - FPS
+  - Action
+  - Gore
+  - Singleplayer
+  - Alternate History
+  - Violent
+  - First-Person
+  - Shooter
+  - World War II
+  - Story Rich
+  - Nudity
+  - Stealth
+  - Sci-fi
+  - Atmospheric
+  - "Dystopian "
+  - Comedy
+  - Adventure
+  - Great Soundtrack
+  - Open World
+  - Multiplayer
 igdb-id: 36952
 game-genre:
   - Shooter

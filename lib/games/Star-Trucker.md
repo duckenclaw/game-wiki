@@ -3,6 +3,28 @@ class: game
 title: Star Trucker
 igdb-id: 252787
 cover: co6lv0
+steam-id: 2380050
+steam-tags:
+  - Transportation
+  - Space Sim
+  - Space
+  - Driving
+  - Automobile Sim
+  - Simulation
+  - Futuristic
+  - Exploration
+  - Relaxing
+  - Sci-fi
+  - Open World
+  - Physics
+  - Adventure
+  - Moddable
+  - Survival
+  - Atmospheric
+  - Immersive Sim
+  - First-Person
+  - Sandbox
+  - Realistic
 game-genre:
   - Simulator
   - Adventure

@@ -3,6 +3,28 @@ class: game
 title: Mechabellum
 igdb-id: 240897
 cover: cob65p
+steam-id: 669330
+steam-tags:
+  - Auto Battler
+  - Mechs
+  - Strategy
+  - Wargame
+  - Tactical
+  - Robots
+  - PvP
+  - RTS
+  - Multiplayer
+  - Turn-Based Strategy
+  - Action RTS
+  - Co-op
+  - Turn-Based
+  - War
+  - Singleplayer
+  - Turn-Based Tactics
+  - Simulation
+  - Action
+  - Real Time Tactics
+  - 3D
 game-genre:
   - Simulator
   - Strategy

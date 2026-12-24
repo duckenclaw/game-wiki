@@ -3,6 +3,28 @@ class: game
 title: "AER: Memories of Old"
 igdb-id: 11560
 cover: co1v8z
+steam-id: 331870
+steam-tags:
+  - Adventure
+  - Exploration
+  - Indie
+  - Relaxing
+  - Open World
+  - Atmospheric
+  - Female Protagonist
+  - Flight
+  - Singleplayer
+  - Great Soundtrack
+  - Third Person
+  - Puzzle
+  - Nature
+  - Colorful
+  - Casual
+  - Story Rich
+  - 3D Platformer
+  - Walking Simulator
+  - Fantasy
+  - Short
 game-genre:
   - Puzzle
   - Adventure

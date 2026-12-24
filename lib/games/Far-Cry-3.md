@@ -3,6 +3,28 @@ class: game
 title: Far Cry 3
 igdb-id: 529
 cover: co1vpd
+steam-id: 220240
+steam-tags:
+  - Open World
+  - FPS
+  - Action
+  - Adventure
+  - Multiplayer
+  - Shooter
+  - Stealth
+  - Co-op
+  - First-Person
+  - Hunting
+  - Singleplayer
+  - Story Rich
+  - Survival
+  - Sandbox
+  - Online Co-Op
+  - Nudity
+  - Atmospheric
+  - Crafting
+  - Colorful
+  - RPG
 game-genre:
   - Shooter
   - Adventure

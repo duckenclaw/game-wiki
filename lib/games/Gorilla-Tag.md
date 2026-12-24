@@ -3,6 +3,28 @@ class: game
 title: Gorilla Tag
 igdb-id: 143228
 cover: coau8c
+steam-id: 1533390
+steam-tags:
+  - VR
+  - Multiplayer
+  - Psychological Horror
+  - First-Person
+  - Parkour
+  - Funny
+  - Horror
+  - 3D
+  - 3D Platformer
+  - Action
+  - Nature
+  - PvP
+  - Physics
+  - Casual
+  - Survival Horror
+  - Platformer
+  - Moddable
+  - 6DOF
+  - Early Access
+  - Minimalist
 game-genre:
   - Platform
   - Indie

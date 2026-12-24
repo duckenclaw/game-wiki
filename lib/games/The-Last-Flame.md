@@ -3,6 +3,28 @@ class: game
 title: The Last Flame
 igdb-id: 226601
 cover: co6vfy
+steam-id: 1830970
+steam-tags:
+  - Auto Battler
+  - Roguelike
+  - Strategy
+  - Tactical
+  - Turn-Based Strategy
+  - Hex Grid
+  - Adventure
+  - RPG
+  - Singleplayer
+  - Turn-Based Tactics
+  - Party-Based RPG
+  - Procedural Generation
+  - Fantasy
+  - 3D
+  - Indie
+  - Strategy RPG
+  - Early Access
+  - Turn-Based
+  - Management
+  - Survival
 game-genre:
   - Role-playing (RPG)
   - Strategy

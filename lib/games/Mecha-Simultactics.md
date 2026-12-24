@@ -3,6 +3,28 @@ class: game
 title: Mecha Simultactics
 igdb-id: 293671
 cover: co9woe
+steam-id: 2738660
+steam-tags:
+  - Mechs
+  - Multiplayer
+  - PvP
+  - Turn-Based Strategy
+  - Isometric
+  - Pixel Graphics
+  - Sci-fi
+  - Character Customization
+  - 2D Fighter
+  - Turn-Based Tactics
+  - Indie
+  - Anime
+  - Spectacle fighter
+  - Cinematic
+  - Grid-Based Movement
+  - Turn-Based Combat
+  - Level Editor
+  - Tactical
+  - Destruction
+  - Strategy
 game-genre:
   - Simulator
   - Strategy

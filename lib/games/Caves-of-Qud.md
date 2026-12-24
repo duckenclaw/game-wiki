@@ -3,6 +3,28 @@ class: game
 title: Caves of Qud
 igdb-id: 24054
 cover: co7eda
+steam-id: 333640
+steam-tags:
+  - Procedural Generation
+  - Turn-Based Combat
+  - Open World
+  - Turn-Based
+  - Transhumanism
+  - Sci-fi
+  - Traditional Roguelike
+  - Roguelike
+  - Replay Value
+  - RPG
+  - Story Rich
+  - Character Customization
+  - Pixel Graphics
+  - Survival
+  - Atmospheric
+  - Difficult
+  - CRPG
+  - Singleplayer
+  - Moddable
+  - Choices Matter
 game-genre:
   - Role-playing (RPG)
   - Simulator

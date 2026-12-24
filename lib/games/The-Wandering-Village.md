@@ -3,6 +3,28 @@ class: game
 title: The Wandering Village
 igdb-id: 140669
 cover: coa54d
+steam-id: 1121640
+steam-tags:
+  - City Builder
+  - Simulation
+  - Management
+  - Post-apocalyptic
+  - Colony Sim
+  - Resource Management
+  - Exploration
+  - Cute
+  - Nature
+  - Survival
+  - RTS
+  - Life Sim
+  - Sandbox
+  - Base Building
+  - Roguelike
+  - Farming Sim
+  - Singleplayer
+  - Relaxing
+  - Automation
+  - Controller
 game-genre:
   - Simulator
   - Strategy

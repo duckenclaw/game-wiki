@@ -3,6 +3,28 @@ class: game
 title: Signalis
 igdb-id: 103244
 cover: co62ig
+steam-id: 1262350
+steam-tags:
+  - Survival Horror
+  - Psychological Horror
+  - Female Protagonist
+  - Sci-fi
+  - Atmospheric
+  - LGBTQ+
+  - Lovecraftian
+  - Dark
+  - Singleplayer
+  - "Dystopian "
+  - Mystery
+  - Puzzle
+  - Cyberpunk
+  - Violent
+  - Action
+  - Adventure
+  - Cinematic
+  - Shooter
+  - Third-Person Shooter
+  - Action-Adventure
 game-genre:
   - Adventure
   - Indie

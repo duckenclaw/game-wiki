@@ -3,6 +3,28 @@ class: game
 title: Tekken 8
 igdb-id: 217590
 cover: co7lbb
+steam-id: 1778820
+steam-tags:
+  - Fighting
+  - 3D Fighter
+  - Multiplayer
+  - Action
+  - Local Multiplayer
+  - PvP
+  - eSports
+  - Arcade
+  - Singleplayer
+  - Competitive
+  - Character Customization
+  - Martial Arts
+  - Sexual Content
+  - Anime
+  - Controller
+  - Great Soundtrack
+  - Difficult
+  - Casual
+  - Nudity
+  - Story Rich
 game-genre:
   - Fighting
 game-modes:

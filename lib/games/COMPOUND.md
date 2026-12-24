@@ -3,6 +3,28 @@ class: game
 title: Compound
 igdb-id: 28927
 cover: co5bc7
+steam-id: 615120
+steam-tags:
+  - Action
+  - Roguelite
+  - VR
+  - Indie
+  - Retro
+  - Shooter
+  - FPS
+  - Pixel Graphics
+  - 3D
+  - First-Person
+  - Action Roguelike
+  - Roguelike
+  - Early Access
+  - 1980s
+  - Procedural Generation
+  - Singleplayer
+  - Cyberpunk
+  - Bullet Hell
+  - Dungeon Crawler
+  - Boomer Shooter
 game-genre:
   - Shooter
   - Indie

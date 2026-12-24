@@ -3,6 +3,28 @@ class: game
 title: Devil May Cry 5
 igdb-id: 76253
 cover: co1rb4
+steam-id: 601150
+steam-tags:
+  - Action
+  - Hack and Slash
+  - Great Soundtrack
+  - Character Action Game
+  - Demons
+  - Spectacle fighter
+  - Third Person
+  - Sexual Content
+  - Singleplayer
+  - Nudity
+  - Violent
+  - Story Rich
+  - Stylized
+  - Difficult
+  - Gore
+  - Multiplayer
+  - Classic
+  - Controller
+  - Adventure
+  - Anime
 game-genre:
   - Hack and slash/Beat 'em up
   - Adventure

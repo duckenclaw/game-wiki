@@ -2,6 +2,28 @@
 class: game
 title: "Vampire: The Masquerade - Bloodlines"
 cover: co2n14
+steam-id: 2600
+steam-tags:
+  - RPG
+  - Vampires
+  - Singleplayer
+  - Supernatural
+  - Horror
+  - Atmospheric
+  - Dark
+  - Action
+  - Story Rich
+  - Classic
+  - Action RPG
+  - Gothic
+  - Great Soundtrack
+  - First-Person
+  - Immersive
+  - Female Protagonist
+  - Third Person
+  - Stealth
+  - Adventure
+  - Immersive Sim
 igdb-id: 11
 game-genre:
   - Role-playing (RPG)

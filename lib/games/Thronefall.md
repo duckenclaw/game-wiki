@@ -3,6 +3,28 @@ class: game
 title: Thronefall
 igdb-id: 236547
 cover: co8ydi
+steam-id: 2239150
+steam-tags:
+  - Tower Defense
+  - Strategy
+  - City Builder
+  - Minimalist
+  - Medieval
+  - Action
+  - Action RTS
+  - Base Building
+  - Building
+  - 3D
+  - Isometric
+  - Colorful
+  - Stylized
+  - Fantasy
+  - Auto Battler
+  - Singleplayer
+  - Combat
+  - Indie
+  - Controller
+  - Hack and Slash
 game-genre:
   - Fighting
   - Strategy

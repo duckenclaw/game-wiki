@@ -5,6 +5,28 @@ former-names:
 title: "Kingdom Come: Deliverance II"
 igdb-id: 298526
 cover: co8qmv
+steam-id: 1771300
+steam-tags:
+  - RPG
+  - Medieval
+  - Open World
+  - Singleplayer
+  - Story Rich
+  - First-Person
+  - Realistic
+  - Adventure
+  - Action
+  - Historical
+  - Swordplay
+  - Combat
+  - Immersive
+  - Choices Matter
+  - Atmospheric
+  - Alternate History
+  - Action-Adventure
+  - 3D
+  - LGBTQ+
+  - Sexual Content
 game-genre:
   - Role-playing (RPG)
   - Simulator

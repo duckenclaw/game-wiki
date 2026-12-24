@@ -3,6 +3,28 @@ class: game
 title: "Pathfinder: Wrath of the Righteous"
 igdb-id: 127254
 cover: co1uq7
+steam-id: 1184370
+steam-tags:
+  - RPG
+  - Choices Matter
+  - CRPG
+  - Singleplayer
+  - Turn-Based Combat
+  - Romance
+  - Character Customization
+  - Story Rich
+  - Fantasy
+  - Strategy
+  - Tactical RPG
+  - Isometric
+  - Dark Fantasy
+  - Adventure
+  - Action
+  - Combat
+  - Open World
+  - Exploration
+  - Action RPG
+  - Tactical
 game-genre:
   - Role-playing (RPG)
   - Strategy

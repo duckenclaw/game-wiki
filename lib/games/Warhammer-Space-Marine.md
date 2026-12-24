@@ -2,6 +2,28 @@
 class: game
 title: "Warhammer 40,000: Space Marine"
 cover: co1tx9
+steam-id: 55150
+steam-tags:
+  - Action
+  - Third-Person Shooter
+  - Sci-fi
+  - Third Person
+  - Multiplayer
+  - Gore
+  - Singleplayer
+  - Shooter
+  - Hack and Slash
+  - Co-op
+  - Adventure
+  - "Dystopian "
+  - Atmospheric
+  - Story Rich
+  - Futuristic
+  - Online Co-Op
+  - Controller
+  - Violent
+  - Great Soundtrack
+  - Open World
 igdb-id: 578
 game-genre:
   - Shooter

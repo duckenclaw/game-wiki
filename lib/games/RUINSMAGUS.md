@@ -3,6 +3,28 @@ class: game
 title: Ruins Magus
 igdb-id: 198229
 cover: co4ogz
+steam-id: 1701560
+steam-tags:
+  - VR
+  - Singleplayer
+  - JRPG
+  - Anime
+  - Dungeon Crawler
+  - Narrative
+  - PvE
+  - Action RPG
+  - Action-Adventure
+  - Magic
+  - Exploration
+  - Adventure
+  - RPG
+  - Atmospheric
+  - First-Person
+  - Story Rich
+  - Action
+  - Colorful
+  - Fantasy
+  - Combat
 game-genre:
   - Shooter
   - Role-playing (RPG)

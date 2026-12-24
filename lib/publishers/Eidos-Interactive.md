@@ -7,9 +7,11 @@ games:
   - "[[Thief-II-The-Metal-Age]]"
   - "[[Thief]]"
   - "[[Ninja-Gaiden-Sigma]]"
+  - "[[Just-Cause-2]]"
 studios:
   - "[[Ion-Storm]]"
   - "[[Looking-Glass-Studios]]"
   - "[[Team-NINJA]]"
+  - "[[Avalanche-Studios]]"
 ---
 # Overview

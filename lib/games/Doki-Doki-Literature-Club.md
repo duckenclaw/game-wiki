@@ -3,6 +3,28 @@ class: game
 title: Doki Doki Literature Club!
 igdb-id: 55935
 cover: co6p5e
+steam-id: 1388880
+steam-tags:
+  - Psychological Horror
+  - Visual Novel
+  - Anime
+  - Dating Sim
+  - Sexual Content
+  - Cute
+  - Romance
+  - Story Rich
+  - Gore
+  - Multiple Endings
+  - Singleplayer
+  - 2D
+  - Violent
+  - Text-Based
+  - Interactive Fiction
+  - Dialogue Heavy
+  - Dark Humor
+  - Indie
+  - Choose Your Own Adventure
+  - Hentai
 game-genre:
   - Role-playing (RPG)
   - Simulator

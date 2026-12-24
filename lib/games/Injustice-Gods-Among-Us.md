@@ -3,6 +3,28 @@ class: game
 title: "Injustice: Gods Among Us"
 igdb-id: 1918
 cover: co8616
+steam-id: 242700
+steam-tags:
+  - Fighting
+  - Superhero
+  - Action
+  - Multiplayer
+  - Comic Book
+  - Local Multiplayer
+  - Singleplayer
+  - Controller
+  - 2D Fighter
+  - Arcade
+  - Beat 'em up
+  - Competitive
+  - Story Rich
+  - 2.5D
+  - Atmospheric
+  - Gore
+  - 2D
+  - Great Soundtrack
+  - Co-op
+  - Fantasy
 game-genre:
   - Fighting
   - Adventure

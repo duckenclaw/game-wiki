@@ -3,6 +3,28 @@ class: game
 title: Paradise Killer
 igdb-id: 127816
 cover: co9910
+steam-id: 1160220
+steam-tags:
+  - Story Rich
+  - Investigation
+  - Open World
+  - Female Protagonist
+  - Exploration
+  - Detective
+  - First-Person
+  - Surreal
+  - Point & Click
+  - Choices Matter
+  - Stylized
+  - RPG
+  - Multiple Endings
+  - Mystery
+  - Crime
+  - Atmospheric
+  - Psychedelic
+  - Adventure
+  - Great Soundtrack
+  - Singleplayer
 game-genre:
   - Puzzle
   - Role-playing (RPG)

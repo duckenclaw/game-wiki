@@ -3,6 +3,28 @@ class: game
 title: "S.T.A.L.K.E.R.: Call of Pripyat"
 igdb-id: 7605
 cover: coa4r9
+steam-id: 41700
+steam-tags:
+  - Atmospheric
+  - Open World
+  - Post-apocalyptic
+  - FPS
+  - Survival
+  - Action
+  - Singleplayer
+  - RPG
+  - Shooter
+  - Survival Horror
+  - First-Person
+  - Moddable
+  - Horror
+  - Zombies
+  - Classic
+  - Sci-fi
+  - Adventure
+  - Multiplayer
+  - Immersive
+  - Sandbox
 game-genre:
   - Shooter
   - Role-playing (RPG)

@@ -3,6 +3,28 @@ class: game
 title: Inscryption
 igdb-id: 139090
 cover: co401c
+steam-id: 1092790
+steam-tags:
+  - Card Battler
+  - Card Game
+  - Story Rich
+  - Deckbuilding
+  - Horror
+  - Roguelike
+  - Dark
+  - Puzzle
+  - Roguelite
+  - Strategy
+  - Psychological
+  - Surreal
+  - Experimental
+  - First-Person
+  - Point & Click
+  - 3D
+  - 2D
+  - Pixel Graphics
+  - FMV
+  - Adventure
 game-genre:
   - Puzzle
   - Strategy

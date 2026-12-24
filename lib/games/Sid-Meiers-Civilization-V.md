@@ -3,6 +3,28 @@ class: game
 title: Sid Meier's Civilization V
 igdb-id: 866
 cover: co20up
+steam-id: 8930
+steam-tags:
+  - Turn-Based Strategy
+  - Strategy
+  - Turn-Based
+  - Multiplayer
+  - Historical
+  - 4X
+  - Addictive
+  - Singleplayer
+  - Hex Grid
+  - Grand Strategy
+  - Replay Value
+  - Co-op
+  - Economy
+  - Tactical
+  - Diplomacy
+  - Moddable
+  - Simulation
+  - Classic
+  - Great Soundtrack
+  - Touch-Friendly
 game-genre:
   - Strategy
   - Turn-based strategy (TBS)

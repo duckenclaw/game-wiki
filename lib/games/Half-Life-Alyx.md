@@ -3,6 +3,28 @@ class: game
 title: "Half-Life: Alyx"
 igdb-id: 126098
 cover: co87vg
+steam-id: 546560
+steam-tags:
+  - VR
+  - FPS
+  - Story Rich
+  - Horror
+  - Female Protagonist
+  - Shooter
+  - Singleplayer
+  - First-Person
+  - Action
+  - Sci-fi
+  - Atmospheric
+  - Zombies
+  - Beautiful
+  - Aliens
+  - Adventure
+  - Futuristic
+  - Psychological Horror
+  - Memes
+  - Great Soundtrack
+  - Gore
 game-genre:
   - Shooter
   - Puzzle

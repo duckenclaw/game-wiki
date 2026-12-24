@@ -3,6 +3,28 @@ class: game
 title: Hogwarts Legacy
 igdb-id: 136625
 cover: coaav6
+steam-id: 990080
+steam-tags:
+  - Magic
+  - Open World
+  - Fantasy
+  - Singleplayer
+  - Adventure
+  - RPG
+  - Character Customization
+  - Exploration
+  - Story Rich
+  - Third Person
+  - Action-Adventure
+  - Atmospheric
+  - Action RPG
+  - Action
+  - Combat
+  - Choices Matter
+  - Puzzle
+  - Great Soundtrack
+  - Dark
+  - Family Friendly
 game-genre:
   - Role-playing (RPG)
   - Adventure

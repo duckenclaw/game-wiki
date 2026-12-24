@@ -3,6 +3,28 @@ class: game
 title: Dungeons of Hinterberg
 igdb-id: 146917
 cover: co8oq4
+steam-id: 1983260
+steam-tags:
+  - Relaxing
+  - Puzzle
+  - Exploration
+  - Adventure
+  - Singleplayer
+  - Dungeon Crawler
+  - Action
+  - Atmospheric
+  - Female Protagonist
+  - Indie
+  - PvE
+  - Puzzle Platformer
+  - Action RPG
+  - Platformer
+  - Action-Adventure
+  - 3D
+  - Story Rich
+  - RPG
+  - Wholesome
+  - Magic
 game-genre:
   - Role-playing (RPG)
   - Hack and slash/Beat 'em up

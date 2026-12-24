@@ -2,6 +2,28 @@
 class: game
 title: "Warhammer 40,000: Space Marine II"
 cover: co5vab
+steam-id: 2183900
+steam-tags:
+  - Co-op
+  - Action
+  - Third-Person Shooter
+  - Multiplayer
+  - PvE
+  - Adventure
+  - Third Person
+  - Action-Adventure
+  - Sci-fi
+  - Singleplayer
+  - Wargame
+  - War
+  - Space
+  - 3D
+  - Fantasy
+  - Futuristic
+  - Cinematic
+  - Realistic
+  - Gore
+  - PvP
 igdb-id: 185252
 game-genre:
   - Shooter

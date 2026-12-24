@@ -3,6 +3,28 @@ class: game
 title: Starfield
 igdb-id: 96437
 cover: co39vv
+steam-id: 1716740
+steam-tags:
+  - Space
+  - Open World
+  - Singleplayer
+  - RPG
+  - Sci-fi
+  - Exploration
+  - Character Customization
+  - First-Person
+  - Story Rich
+  - Action-Adventure
+  - Third Person
+  - Adventure
+  - Action RPG
+  - Space Sim
+  - Atmospheric
+  - Moddable
+  - Action
+  - Cinematic
+  - Realistic
+  - Great Soundtrack
 game-genre:
   - Shooter
   - Role-playing (RPG)

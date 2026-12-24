@@ -3,6 +3,28 @@ class: game
 title: "Session: Skate Sim"
 igdb-id: 75694
 cover: co8851
+steam-id: 861650
+steam-tags:
+  - Skateboarding
+  - Sports
+  - Simulation
+  - Singleplayer
+  - Realistic
+  - Indie
+  - Action
+  - Third Person
+  - Difficult
+  - Exploration
+  - Funny
+  - Physics
+  - Family Friendly
+  - Early Access
+  - Character Customization
+  - Immersive Sim
+  - Multiplayer
+  - Skating
+  - Parkour
+  - Strategy
 game-genre:
   - Simulator
   - Sport

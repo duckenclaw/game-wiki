@@ -3,6 +3,28 @@ class: game
 title: Rune Teller
 igdb-id: 209731
 cover: co4zhf
+steam-id: 1944360
+steam-tags:
+  - RPG
+  - Adventure
+  - Action
+  - Indie
+  - Open World
+  - Multiplayer
+  - Co-op
+  - Online Co-Op
+  - Action RPG
+  - Party-Based RPG
+  - Singleplayer
+  - PvE
+  - Magic
+  - Combat
+  - Souls-like
+  - Colorful
+  - Fantasy
+  - Exploration
+  - 3D
+  - Third Person
 game-genre:
   - Role-playing (RPG)
   - Adventure

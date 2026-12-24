@@ -3,6 +3,28 @@ class: game
 title: Underdogs
 igdb-id: 251563
 cover: co7v2y
+steam-id: 2441700
+steam-tags:
+  - VR
+  - Action-Adventure
+  - Physics
+  - Sandbox
+  - Action
+  - Violent
+  - Roguelite
+  - Combat
+  - Adventure
+  - Fighting
+  - First-Person
+  - 3D Fighter
+  - Soundtrack
+  - Roguelike
+  - Mechs
+  - Action Roguelike
+  - Simulation
+  - Character Customization
+  - Gore
+  - Singleplayer
 game-genre:
   - Fighting
   - Indie

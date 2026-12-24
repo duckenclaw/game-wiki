@@ -3,6 +3,28 @@ class: game
 title: Child of Light
 igdb-id: 4756
 cover: co21q2
+steam-id: 256290
+steam-tags:
+  - RPG
+  - Fantasy
+  - Great Soundtrack
+  - Turn-Based
+  - Female Protagonist
+  - Platformer
+  - Adventure
+  - 2D
+  - Atmospheric
+  - Story Rich
+  - Hand-drawn
+  - Beautiful
+  - Singleplayer
+  - Cute
+  - Side Scroller
+  - Local Co-Op
+  - Turn-Based Strategy
+  - Indie
+  - Casual
+  - Action
 game-genre:
   - Platform
   - Role-playing (RPG)

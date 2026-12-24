@@ -3,6 +3,28 @@ class: game
 title: Fable
 igdb-id: 92550
 cover: cobc6d
+steam-id: 2769570
+steam-tags:
+  - RPG
+  - Action
+  - Adventure
+  - Fantasy
+  - Open World
+  - LGBTQ+
+  - Singleplayer
+  - Action-Adventure
+  - Choices Matter
+  - Character Customization
+  - Female Protagonist
+  - Third Person
+  - Sexual Content
+  - Reboot
+  - Villain Protagonist
+  - Story Rich
+  - Political Sim
+  - Psychological Horror
+  - Exploration
+  - Multiplayer
 game-genre:
   - Role-playing (RPG)
   - Adventure

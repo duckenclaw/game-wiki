@@ -3,6 +3,28 @@ class: game
 title: Katana Zero
 igdb-id: 20150
 cover: co1isp
+steam-id: 460950
+steam-tags:
+  - Pixel Graphics
+  - Action
+  - Story Rich
+  - Great Soundtrack
+  - Platformer
+  - Cyberpunk
+  - 2D Platformer
+  - Indie
+  - Hack and Slash
+  - 2D
+  - Fast-Paced
+  - Violent
+  - Difficult
+  - Singleplayer
+  - Time Manipulation
+  - Gore
+  - Ninja
+  - Retro
+  - Noir
+  - Sci-fi
 game-genre:
   - Platform
   - Strategy

@@ -3,6 +3,28 @@ class: game
 title: "Planescape: Torment"
 igdb-id: 832
 cover: co3ggb
+steam-id: 466300
+steam-tags:
+  - RPG
+  - Story Rich
+  - CRPG
+  - Choices Matter
+  - Isometric
+  - Dark Fantasy
+  - Philosophical
+  - Fantasy
+  - Atmospheric
+  - Adventure
+  - Singleplayer
+  - Real-Time with Pause
+  - Retro
+  - Tactical RPG
+  - Strategy
+  - Dungeon Crawler
+  - Action RPG
+  - Action-Adventure
+  - Classic
+  - 2D
 game-genre:
   - Puzzle
   - Role-playing (RPG)

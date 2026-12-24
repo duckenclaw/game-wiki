@@ -3,6 +3,28 @@ class: game
 title: Anger Foot
 igdb-id: 147184
 cover: co5ylv
+steam-id: 1978590
+steam-tags:
+  - FPS
+  - Fast-Paced
+  - Boomer Shooter
+  - Arcade
+  - Action
+  - Shooter
+  - Violent
+  - First-Person
+  - Gore
+  - Singleplayer
+  - Colorful
+  - Comedy
+  - Indie
+  - Combat
+  - Psychedelic
+  - Funny
+  - Cartoony
+  - Stylized
+  - 3D
+  - Great Soundtrack
 game-genre:
   - Shooter
   - Hack and slash/Beat 'em up

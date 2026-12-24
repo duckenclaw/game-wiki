@@ -3,6 +3,28 @@ class: game
 title: "The Witcher 2: Assassins of Kings"
 igdb-id: 478
 cover: co1wy4
+steam-id: 20920
+steam-tags:
+  - RPG
+  - Fantasy
+  - Story Rich
+  - Choices Matter
+  - Singleplayer
+  - Third Person
+  - Nudity
+  - Adventure
+  - Dark Fantasy
+  - Multiple Endings
+  - Open World
+  - Action
+  - Atmospheric
+  - Based On A Novel
+  - Medieval
+  - Difficult
+  - Magic
+  - Dark
+  - Nonlinear
+  - Action RPG
 game-genre:
   - Role-playing (RPG)
   - Adventure

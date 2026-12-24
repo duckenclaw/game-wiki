@@ -3,6 +3,28 @@ class: game
 title: Darksiders III
 igdb-id: 28380
 cover: co1qqk
+steam-id: 606280
+steam-tags:
+  - Hack and Slash
+  - Action
+  - Female Protagonist
+  - Souls-like
+  - Singleplayer
+  - Adventure
+  - RPG
+  - Action-Adventure
+  - Open World
+  - Third Person
+  - Violent
+  - Dark Fantasy
+  - Story Rich
+  - Atmospheric
+  - Post-apocalyptic
+  - Fantasy
+  - Puzzle
+  - Gore
+  - Difficult
+  - Metroidvania
 game-genre:
   - Role-playing (RPG)
   - Hack and slash/Beat 'em up

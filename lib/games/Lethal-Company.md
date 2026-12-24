@@ -3,6 +3,28 @@ class: game
 title: Lethal Company
 igdb-id: 212089
 cover: co5ive
+steam-id: 1966720
+steam-tags:
+  - Online Co-Op
+  - Horror
+  - Co-op
+  - First-Person
+  - Survival Horror
+  - Funny
+  - Exploration
+  - Psychological Horror
+  - Sci-fi
+  - PvE
+  - Atmospheric
+  - Procedural Generation
+  - Aliens
+  - Time Management
+  - Adventure
+  - Dungeon Crawler
+  - Action
+  - Early Access
+  - Action-Adventure
+  - Perma Death
 game-genre:
   - Indie
 game-modes:

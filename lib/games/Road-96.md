@@ -3,6 +3,28 @@ class: game
 title: Road 96
 igdb-id: 141543
 cover: co77x7
+steam-id: 1466640
+steam-tags:
+  - Choices Matter
+  - Adventure
+  - 1990's
+  - Story Rich
+  - Choose Your Own Adventure
+  - Atmospheric
+  - "Dystopian "
+  - Procedural Generation
+  - Exploration
+  - Multiple Endings
+  - First-Person
+  - Emotional
+  - Nonlinear
+  - Singleplayer
+  - Colorful
+  - Interactive Fiction
+  - Dynamic Narration
+  - Action
+  - Soundtrack
+  - Comedy
 game-genre:
   - Puzzle
   - Adventure

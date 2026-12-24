@@ -3,6 +3,28 @@ class: game
 title: Hi-Fi Rush
 igdb-id: 233585
 cover: co6219
+steam-id: 1817230
+steam-tags:
+  - Rhythm
+  - Action
+  - Hack and Slash
+  - Great Soundtrack
+  - Singleplayer
+  - Cartoony
+  - Action-Adventure
+  - Music
+  - Platformer
+  - Character Action Game
+  - Spectacle fighter
+  - Colorful
+  - Stylized
+  - Comedy
+  - Beat 'em up
+  - Anime
+  - Cyberpunk
+  - Third Person
+  - Robots
+  - Adventure
 game-genre:
   - Music
   - Platform

@@ -2,6 +2,28 @@
 class: game
 title: "Death Stranding 2: On the Beach"
 cover: co9ipx
+steam-id: 3280350
+steam-tags:
+  - Open World
+  - Exploration
+  - Sci-fi
+  - Walking Simulator
+  - Atmospheric
+  - Action
+  - Third-Person Shooter
+  - Post-apocalyptic
+  - Third Person
+  - Action-Adventure
+  - Emotional
+  - Adventure
+  - Singleplayer
+  - Asynchronous Multiplayer
+  - Stealth
+  - Realistic
+  - "Dystopian "
+  - Horror
+  - Great Soundtrack
+  - Violent
 igdb-id: 228530
 game-genre:
   - Shooter

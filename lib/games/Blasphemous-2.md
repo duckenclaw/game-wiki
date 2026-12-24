@@ -2,6 +2,28 @@
 class: game
 title: Blasphemous II
 cover: co6ej3
+steam-id: 2114740
+steam-tags:
+  - Difficult
+  - Combat
+  - Fantasy
+  - Metroidvania
+  - Souls-like
+  - Adventure
+  - Pixel Graphics
+  - 2D Platformer
+  - Side Scroller
+  - Hack and Slash
+  - 2D
+  - Platformer
+  - Action RPG
+  - Horror
+  - Lore-Rich
+  - Story Rich
+  - Dark Fantasy
+  - Action-Adventure
+  - Multiple Endings
+  - Nonlinear
 igdb-id: 165390
 game-genre:
   - Platform

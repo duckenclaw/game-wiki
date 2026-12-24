@@ -3,6 +3,28 @@ class: game
 title: Arx Fatalis
 igdb-id: 602
 cover: co2zpp
+steam-id: 1700
+steam-tags:
+  - RPG
+  - First-Person
+  - Immersive Sim
+  - Dark Fantasy
+  - Classic
+  - Atmospheric
+  - Fantasy
+  - Singleplayer
+  - Dungeon Crawler
+  - Underground
+  - Adventure
+  - Action
+  - Magic
+  - Exploration
+  - Story Rich
+  - Action RPG
+  - Horror
+  - Open World
+  - Stealth
+  - Inventory Management
 game-genre:
   - Puzzle
   - Role-playing (RPG)

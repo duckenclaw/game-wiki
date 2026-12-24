@@ -3,6 +3,28 @@ class: game
 title: Metro Exodus
 igdb-id: 37016
 cover: coaroh
+steam-id: [412020, 1449560]
+steam-tags:
+  - Post-apocalyptic
+  - FPS
+  - Singleplayer
+  - Open World
+  - Story Rich
+  - Atmospheric
+  - Action
+  - Horror
+  - First-Person
+  - Survival
+  - Shooter
+  - Adventure
+  - Stealth
+  - Exploration
+  - Survival Horror
+  - Great Soundtrack
+  - Violent
+  - Gore
+  - Psychological Horror
+  - Sci-fi
 game-genre:
   - Shooter
   - Adventure

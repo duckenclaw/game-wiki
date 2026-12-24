@@ -3,6 +3,28 @@ class: game
 title: SpookWare
 igdb-id: 140637
 cover: co3o3e
+steam-id: 1574250
+steam-tags:
+  - RPG
+  - Colorful
+  - Exploration
+  - Dark Humor
+  - Rhythm
+  - Action
+  - Mystery
+  - Comedy
+  - Minigames
+  - Horror
+  - Cartoony
+  - Funny
+  - Indie
+  - Story Rich
+  - Cute
+  - Puzzle
+  - Casual
+  - Stylized
+  - Fast-Paced
+  - Point & Click
 game-genre:
   - Puzzle
   - Role-playing (RPG)

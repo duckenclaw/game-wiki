@@ -3,6 +3,28 @@ class: game
 title: "A Plague Tale: Requiem"
 igdb-id: 152242
 cover: co5pwb
+steam-id: 1182900
+steam-tags:
+  - Adventure
+  - Action
+  - Action-Adventure
+  - Cinematic
+  - Exploration
+  - Female Protagonist
+  - Third Person
+  - Atmospheric
+  - Interactive Fiction
+  - Realistic
+  - 3D
+  - Dark
+  - Emotional
+  - Alternate History
+  - Medieval
+  - Singleplayer
+  - Historical
+  - Mystery
+  - Story Rich
+  - Thriller
 game-genre:
   - Role-playing (RPG)
   - Adventure

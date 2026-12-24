@@ -3,6 +3,28 @@ class: game
 title: Rumble
 igdb-id: 132991
 cover: co9g7v
+steam-id: 890550
+steam-tags:
+  - VR
+  - Fighting
+  - Early Access
+  - Action
+  - Sports
+  - Multiplayer
+  - PvP
+  - Competitive
+  - 3D Fighter
+  - Combat
+  - Singleplayer
+  - First-Person
+  - 3D
+  - Magic
+  - Martial Arts
+  - Physics
+  - Tactical
+  - Fantasy
+  - Difficult
+  - Minigames
 game-genre:
   - Fighting
   - Sport

@@ -3,6 +3,7 @@ class: game
 title: Dishonored
 igdb-id: 533
 cover: coabgu
+steam-id: 217980
 game-genre:
   - Puzzle
   - Role-playing (RPG)

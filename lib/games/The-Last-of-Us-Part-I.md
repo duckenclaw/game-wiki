@@ -3,6 +3,28 @@ class: game
 title: The Last of Us Part I
 igdb-id: 204350
 cover: coa1gq
+steam-id: 1888930
+steam-tags:
+  - Story Rich
+  - Post-apocalyptic
+  - Zombies
+  - Horror
+  - Action-Adventure
+  - Singleplayer
+  - Shooter
+  - Third-Person Shooter
+  - Survival
+  - Third Person
+  - Cinematic
+  - Survival Horror
+  - Emotional
+  - Adventure
+  - Action
+  - Atmospheric
+  - Thriller
+  - Remake
+  - Soundtrack
+  - Violent
 game-genre:
   - Shooter
   - Adventure

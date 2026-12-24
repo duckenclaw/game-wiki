@@ -3,6 +3,28 @@ class: game
 title: "The Elder Scrolls V: Skyrim"
 igdb-id: 472
 cover: cocs1l
+steam-id: [72850, 489830]
+steam-tags:
+  - Open World
+  - RPG
+  - Fantasy
+  - Adventure
+  - Moddable
+  - Dragons
+  - First-Person
+  - Action
+  - Medieval
+  - Singleplayer
+  - Magic
+  - Story Rich
+  - Great Soundtrack
+  - Sandbox
+  - Lore-Rich
+  - Atmospheric
+  - Character Customization
+  - Action RPG
+  - Third Person
+  - Epic
 game-genre:
   - Role-playing (RPG)
   - Adventure

@@ -3,6 +3,28 @@ class: game
 title: UFO 50
 igdb-id: 54555
 cover: co24v0
+steam-id: 1147860
+steam-tags:
+  - Indie
+  - Pixel Graphics
+  - Retro
+  - Action
+  - 2D
+  - Arcade
+  - Strategy
+  - RPG
+  - Adventure
+  - Difficult
+  - 1980s
+  - Local Multiplayer
+  - Casual
+  - Minigames
+  - 2D Platformer
+  - Puzzle
+  - Great Soundtrack
+  - Platformer
+  - Roguelike
+  - Sports
 game-genre:
   - Shooter
   - Platform

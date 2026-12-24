@@ -3,6 +3,28 @@ class: game
 title: Return of the Obra Dinn
 igdb-id: 9643
 cover: co27j9
+steam-id: 653530
+steam-tags:
+  - Detective
+  - Mystery
+  - Puzzle
+  - Story Rich
+  - Atmospheric
+  - Singleplayer
+  - Indie
+  - Great Soundtrack
+  - First-Person
+  - Historical
+  - Naval
+  - Adventure
+  - Difficult
+  - Retro
+  - Multiple Endings
+  - Violent
+  - Pirates
+  - Horror
+  - Noir
+  - Walking Simulator
 game-genre:
   - Puzzle
   - Adventure

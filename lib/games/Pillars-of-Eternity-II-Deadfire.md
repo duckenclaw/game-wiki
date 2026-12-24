@@ -3,6 +3,28 @@ class: game
 title: "Pillars of Eternity II: Deadfire"
 igdb-id: 26951
 cover: co2wuo
+steam-id: 560130
+steam-tags:
+  - RPG
+  - Party-Based RPG
+  - Isometric
+  - CRPG
+  - Story Rich
+  - Singleplayer
+  - Character Customization
+  - Fantasy
+  - Choices Matter
+  - Open World
+  - Turn-Based
+  - Real-Time with Pause
+  - Pirates
+  - Adventure
+  - Nudity
+  - Exploration
+  - Romance
+  - Atmospheric
+  - Great Soundtrack
+  - Female Protagonist
 game-genre:
   - Role-playing (RPG)
   - Adventure

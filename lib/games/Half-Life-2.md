@@ -3,6 +3,28 @@ class: game
 title: Half-Life 2
 igdb-id: 233
 cover: co1nmw
+steam-id: 220
+steam-tags:
+  - FPS
+  - Action
+  - Sci-fi
+  - Classic
+  - Singleplayer
+  - Story Rich
+  - Shooter
+  - First-Person
+  - Adventure
+  - "Dystopian "
+  - Atmospheric
+  - Silent Protagonist
+  - Zombies
+  - Physics
+  - Great Soundtrack
+  - Aliens
+  - Horror
+  - Multiplayer
+  - Puzzle
+  - Moddable
 game-genre:
   - Shooter
   - Adventure

@@ -3,6 +3,26 @@ class: game
 title: "Divinity: Dragon Commander"
 igdb-id: 2905
 cover: co25os
+steam-id: 243950
+steam-tags:
+  - Strategy
+  - RPG
+  - Dragons
+  - Fantasy
+  - RTS
+  - Action
+  - Steampunk
+  - Singleplayer
+  - Turn-Based
+  - Choices Matter
+  - Real-Time with Pause
+  - Story Rich
+  - Multiplayer
+  - Comedy
+  - Romance
+  - Co-op
+  - Great Soundtrack
+  - Dating Sim
 game-genre:
   - Real Time Strategy (RTS)
   - Role-playing (RPG)

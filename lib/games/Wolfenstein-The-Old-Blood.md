@@ -3,6 +3,28 @@ class: game
 title: "Wolfenstein: The Old Blood"
 igdb-id: 9192
 cover: co21et
+steam-id: 350080
+steam-tags:
+  - FPS
+  - Action
+  - World War II
+  - Gore
+  - Alternate History
+  - Shooter
+  - Singleplayer
+  - Stealth
+  - Zombies
+  - First-Person
+  - Atmospheric
+  - Story Rich
+  - War
+  - Adventure
+  - Horror
+  - Sci-fi
+  - Multiplayer
+  - Funny
+  - Violent
+  - Great Soundtrack
 game-genre:
   - Shooter
   - Adventure

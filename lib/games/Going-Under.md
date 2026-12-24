@@ -3,6 +3,28 @@ class: game
 title: Going Under
 igdb-id: 122662
 cover: co1xv5
+steam-id: 1154810
+steam-tags:
+  - Action Roguelike
+  - Dungeon Crawler
+  - Beat 'em up
+  - Roguelite
+  - Hack and Slash
+  - Female Protagonist
+  - Difficult
+  - Roguelike
+  - Souls-like
+  - Cute
+  - Action RPG
+  - Funny
+  - Third Person
+  - Action-Adventure
+  - Colorful
+  - Procedural Generation
+  - Story Rich
+  - "Dystopian "
+  - Action
+  - Cyberpunk
 game-genre:
   - Adventure
   - Visual Novel

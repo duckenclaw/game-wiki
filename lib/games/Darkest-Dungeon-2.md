@@ -2,6 +2,28 @@
 class: game
 title: Darkest Dungeon II
 cover: co6grp
+steam-id: 1940340
+steam-tags:
+  - Turn-Based Tactics
+  - Roguelite
+  - Dark Fantasy
+  - Dungeon Crawler
+  - Lovecraftian
+  - Singleplayer
+  - Roguelike
+  - Perma Death
+  - Turn-Based
+  - Turn-Based Combat
+  - Party-Based RPG
+  - Story Rich
+  - Gothic
+  - 2D
+  - CRPG
+  - RPG
+  - Turn-Based Strategy
+  - Hand-drawn
+  - Procedural Generation
+  - Stylized
 igdb-id: 115425
 game-genre:
   - Role-playing (RPG)

@@ -17,6 +17,7 @@ games:
   - "[[Tekken-7]]"
   - "[[Tekken-8]]"
   - "[[Blood-of-the-Dawnwalker]]"
+  - "[[Elden-Ring-Nightreign]]"
 studios:
   - "[[Bandai-Namco-Studios]]"
   - "[[Tose]]"

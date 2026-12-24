@@ -3,6 +3,28 @@ class: game
 title: Book of Travels
 igdb-id: 122406
 cover: co2xde
+steam-id: 1152340
+steam-tags:
+  - Singleplayer
+  - Relaxing
+  - Choices Matter
+  - Walking Simulator
+  - RPG
+  - Adventure
+  - Character Customization
+  - Exploration
+  - Open World
+  - Fantasy
+  - Trading
+  - Hand-drawn
+  - Nonlinear
+  - Magic
+  - Narrative
+  - Atmospheric
+  - Action
+  - Lore-Rich
+  - Point & Click
+  - Mystery
 game-genre:
   - Role-playing (RPG)
   - Adventure

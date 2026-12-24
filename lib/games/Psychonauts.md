@@ -3,6 +3,28 @@ class: game
 title: Psychonauts
 igdb-id: 1339
 cover: cob7ms
+steam-id: 3830
+steam-tags:
+  - Platformer
+  - Comedy
+  - Adventure
+  - Singleplayer
+  - Action
+  - Funny
+  - 3D Platformer
+  - Third Person
+  - Classic
+  - Story Rich
+  - Psychological
+  - Great Soundtrack
+  - Surreal
+  - Collectathon
+  - Cartoony
+  - Exploration
+  - Action-Adventure
+  - 3D
+  - Indie
+  - Psychedelic
 game-genre:
   - Platform
   - Puzzle

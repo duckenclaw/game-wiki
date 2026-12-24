@@ -3,6 +3,28 @@ class: game
 title: Ori and the Will of the Wisps
 igdb-id: 37001
 cover: cocjl7
+steam-id: 1057090
+steam-tags:
+  - Beautiful
+  - Metroidvania
+  - Platformer
+  - Great Soundtrack
+  - Singleplayer
+  - Action
+  - Adventure
+  - Atmospheric
+  - Story Rich
+  - Exploration
+  - Cute
+  - Action-Adventure
+  - Puzzle
+  - Emotional
+  - 2D
+  - Indie
+  - Fantasy
+  - Difficult
+  - Open World
+  - Souls-like
 game-genre:
   - Platform
   - Adventure

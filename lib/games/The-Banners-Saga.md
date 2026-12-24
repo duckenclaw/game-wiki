@@ -2,6 +2,28 @@
 class: game
 title: The Banner Saga
 cover: co27ah
+steam-id: 237990
+steam-tags:
+  - Tactical RPG
+  - Turn-Based
+  - Strategy RPG
+  - Turn-Based Strategy
+  - RPG
+  - Strategy
+  - Choices Matter
+  - 2D
+  - Story Rich
+  - Hand-drawn
+  - Fantasy
+  - Tactical
+  - Atmospheric
+  - Vikings
+  - Adventure
+  - Singleplayer
+  - Indie
+  - Great Soundtrack
+  - Turn-Based Tactics
+  - Touch-Friendly
 igdb-id: 5508
 game-genre:
   - Role-playing (RPG)

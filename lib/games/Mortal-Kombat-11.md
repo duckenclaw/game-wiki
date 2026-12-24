@@ -3,6 +3,28 @@ class: game
 title: Mortal Kombat 11
 igdb-id: 112916
 cover: co20mh
+steam-id: 976310
+steam-tags:
+  - Fighting
+  - Gore
+  - Multiplayer
+  - Violent
+  - Action
+  - 2D Fighter
+  - Local Multiplayer
+  - Competitive
+  - Singleplayer
+  - Character Customization
+  - Story Rich
+  - Atmospheric
+  - Great Soundtrack
+  - Sexual Content
+  - Cute
+  - Arcade
+  - 2.5D
+  - Horror
+  - Controller
+  - Co-op
 game-genre:
   - Fighting
 game-modes:

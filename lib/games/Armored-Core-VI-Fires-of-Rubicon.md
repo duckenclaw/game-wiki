@@ -3,6 +3,28 @@ class: game
 title: "Armored Core VI: Fires of Rubicon"
 igdb-id: 228542
 cover: coc408
+steam-id: 1888160
+steam-tags:
+  - Mechs
+  - Character Customization
+  - Action
+  - Robots
+  - Third Person
+  - Combat
+  - Fast-Paced
+  - Souls-like
+  - Sci-fi
+  - 3D
+  - Multiplayer
+  - Futuristic
+  - Singleplayer
+  - Post-apocalyptic
+  - Difficult
+  - Vehicular Combat
+  - Soundtrack
+  - Military
+  - Action-Adventure
+  - Atmospheric
 game-genre:
   - Shooter
 game-modes:

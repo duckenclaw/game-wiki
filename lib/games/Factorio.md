@@ -3,6 +3,28 @@ class: game
 title: Factorio
 igdb-id: 7046
 cover: co1tfy
+steam-id: 427520
+steam-tags:
+  - Automation
+  - Base Building
+  - Resource Management
+  - Sandbox
+  - Crafting
+  - Strategy
+  - Multiplayer
+  - Survival
+  - Management
+  - Open World
+  - Building
+  - Co-op
+  - 2D
+  - Moddable
+  - Singleplayer
+  - Trains
+  - Simulation
+  - Pixel Graphics
+  - City Builder
+  - Indie
 game-genre:
   - Simulator
   - Strategy

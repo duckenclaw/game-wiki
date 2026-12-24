@@ -3,6 +3,28 @@ class: game
 title: Borderlands 2
 igdb-id: 1011
 cover: co9ba3
+steam-id: 49520
+steam-tags:
+  - Loot
+  - Shooter
+  - Action
+  - Multiplayer
+  - Co-op
+  - Looter Shooter
+  - FPS
+  - RPG
+  - First-Person
+  - Funny
+  - Comedy
+  - Open World
+  - Combat
+  - Online Co-Op
+  - Adventure
+  - Action RPG
+  - Dark Humor
+  - Singleplayer
+  - Memes
+  - Sci-fi
 game-genre:
   - Shooter
   - Role-playing (RPG)

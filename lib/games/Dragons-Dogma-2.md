@@ -2,6 +2,28 @@
 class: game
 title: Dragon's Dogma II
 cover: co833w
+steam-id: 2054970
+steam-tags:
+  - Open World
+  - RPG
+  - Action RPG
+  - Fantasy
+  - Singleplayer
+  - Action
+  - Adventure
+  - Character Customization
+  - Dragons
+  - Magic
+  - Action-Adventure
+  - Medieval
+  - Swordplay
+  - Third Person
+  - Physics
+  - Lore-Rich
+  - Multiplayer
+  - 3D
+  - PvE
+  - Artificial Intelligence
 igdb-id: 115060
 game-genre:
   - Role-playing (RPG)

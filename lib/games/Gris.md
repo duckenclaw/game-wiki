@@ -3,6 +3,28 @@ class: game
 title: Gris
 igdb-id: 22917
 cover: co1qv5
+steam-id: 683320
+steam-tags:
+  - Beautiful
+  - Atmospheric
+  - Great Soundtrack
+  - Indie
+  - Female Protagonist
+  - Adventure
+  - Hand-drawn
+  - Platformer
+  - Singleplayer
+  - Relaxing
+  - 2D
+  - Story Rich
+  - Puzzle
+  - Colorful
+  - Puzzle Platformer
+  - Surreal
+  - Casual
+  - Exploration
+  - Walking Simulator
+  - Anime
 game-genre:
   - Platform
   - Puzzle

@@ -3,6 +3,28 @@ class: game
 title: Ultrakill
 igdb-id: 124333
 cover: co46s3
+steam-id: 1229490
+steam-tags:
+  - Fast-Paced
+  - Gore
+  - FPS
+  - Boomer Shooter
+  - Character Action Game
+  - Arena Shooter
+  - Spectacle fighter
+  - Great Soundtrack
+  - Dating Sim
+  - Singleplayer
+  - Retro
+  - Difficult
+  - Shooter
+  - First-Person
+  - Action
+  - Robots
+  - Colorful
+  - Score Attack
+  - Early Access
+  - Old School
 game-genre:
   - Shooter
   - Platform

@@ -3,6 +3,28 @@ class: game
 title: Exo One
 igdb-id: 81909
 cover: co1xto
+steam-id: 773370
+steam-tags:
+  - Atmospheric
+  - Space
+  - Exploration
+  - Flight
+  - Adventure
+  - Relaxing
+  - Physics
+  - Walking Simulator
+  - 3D Platformer
+  - Space Sim
+  - Controller
+  - Sci-fi
+  - 3D
+  - Story Rich
+  - Simulation
+  - Psychedelic
+  - Realistic
+  - Philosophical
+  - Mystery
+  - Linear
 game-genre:
   - Simulator
   - Adventure

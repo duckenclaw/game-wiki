@@ -2,6 +2,28 @@
 class: game
 title: The Stanley Parable
 cover: co1rc9
+steam-id: 221910
+steam-tags:
+  - Comedy
+  - Indie
+  - Walking Simulator
+  - First-Person
+  - Psychological
+  - Funny
+  - Satire
+  - Dynamic Narration
+  - Adventure
+  - Multiple Endings
+  - Exploration
+  - Singleplayer
+  - Choices Matter
+  - Story Rich
+  - Short
+  - Surreal
+  - Atmospheric
+  - Puzzle
+  - Casual
+  - Psychological Horror
 igdb-id: 3035
 game-genre:
   - Adventure

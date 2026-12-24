@@ -3,6 +3,28 @@ class: game
 title: Avowed
 igdb-id: 135994
 cover: co7nbb
+steam-id: 2457220
+steam-tags:
+  - RPG
+  - Fantasy
+  - Singleplayer
+  - First-Person
+  - Story Rich
+  - Magic
+  - Adventure
+  - Character Customization
+  - Choices Matter
+  - Combat
+  - Action RPG
+  - Open World
+  - Third Person
+  - Colorful
+  - 3D
+  - Violent
+  - Action
+  - Atmospheric
+  - Souls-like
+  - Multiplayer
 game-genre:
   - Role-playing (RPG)
   - Adventure

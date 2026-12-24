@@ -10,6 +10,10 @@ games:
   - "[[Pathfinder-Kingmaker]]"
   - "[[Kingdom-Come-Deliverance-II]]"
   - "[[Metro-Awakening]]"
+  - "[[Sacred-3]]"
+  - "[[Dead-Island]]"
+  - "[[Dead-by-Daylight]]"
+  - "[[Dead-Island-Epidemic]]"
 studios:
   - "[[4A-Games]]"
   - "[[Warhorse-Studios]]"
@@ -18,5 +22,9 @@ studios:
   - "[[Owlcat-Games]]"
   - "[[Dambuster-Studios]]"
   - "[[Vertigo-Games]]"
+  - "[[Keen-Games]]"
+  - "[[Techland]]"
+  - "[[Behaviour-Interactive]]"
+  - "[[Stunlock-Studios]]"
 ---
 # Overview

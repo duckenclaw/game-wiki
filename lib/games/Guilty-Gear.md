@@ -3,6 +3,21 @@ class: game
 title: Guilty Gear
 igdb-id: 9140
 cover: co1tez
+steam-id: 850980
+steam-tags:
+  - Action
+  - Fighting
+  - Classic
+  - 2D Fighter
+  - Anime
+  - Local Multiplayer
+  - Singleplayer
+  - Controller
+  - Great Soundtrack
+  - Arcade
+  - eSports
+  - Pixel Graphics
+  - Retro
 game-genre:
 game-modes:
   - Single player

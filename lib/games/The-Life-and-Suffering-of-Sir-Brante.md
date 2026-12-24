@@ -3,6 +3,28 @@ class: game
 title: The Life and Suffering of Sir Brante
 igdb-id: 138871
 cover: co2i7r
+steam-id: 1272160
+steam-tags:
+  - Choices Matter
+  - Story Rich
+  - RPG
+  - Interactive Fiction
+  - Choose Your Own Adventure
+  - Visual Novel
+  - Text-Based
+  - Medieval
+  - Indie
+  - Singleplayer
+  - Adventure
+  - Atmospheric
+  - Replay Value
+  - Simulation
+  - Dark Fantasy
+  - Strategy
+  - Violent
+  - Management
+  - 2D
+  - Tabletop
 game-genre:
   - Role-playing (RPG)
   - Simulator

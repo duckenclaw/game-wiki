@@ -3,6 +3,28 @@ class: game
 title: Path of Exile 2
 igdb-id: 125642
 cover: codxst
+steam-id: 2694490
+steam-tags:
+  - Action RPG
+  - Hack and Slash
+  - RPG
+  - Loot
+  - Isometric
+  - MMORPG
+  - Souls-like
+  - Dark Fantasy
+  - Multiplayer
+  - Action
+  - Dungeon Crawler
+  - Adventure
+  - Online Co-Op
+  - Character Customization
+  - Inventory Management
+  - Crafting
+  - Dark
+  - Early Access
+  - Free to Play
+  - Horror
 game-genre:
   - Role-playing (RPG)
   - Hack and slash/Beat em up

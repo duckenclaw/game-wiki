@@ -4,6 +4,7 @@ games:
   - "[[INDIKA]]"
   - "[[Thaumaturge]]"
   - "[[The-Alters]]"
+  - "[[Frostpunk-2]]"
 studios:
   - "[[Odd-Meter]]"
   - "[[Fools-Theory]]"

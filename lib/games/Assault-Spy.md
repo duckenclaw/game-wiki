@@ -3,6 +3,18 @@ class: game
 title: Assault Spy
 igdb-id: 86514
 cover: co9nc4
+steam-id: 767930
+steam-tags:
+  - Action
+  - Character Action Game
+  - Indie
+  - Hack and Slash
+  - Anime
+  - Spectacle fighter
+  - Violent
+  - Singleplayer
+  - Beat 'em up
+  - Fighting
 game-genre:
   - Hack and slash/Beat 'em up
   - Adventure

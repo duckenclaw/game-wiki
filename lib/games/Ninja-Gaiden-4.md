@@ -3,6 +3,28 @@ class: game
 title: Ninja Gaiden 4
 igdb-id: 329130
 cover: co9b3p
+steam-id: 2627260
+steam-tags:
+  - Action
+  - Hack and Slash
+  - Ninja
+  - Adventure
+  - Gore
+  - Action-Adventure
+  - Singleplayer
+  - Violent
+  - 3D
+  - Spectacle fighter
+  - Difficult
+  - Character Action Game
+  - Third Person
+  - Cyberpunk
+  - Great Soundtrack
+  - Fast-Paced
+  - Sci-fi
+  - Swordplay
+  - Sexual Content
+  - Story Rich
 game-genre:
   - Hack and slash/Beat em up
   - Adventure

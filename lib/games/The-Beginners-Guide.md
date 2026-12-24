@@ -3,6 +3,28 @@ class: game
 title: The Beginner's Guide
 igdb-id: 13212
 cover: co2rz1
+steam-id: 303210
+steam-tags:
+  - Story Rich
+  - Walking Simulator
+  - Indie
+  - Atmospheric
+  - First-Person
+  - Short
+  - Singleplayer
+  - Abstract
+  - Adventure
+  - Surreal
+  - Psychological
+  - Emotional
+  - Experimental
+  - Great Soundtrack
+  - Philosophical
+  - Dark
+  - Psychological Horror
+  - Puzzle
+  - Casual
+  - Exploration
 game-genre:
   - Adventure
   - Indie

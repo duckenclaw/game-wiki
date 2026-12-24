@@ -8,6 +8,7 @@ games:
   - "[[Bayonetta-3]]"
   - "[[Bayonetta-Origins]]"
   - "[[Ninja-Gaiden-4]]"
+  - "[[Vanquish]]"
 studios:
 ---
 # Overview

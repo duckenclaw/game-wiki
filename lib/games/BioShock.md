@@ -3,6 +3,28 @@ class: game
 title: BioShock
 igdb-id: 20
 cover: co2mli
+steam-id: 7670
+steam-tags:
+  - FPS
+  - Atmospheric
+  - Story Rich
+  - Action
+  - Singleplayer
+  - Horror
+  - Steampunk
+  - First-Person
+  - Shooter
+  - Sci-fi
+  - Classic
+  - RPG
+  - "Dystopian "
+  - Adventure
+  - Underwater
+  - Immersive
+  - Dark
+  - Great Soundtrack
+  - Alternate History
+  - Immersive Sim
 game-genre:
   - Shooter
   - Hack and slash/Beat 'em up

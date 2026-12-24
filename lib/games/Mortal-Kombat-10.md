@@ -3,6 +3,28 @@ class: game
 title: Mortal Kombat X
 igdb-id: 7292
 cover: co1y08
+steam-id: 307780
+steam-tags:
+  - Fighting
+  - Gore
+  - Action
+  - Multiplayer
+  - Violent
+  - Local Multiplayer
+  - 2D Fighter
+  - Competitive
+  - Atmospheric
+  - Singleplayer
+  - Arcade
+  - Great Soundtrack
+  - Online Co-Op
+  - 2.5D
+  - Fantasy
+  - Third Person
+  - Horror
+  - Female Protagonist
+  - Difficult
+  - Controller
 game-genre:
   - Fighting
 game-modes:

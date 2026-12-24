@@ -3,6 +3,28 @@ class: game
 title: Terra Nil
 igdb-id: 152424
 cover: co66nn
+steam-id: 1593030
+steam-tags:
+  - Nature
+  - Strategy
+  - Relaxing
+  - Puzzle
+  - City Builder
+  - Procedural Generation
+  - Atmospheric
+  - Casual
+  - Isometric
+  - Singleplayer
+  - Turn-Based Strategy
+  - 2.5D
+  - Colorful
+  - Resource Management
+  - Emotional
+  - Cute
+  - Family Friendly
+  - Stylized
+  - Instrumental Music
+  - Post-apocalyptic
 game-genre:
   - Simulator
   - Strategy

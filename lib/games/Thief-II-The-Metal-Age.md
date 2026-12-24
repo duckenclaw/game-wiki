@@ -3,6 +3,28 @@ class: game
 title: "Thief II: The Metal Age"
 igdb-id: 1
 cover: co698n
+steam-id: 211740
+steam-tags:
+  - Stealth
+  - Classic
+  - Steampunk
+  - Atmospheric
+  - First-Person
+  - Immersive Sim
+  - Action
+  - Singleplayer
+  - Story Rich
+  - Fantasy
+  - Immersive
+  - Dark Fantasy
+  - Dark
+  - Medieval
+  - Adventure
+  - Sequel
+  - FPS
+  - Horror
+  - Great Soundtrack
+  - Exploration
 game-genre:
   - Shooter
   - Simulator

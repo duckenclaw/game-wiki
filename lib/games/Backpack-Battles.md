@@ -3,6 +3,28 @@ class: game
 title: Backpack Battles
 igdb-id: 253659
 cover: coaaw3
+steam-id: 2427700
+steam-tags:
+  - Auto Battler
+  - Inventory Management
+  - Strategy
+  - PvP
+  - Roguelike Deckbuilder
+  - Asynchronous Multiplayer
+  - Multiplayer
+  - Roguelike
+  - Indie
+  - Tactical
+  - Turn-Based
+  - Card Battler
+  - Loot
+  - Replay Value
+  - Combat
+  - 2D
+  - Female Protagonist
+  - Cute
+  - Hand-drawn
+  - Fantasy
 game-genre:
   - Strategy
   - Turn-based strategy (TBS)

@@ -3,6 +3,28 @@ class: game
 title: Space Wreck
 igdb-id: 122417
 cover: co41wm
+steam-id: 1063540
+steam-tags:
+  - RPG
+  - Post-apocalyptic
+  - CRPG
+  - Story Rich
+  - Atmospheric
+  - Isometric
+  - Multiple Endings
+  - Choices Matter
+  - Pixel Graphics
+  - Exploration
+  - Turn-Based Combat
+  - Nonlinear
+  - Space Sim
+  - Lore-Rich
+  - Diplomacy
+  - Sci-fi
+  - Stylized
+  - Colorful
+  - "Dystopian "
+  - Turn-Based Strategy
 game-genre:
   - Role-playing (RPG)
   - Indie

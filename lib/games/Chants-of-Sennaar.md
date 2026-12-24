@@ -3,6 +3,28 @@ class: game
 title: Chants of Sennaar
 igdb-id: 198499
 cover: co9mjo
+steam-id: 1931770
+steam-tags:
+  - Puzzle
+  - Singleplayer
+  - Adventure
+  - Indie
+  - Colorful
+  - Word Game
+  - Point & Click
+  - Atmospheric
+  - Detective
+  - Stylized
+  - Mythology
+  - Language Learning
+  - Exploration
+  - Story Rich
+  - Great Soundtrack
+  - Stealth
+  - Mystery
+  - Relaxing
+  - Puzzle Platformer
+  - Action-Adventure
 game-genre:
   - Puzzle
   - Adventure

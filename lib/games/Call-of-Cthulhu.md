@@ -3,6 +3,28 @@ class: game
 title: Call of Cthulhu
 igdb-id: 9176
 cover: co2d3a
+steam-id: 399810
+steam-tags:
+  - Lovecraftian
+  - Horror
+  - Psychological Horror
+  - Detective
+  - Adventure
+  - Atmospheric
+  - Story Rich
+  - Singleplayer
+  - Mystery
+  - First-Person
+  - RPG
+  - Walking Simulator
+  - Choices Matter
+  - Dark
+  - Stealth
+  - Survival Horror
+  - Gore
+  - Puzzle
+  - Multiplayer
+  - Open World
 game-genre:
   - Role-playing (RPG)
   - Adventure

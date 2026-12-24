@@ -3,6 +3,28 @@ class: game
 title: Deathloop
 igdb-id: 113598
 cover: co4nzt
+steam-id: 1252330
+steam-tags:
+  - FPS
+  - Action
+  - Stealth
+  - Immersive Sim
+  - First-Person
+  - Shooter
+  - Singleplayer
+  - Multiplayer
+  - Assassins
+  - Time Manipulation
+  - Roguelite
+  - Story Rich
+  - Adventure
+  - PvP
+  - Tactical
+  - Violent
+  - Gore
+  - Parkour
+  - Action-Adventure
+  - Sexual Content
 game-genre:
   - Shooter
   - Adventure

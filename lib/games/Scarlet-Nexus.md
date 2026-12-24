@@ -3,6 +3,28 @@ class: game
 title: Scarlet Nexus
 igdb-id: 133302
 cover: co3b6l
+steam-id: 775500
+steam-tags:
+  - Anime
+  - Action
+  - RPG
+  - JRPG
+  - Action RPG
+  - Adventure
+  - Sci-fi
+  - Action-Adventure
+  - Combat
+  - Character Action Game
+  - Open World
+  - Fighting
+  - Fantasy
+  - Interactive Fiction
+  - Futuristic
+  - Character Customization
+  - Singleplayer
+  - Strategy RPG
+  - Hack and Slash
+  - Souls-like
 game-genre:
   - Role-playing (RPG)
   - Adventure

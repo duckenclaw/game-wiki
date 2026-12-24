@@ -3,6 +3,28 @@ class: game
 title: "Deus Ex: Invisible War"
 igdb-id: 42
 cover: coboyb
+steam-id: 6920
+steam-tags:
+  - Cyberpunk
+  - Action
+  - FPS
+  - RPG
+  - Sci-fi
+  - Stealth
+  - Immersive Sim
+  - Singleplayer
+  - Transhumanism
+  - First-Person
+  - "Dystopian "
+  - Female Protagonist
+  - Shooter
+  - Story Rich
+  - Atmospheric
+  - Classic
+  - Conspiracy
+  - Action RPG
+  - Adventure
+  - Great Soundtrack
 game-genre:
   - Shooter
   - Role-playing (RPG)

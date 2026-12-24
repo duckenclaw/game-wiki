@@ -3,6 +3,28 @@ class: game
 title: Death Stranding
 igdb-id: 19564
 cover: cocsvh
+steam-id: 1190460
+steam-tags:
+  - Walking Simulator
+  - Open World
+  - Story Rich
+  - Great Soundtrack
+  - Atmospheric
+  - Post-apocalyptic
+  - Cinematic
+  - Sci-fi
+  - Inventory Management
+  - Third Person
+  - Exploration
+  - Adventure
+  - Singleplayer
+  - Lore-Rich
+  - Surreal
+  - Psychological Horror
+  - Stealth
+  - Action
+  - Dark
+  - Survival
 game-genre:
   - Shooter
   - Role-playing (RPG)

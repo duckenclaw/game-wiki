@@ -3,6 +3,28 @@ class: game
 title: Bayonetta
 igdb-id: 2136
 cover: co8nf4
+steam-id: 460790
+steam-tags:
+  - Action
+  - Female Protagonist
+  - Hack and Slash
+  - Sexual Content
+  - Nudity
+  - Singleplayer
+  - Spectacle fighter
+  - Great Soundtrack
+  - Character Action Game
+  - Adventure
+  - Fast-Paced
+  - Third Person
+  - Beat 'em up
+  - Fantasy
+  - Comedy
+  - Classic
+  - Gore
+  - Anime
+  - Atmospheric
+  - Difficult
 game-genre:
   - Hack and slash/Beat 'em up
   - Adventure

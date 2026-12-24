@@ -2,6 +2,28 @@
 class: game
 title: "Middle-earth: Shadow of Mordor"
 cover: co20pd
+steam-id: 241930
+steam-tags:
+  - Open World
+  - Action
+  - Fantasy
+  - Adventure
+  - Third Person
+  - Stealth
+  - Singleplayer
+  - RPG
+  - Action RPG
+  - Assassins
+  - Hack and Slash
+  - Gore
+  - Parkour
+  - Story Rich
+  - Atmospheric
+  - Dark Fantasy
+  - Magic
+  - Lore-Rich
+  - Based On A Novel
+  - Sandbox
 igdb-id: 3025
 game-genre:
   - Role-playing (RPG)

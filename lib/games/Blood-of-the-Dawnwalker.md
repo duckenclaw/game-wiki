@@ -2,6 +2,28 @@
 class: game
 title: The Blood of Dawnwalker
 cover: cob7ym
+steam-id: 3751260
+steam-tags:
+  - RPG
+  - Open World
+  - Dark Fantasy
+  - Action RPG
+  - Vampires
+  - Adventure
+  - Singleplayer
+  - Third Person
+  - Fantasy
+  - Story Rich
+  - Action
+  - Atmospheric
+  - Time Management
+  - Choices Matter
+  - Combat
+  - Action-Adventure
+  - Realistic
+  - Historical
+  - Gore
+  - Multiple Endings
 igdb-id: 282831
 game-genre:
   - Role-playing (RPG)

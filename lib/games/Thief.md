@@ -1,6 +1,28 @@
 ---
 class: game
 title: Thief
+steam-id: 239160
+steam-tags:
+  - Stealth
+  - Action
+  - First-Person
+  - Adventure
+  - Singleplayer
+  - Dark
+  - Reboot
+  - Steampunk
+  - Atmospheric
+  - Horror
+  - Parkour
+  - Assassins
+  - Open World
+  - Heist
+  - Medieval
+  - Nudity
+  - RPG
+  - Fantasy
+  - FPS
+  - Remake
 game-genre:
   - Shooter
   - Simulator

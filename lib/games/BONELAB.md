@@ -3,6 +3,28 @@ class: game
 title: Bonelab
 igdb-id: 198230
 cover: co4q6t
+steam-id: 1592190
+steam-tags:
+  - VR
+  - Physics
+  - Sandbox
+  - Shooter
+  - Action
+  - First-Person
+  - FPS
+  - Violent
+  - Action-Adventure
+  - Puzzle
+  - Combat
+  - Experimental
+  - Underground
+  - Story Rich
+  - Psychological
+  - Indie
+  - Singleplayer
+  - Dark
+  - Atmospheric
+  - Female Protagonist
 game-genre:
   - Shooter
   - Simulator

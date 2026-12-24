@@ -3,6 +3,28 @@ class: game
 title: Persona 3 Reload
 igdb-id: 252647
 cover: coc4jz
+steam-id: 2161700
+steam-tags:
+  - JRPG
+  - Anime
+  - RPG
+  - Party-Based RPG
+  - Story Rich
+  - Turn-Based Strategy
+  - Great Soundtrack
+  - Turn-Based Combat
+  - Emotional
+  - Dating Sim
+  - Adventure
+  - Dark
+  - Singleplayer
+  - Strategy
+  - Strategy RPG
+  - Multiple Endings
+  - Mystery
+  - Colorful
+  - Supernatural
+  - Controller
 game-genre:
   - Role-playing (RPG)
   - Strategy

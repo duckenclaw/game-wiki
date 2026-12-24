@@ -3,6 +3,28 @@ class: game
 title: Cruelty Squad
 igdb-id: 142076
 cover: co9hn0
+steam-id: 1388770
+steam-tags:
+  - Capitalism
+  - Surreal
+  - Immersive Sim
+  - FPS
+  - Psychological Horror
+  - Psychedelic
+  - Shooter
+  - Cyberpunk
+  - First-Person
+  - Dark Humor
+  - "Dystopian "
+  - Lore-Rich
+  - Stealth
+  - Stylized
+  - Action
+  - Assassins
+  - Retro
+  - Tactical
+  - Post-apocalyptic
+  - Simulation
 game-genre:
   - Shooter
   - Simulator

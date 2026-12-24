@@ -3,6 +3,28 @@ class: game
 title: No Longer Home
 igdb-id: 116408
 cover: co6l5y
+steam-id: 651490
+steam-tags:
+  - Interactive Fiction
+  - LGBTQ+
+  - Story Rich
+  - Point & Click
+  - Minimalist
+  - Emotional
+  - Indie
+  - Relaxing
+  - Stylized
+  - Exploration
+  - Cute
+  - Atmospheric
+  - Visual Novel
+  - Surreal
+  - Adventure
+  - Singleplayer
+  - Dialogue Heavy
+  - Philosophical
+  - Casual
+  - Romance
 game-genre:
   - Point-and-click
   - Adventure

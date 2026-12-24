@@ -3,6 +3,28 @@ class: game
 title: Ori and the Blind Forest
 igdb-id: 7344
 cover: co1y41
+steam-id: [261570, 387290]
+steam-tags:
+  - Great Soundtrack
+  - Atmospheric
+  - Platformer
+  - Metroidvania
+  - Adventure
+  - Story Rich
+  - Fantasy
+  - 2D
+  - Cute
+  - Singleplayer
+  - Difficult
+  - Action
+  - Indie
+  - Puzzle Platformer
+  - Exploration
+  - Puzzle
+  - Side Scroller
+  - Open World
+  - Family Friendly
+  - RPG
 game-genre:
   - Platform
   - Adventure

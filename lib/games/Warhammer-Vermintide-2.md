@@ -3,6 +3,28 @@ class: game
 title: "Warhammer: Vermintide 2"
 igdb-id: 55189
 cover: co20u8
+steam-id: 552500
+steam-tags:
+  - Co-op
+  - Dark Fantasy
+  - Hack and Slash
+  - Multiplayer
+  - Online Co-Op
+  - Dwarves
+  - Gore
+  - PvE
+  - First-Person
+  - Fantasy
+  - RPG
+  - Elves
+  - Combat
+  - Roguelite
+  - Action RPG
+  - Action
+  - Atmospheric
+  - FPS
+  - Singleplayer
+  - Adventure
 game-genre:
   - Shooter
   - Role-playing (RPG)

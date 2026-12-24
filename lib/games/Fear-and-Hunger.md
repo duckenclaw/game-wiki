@@ -3,6 +3,28 @@ class: game
 title: Fear & Hunger
 igdb-id: 114110
 cover: co5wgw
+steam-id: 1002300
+steam-tags:
+  - Dark Fantasy
+  - Sexual Content
+  - RPG
+  - Horror
+  - Gore
+  - Psychological Horror
+  - Violent
+  - Nudity
+  - Difficult
+  - Turn-Based Combat
+  - Dark
+  - Indie
+  - Lovecraftian
+  - Dungeon Crawler
+  - Atmospheric
+  - Adventure
+  - Roguelike
+  - 2D
+  - JRPG
+  - Survival Horror
 game-genre:
   - Role-playing (RPG)
   - Turn-based strategy (TBS)

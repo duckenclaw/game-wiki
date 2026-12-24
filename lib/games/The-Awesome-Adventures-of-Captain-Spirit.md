@@ -3,6 +3,28 @@ class: game
 title: The Awesome Adventures of Captain Spirit
 igdb-id: 103283
 cover: cobugo
+steam-id: 845070
+steam-tags:
+  - Free to Play
+  - Story Rich
+  - Adventure
+  - Choices Matter
+  - Atmospheric
+  - Singleplayer
+  - Great Soundtrack
+  - Superhero
+  - Short
+  - Point & Click
+  - Walking Simulator
+  - Third Person
+  - Controller
+  - Emotional
+  - Action
+  - Casual
+  - Cute
+  - Indie
+  - Memes
+  - Multiplayer
 game-genre:
   - Adventure
 game-modes:

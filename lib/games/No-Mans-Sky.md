@@ -3,6 +3,28 @@ class: game
 title: No Man's Sky
 igdb-id: 3225
 cover: cocnm2
+steam-id: 275850
+steam-tags:
+  - Open World
+  - Space
+  - Open World Survival Craft
+  - Exploration
+  - Sci-fi
+  - Survival
+  - Multiplayer
+  - Procedural Generation
+  - Adventure
+  - Sandbox
+  - First-Person
+  - Singleplayer
+  - Atmospheric
+  - Crafting
+  - Space Sim
+  - Indie
+  - Action
+  - Simulation
+  - VR
+  - FPS
 game-genre:
 game-modes:
 game-genre-tags:

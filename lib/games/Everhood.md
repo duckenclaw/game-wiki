@@ -3,6 +3,28 @@ class: game
 title: Everhood
 igdb-id: 132083
 cover: co47m2
+steam-id: 1229380
+steam-tags:
+  - Great Soundtrack
+  - Music
+  - Story Rich
+  - Psychedelic
+  - Singleplayer
+  - Bullet Hell
+  - 2D
+  - Pixel Graphics
+  - Surreal
+  - RPG
+  - Rhythm
+  - Indie
+  - Colorful
+  - Action-Adventure
+  - Multiple Endings
+  - 2.5D
+  - Action
+  - Adventure
+  - Level Editor
+  - Epic
 game-genre:
   - Music
   - Role-playing (RPG)

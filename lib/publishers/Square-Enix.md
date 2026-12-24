@@ -16,6 +16,8 @@ games:
   - "[[Life-Is-Strange-2]]"
   - "[[Life-Is-Strange-True-Colors]]"
   - "[[Life-Is-Strange-Double-Exposure]]"
+  - "[[Dungeon-Siege-III]]"
+  - "[[Final-Fantasy-VII-Rebirth]]"
 studios:
   - "[[Cavia]]"
   - "[[PlatinumGames]]"
@@ -29,5 +31,7 @@ studios:
   - "[[Feral-Interactive]]"
   - "[[DON'T-NOD]]"
   - "[[Deck-Nine]]"
+  - "[[Obsidian-Entertainment]]"
+  - "[[Square-Enix-Creative-Business-Unit-I]]"
 ---
 # Overview

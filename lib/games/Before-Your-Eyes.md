@@ -3,6 +3,28 @@ class: game
 title: Before Your Eyes
 igdb-id: 91477
 cover: coc2zr
+steam-id: 1082430
+steam-tags:
+  - Emotional
+  - Narrative
+  - Story Rich
+  - Indie
+  - First-Person
+  - Interactive Fiction
+  - Singleplayer
+  - Walking Simulator
+  - Adventure
+  - Cartoony
+  - Psychological
+  - Colorful
+  - Philosophical
+  - Hand-drawn
+  - Surreal
+  - Cute
+  - Mystery
+  - Stylized
+  - Family Friendly
+  - Choices Matter
 game-genre:
 game-modes:
   - Single player

@@ -3,6 +3,28 @@ class: game
 title: "The Walking Dead: Saints & Sinners"
 igdb-id: 105416
 cover: co1tgc
+steam-id: 916840
+steam-tags:
+  - VR
+  - Zombies
+  - Action
+  - Gore
+  - Adventure
+  - Horror
+  - Survival Horror
+  - Shooter
+  - Survival
+  - Violent
+  - Singleplayer
+  - RPG
+  - Choices Matter
+  - Indie
+  - Simulation
+  - Strategy
+  - Open World
+  - First-Person
+  - Multiplayer
+  - FPS
 game-genre:
   - Shooter
   - Role-playing (RPG)

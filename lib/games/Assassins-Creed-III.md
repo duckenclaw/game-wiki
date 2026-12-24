@@ -3,6 +3,28 @@ class: game
 title: Assassin's Creed III
 igdb-id: 1266
 cover: co1xii
+steam-id: 208480
+steam-tags:
+  - Adventure
+  - Open World
+  - Action
+  - Assassins
+  - Parkour
+  - Stealth
+  - Third Person
+  - Historical
+  - Multiplayer
+  - Singleplayer
+  - Story Rich
+  - Hunting
+  - Atmospheric
+  - Action-Adventure
+  - Sandbox
+  - Alternate History
+  - Conspiracy
+  - Controller
+  - 3D
+  - Casual
 game-genre:
   - Adventure
 game-modes:

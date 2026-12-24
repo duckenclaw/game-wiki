@@ -3,6 +3,28 @@ class: game
 title: "Solasta: Crown of the Magister"
 igdb-id: 120170
 cover: co1qu4
+steam-id: 1096530
+steam-tags:
+  - Fantasy
+  - RPG
+  - Character Customization
+  - Story Rich
+  - Turn-Based Combat
+  - Adventure
+  - Choices Matter
+  - Top-Down
+  - Strategy RPG
+  - Co-op Campaign
+  - Party-Based RPG
+  - Turn-Based Strategy
+  - Singleplayer
+  - CRPG
+  - Class-Based
+  - Online Co-Op
+  - Multiplayer
+  - Combat
+  - Level Editor
+  - Team-Based
 game-genre:
   - Role-playing (RPG)
   - Strategy

@@ -3,6 +3,28 @@ class: game
 title: The Outer Worlds
 igdb-id: 113114
 cover: co2eew
+steam-id: [578650, 1920490]
+steam-tags:
+  - Open World
+  - Action RPG
+  - RPG
+  - Exploration
+  - FPS
+  - Adventure
+  - Singleplayer
+  - Choices Matter
+  - Story Rich
+  - Sci-fi
+  - First-Person
+  - Space
+  - Shooter
+  - Character Customization
+  - Action
+  - PvE
+  - Comedy
+  - Action-Adventure
+  - Colorful
+  - Funny
 game-genre:
   - Shooter
   - Role-playing (RPG)

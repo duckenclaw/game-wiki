@@ -3,6 +3,28 @@ class: game
 title: Webbed
 igdb-id: 139458
 cover: co2i5f
+steam-id: 1390350
+steam-tags:
+  - 2D Platformer
+  - Cute
+  - Pixel Graphics
+  - Physics
+  - Puzzle Platformer
+  - Exploration
+  - 2D
+  - Platformer
+  - Relaxing
+  - Family Friendly
+  - Indie
+  - Action
+  - Puzzle
+  - Colorful
+  - Nature
+  - Cartoony
+  - Collectathon
+  - Fantasy
+  - Female Protagonist
+  - Atmospheric
 game-genre:
   - Platform
   - Puzzle

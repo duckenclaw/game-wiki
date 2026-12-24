@@ -3,6 +3,28 @@ class: game
 title: Cult of the Lamb
 igdb-id: 165351
 cover: cobbwj
+steam-id: 1313140
+steam-tags:
+  - Base Building
+  - Action Roguelike
+  - Cute
+  - Cult
+  - Singleplayer
+  - Dungeon Crawler
+  - Roguelite
+  - Colony Sim
+  - Character Customization
+  - Dark Humor
+  - Building
+  - 2D
+  - Adventure
+  - Action
+  - Faith
+  - Fantasy
+  - Funny
+  - Controller
+  - Colorful
+  - Indie
 game-genre:
   - Role-playing (RPG)
   - Simulator

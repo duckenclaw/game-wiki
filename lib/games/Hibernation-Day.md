@@ -3,6 +3,28 @@ class: game
 title: Hibernation Day
 igdb-id: 247772
 cover: co7jd9
+steam-id: 2331870
+steam-tags:
+  - Adventure
+  - Visual Novel
+  - Funny
+  - Dialogue Heavy
+  - Wholesome
+  - Cute
+  - Stylized
+  - Comedy
+  - 2D
+  - Hand-drawn
+  - Cartoony
+  - Dynamic Narration
+  - Atmospheric
+  - Snow
+  - Family Friendly
+  - Singleplayer
+  - Colorful
+  - Cartoon
+  - Linear
+  - LGBTQ+
 game-genre:
   - Adventure
   - Indie
