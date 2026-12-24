@@ -4,6 +4,6 @@ games:
   - "[[Half-Life]]"
   - "[[Half-Life-2]]"
 studios:
-  - "[[HL2:-Survivor-PC-Port-Team]]"
+  - "[[HL2-Survivor-PC-Port-Team]]"
 ---
 # Overview
