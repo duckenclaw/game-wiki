@@ -1,0 +1,51 @@
+name: Check pages
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, labeled, unlabeled]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      # The pages are only read. The code that checks them comes from the site's own repository.
+      - uses: actions/checkout@v7
+        with:
+          path: pages
+          fetch-depth: 2
+          persist-credentials: false
+      - uses: actions/checkout@v7
+        with:
+          repository: duckenclaw/game-journaling
+          path: site
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+      - run: npm ci --omit=dev --ignore-scripts
+        working-directory: site
+      - name: Check the pages
+        if: github.event_name == 'push'
+        working-directory: site
+        run: npm run -s check -- ../pages
+      # A pull request is checked as it would be after merging; its first parent is the current main.
+      - name: Check the pages, and that old addresses still work
+        if: github.event_name == 'pull_request'
+        working-directory: site
+        env:
+          REMOVALS: ${{ contains(github.event.pull_request.labels.*.name, 'remove page') && '--allow-removals' || '' }}
+        run: |
+          git -C ../pages worktree add --quiet --detach ../base HEAD^1
+          npm run -s check -- ../pages --base ../base $REMOVALS

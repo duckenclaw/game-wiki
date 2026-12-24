@@ -14,4 +14,4 @@ By contributing a page or an edit, you agree to publish it under this licence.
   `# Synopsis` in `games/`. They belong to their authors.
 - Cover art, game titles and trademarks, which belong to their owners.
 
-The code outside this folder has its own licence: see `LICENSE` at the root of the repository.
+The code that runs the site has its own licence, in [its own repository](https://github.com/duckenclaw/game-journaling).
