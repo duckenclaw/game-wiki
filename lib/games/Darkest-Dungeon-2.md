@@ -59,3 +59,5 @@ The eagerly awaited follow-up to Red Hook's smash hit gothic horror RPG! DDII wi
 # Synopsis
 
 # Mechanics
+
+Character traits that can be received and healed thru can be both positive and negative and come either from the character itself or an event/meltdown.
