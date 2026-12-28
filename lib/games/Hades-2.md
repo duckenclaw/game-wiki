@@ -3,6 +3,28 @@ class: game
 title: Hades 2
 igdb-id: 134619
 cover: cobwrj
+steam-id: 1145350
+steam-tags:
+  - Action
+  - Roguelike
+  - Roguelite
+  - Hack and Slash
+  - Mythology
+  - Action Roguelike
+  - Female Protagonist
+  - RPG
+  - Dungeon Crawler
+  - Action RPG
+  - Story Rich
+  - Indie
+  - Singleplayer
+  - Isometric
+  - Hand-drawn
+  - Atmospheric
+  - Difficult
+  - Souls-like
+  - LGBTQ+
+  - Perma Death
 game-genre:
   - Role-playing (RPG)
   - Hack and slash/Beat 'em up

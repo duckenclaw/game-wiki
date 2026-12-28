@@ -1,6 +1,28 @@
 ---
 class: game
 title: Mortal Kombat One
+steam-id: 1971870
+steam-tags:
+  - Gore
+  - Fighting
+  - Action
+  - Multiplayer
+  - 2D Fighter
+  - Violent
+  - Martial Arts
+  - PvP
+  - Arcade
+  - Story Rich
+  - Singleplayer
+  - Character Customization
+  - 2.5D
+  - Local Co-Op
+  - Competitive
+  - Atmospheric
+  - 3D
+  - Horror
+  - Local Multiplayer
+  - LGBTQ+
 game-genre:
   - Fighting
 game-modes:

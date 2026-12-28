@@ -3,6 +3,28 @@ class: game
 title: Unpacking
 igdb-id: 134276
 cover: co2879
+steam-id: 1135690
+steam-tags:
+  - Relaxing
+  - Cute
+  - Casual
+  - Pixel Graphics
+  - Organizing
+  - Puzzle
+  - Story Rich
+  - Singleplayer
+  - Simulation
+  - Indie
+  - Life Sim
+  - LGBTQ+
+  - Point & Click
+  - Atmospheric
+  - Female Protagonist
+  - Isometric
+  - Inventory Management
+  - Family Friendly
+  - Colorful
+  - 2D
 game-genre:
   - Simulator
   - Indie

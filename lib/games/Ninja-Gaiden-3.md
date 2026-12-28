@@ -3,6 +3,20 @@ class: game
 title: Ninja Gaiden 3
 igdb-id: 7122
 cover: co5ryd
+steam-id: 1369760
+steam-tags:
+  - Action
+  - Violent
+  - Gore
+  - Adventure
+  - Ninja
+  - Hack and Slash
+  - Singleplayer
+  - Difficult
+  - Character Action Game
+  - Spectacle fighter
+  - Beat 'em up
+  - Third Person
 game-genre:
   - Hack and slash/Beat em up
   - Adventure

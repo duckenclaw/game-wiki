@@ -3,6 +3,28 @@ class: game
 title: The Last of Us Part II
 igdb-id: 26192
 cover: co5ziw
+steam-id: 2531310
+steam-tags:
+  - Story Rich
+  - Post-apocalyptic
+  - Third-Person Shooter
+  - LGBTQ+
+  - Action-Adventure
+  - Horror
+  - Third Person
+  - Action
+  - Stealth
+  - Emotional
+  - Realistic
+  - Singleplayer
+  - Atmospheric
+  - Survival
+  - Adventure
+  - Survival Horror
+  - Thriller
+  - Female Protagonist
+  - Dark
+  - Sequel
 game-genre:
   - Shooter
   - Adventure

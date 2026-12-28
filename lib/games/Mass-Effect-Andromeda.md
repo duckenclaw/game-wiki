@@ -3,6 +3,28 @@ class: game
 title: "Mass Effect: Andromeda"
 igdb-id: 7349
 cover: co39vk
+steam-id: 1238000
+steam-tags:
+  - Character Customization
+  - Sci-fi
+  - RPG
+  - Open World
+  - Singleplayer
+  - Third-Person Shooter
+  - Action RPG
+  - Space
+  - Action
+  - Third Person
+  - Multiplayer
+  - Sexual Content
+  - Story Rich
+  - Choices Matter
+  - Nudity
+  - Adventure
+  - Female Protagonist
+  - Violent
+  - Shooter
+  - Romance
 game-genre:
   - Shooter
   - Role-playing (RPG)
