@@ -3,6 +3,28 @@ class: game
 title: Dark Souls
 igdb-id: 2155
 cover: co1x78
+steam-id: 570940
+steam-tags:
+  - Souls-like
+  - Dark Fantasy
+  - RPG
+  - Difficult
+  - Action
+  - Dark
+  - Fantasy
+  - Atmospheric
+  - Great Soundtrack
+  - Action RPG
+  - Lore-Rich
+  - Adventure
+  - Exploration
+  - Third Person
+  - Multiplayer
+  - Story Rich
+  - Replay Value
+  - Character Customization
+  - Soundtrack
+  - Co-op
 game-genre:
   - Role-playing (RPG)
   - Adventure

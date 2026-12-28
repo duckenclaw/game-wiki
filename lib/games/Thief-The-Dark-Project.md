@@ -3,6 +3,28 @@ class: game
 title: "Thief: The Dark Project"
 igdb-id: 2
 cover: co22ne
+steam-id: 211600
+steam-tags:
+  - Stealth
+  - Classic
+  - First-Person
+  - Atmospheric
+  - Immersive Sim
+  - Steampunk
+  - Horror
+  - Action
+  - Singleplayer
+  - Fantasy
+  - Immersive
+  - Medieval
+  - Adventure
+  - Dark Fantasy
+  - Dark
+  - Story Rich
+  - Exploration
+  - 1990's
+  - Moddable
+  - FPS
 game-genre:
   - Simulator
   - Adventure

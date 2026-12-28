@@ -3,6 +3,28 @@ class: game
 title: System Shock
 igdb-id: 23
 cover: co4e44
+steam-id: 410710
+steam-tags:
+  - Immersive Sim
+  - Cyberpunk
+  - Classic
+  - RPG
+  - Sci-fi
+  - Horror
+  - FPS
+  - Action
+  - First-Person
+  - Adventure
+  - Retro
+  - 1990's
+  - Singleplayer
+  - Atmospheric
+  - Great Soundtrack
+  - Story Rich
+  - Pixel Graphics
+  - Shooter
+  - Space
+  - Dungeon Crawler
 game-genre:
   - Shooter
   - Role-playing (RPG)

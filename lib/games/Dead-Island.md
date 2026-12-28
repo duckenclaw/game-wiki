@@ -3,7 +3,28 @@ class: game
 title: Dead Island
 igdb-id: 536
 cover: co3lym
-steam-id: 91310
+steam-id: [383150, 91310]
+steam-tags:
+  - Zombies
+  - Open World
+  - Co-op
+  - Multiplayer
+  - Survival
+  - Action
+  - Gore
+  - Horror
+  - First-Person
+  - Online Co-Op
+  - FPS
+  - Singleplayer
+  - Crafting
+  - RPG
+  - Survival Horror
+  - Violent
+  - Adventure
+  - Nudity
+  - Controller
+  - Female Protagonist
 game-genre:
   - Shooter
   - Hack and slash/Beat em up

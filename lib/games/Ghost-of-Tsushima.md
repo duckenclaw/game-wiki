@@ -3,6 +3,28 @@ class: game
 title: Ghost of Tsushima
 igdb-id: 75235
 cover: co2crj
+steam-id: 2215430
+steam-tags:
+  - Open World
+  - Action
+  - Story Rich
+  - Singleplayer
+  - Adventure
+  - Stealth
+  - Combat
+  - Ninja
+  - Souls-like
+  - Third Person
+  - Samurai
+  - Action-Adventure
+  - Historical
+  - Action RPG
+  - Atmospheric
+  - Exploration
+  - Multiplayer
+  - Gore
+  - Violent
+  - Online Co-Op
 game-genre:
   - Role-playing (RPG)
   - Hack and slash/Beat 'em up

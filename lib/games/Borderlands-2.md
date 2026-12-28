@@ -3,7 +3,7 @@ class: game
 title: Borderlands 2
 igdb-id: 1011
 cover: co9ba3
-steam-id: 49520
+steam-id: [49520, 217490]
 steam-tags:
   - Loot
   - Shooter

@@ -3,6 +3,28 @@ class: game
 title: Tekken 7
 igdb-id: 394038
 cover: cobq31
+steam-id: 389730
+steam-tags:
+  - Fighting
+  - Action
+  - Multiplayer
+  - Competitive
+  - Arcade
+  - Local Multiplayer
+  - Controller
+  - 3D Fighter
+  - Singleplayer
+  - Great Soundtrack
+  - eSports
+  - Character Customization
+  - Sports
+  - Difficult
+  - Anime
+  - Story Rich
+  - Beat 'em up
+  - Third Person
+  - 2D Fighter
+  - Atmospheric
 game-genre:
   - Fighting
 game-modes:

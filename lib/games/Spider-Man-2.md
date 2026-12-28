@@ -1,6 +1,28 @@
 ---
 class: game
 title: Spider-Man 2
+steam-id: 2651280
+steam-tags:
+  - Action
+  - Open World
+  - Singleplayer
+  - Superhero
+  - Adventure
+  - Action-Adventure
+  - Story Rich
+  - Third Person
+  - Comic Book
+  - Controller
+  - Stealth
+  - LGBTQ+
+  - Combat
+  - Great Soundtrack
+  - Atmospheric
+  - Exploration
+  - Beat 'em up
+  - Multiplayer
+  - Sexual Content
+  - Co-op
 game-genre:
   - Hack and slash/Beat em up
   - Adventure

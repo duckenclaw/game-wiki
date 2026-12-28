@@ -3,7 +3,28 @@ class: game
 title: Dishonored
 igdb-id: 533
 cover: coabgu
-steam-id: 217980
+steam-id: [205100, 217980]
+steam-tags:
+  - Stealth
+  - First-Person
+  - Assassins
+  - Action
+  - Steampunk
+  - Singleplayer
+  - Atmospheric
+  - Story Rich
+  - Multiple Endings
+  - Adventure
+  - Dark
+  - Magic
+  - "Dystopian "
+  - Immersive Sim
+  - FPS
+  - RPG
+  - Replay Value
+  - Fantasy
+  - Open World
+  - Shooter
 game-genre:
   - Puzzle
   - Role-playing (RPG)
