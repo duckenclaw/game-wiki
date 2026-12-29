@@ -49,3 +49,5 @@ Max Caulfield, photographer-in-residence at the prestigious Caledon University, 
 When Max Caulfield finds her friend Safi dead in the snow, she tears open the way to a parallel timeline. Here, Safi is still alive - and still in danger! With her new power to Shift between two timelines – can Max solve and prevent the same murder?
 
 # Mechanics
+
+## [[Romance]]

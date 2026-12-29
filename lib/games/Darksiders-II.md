@@ -81,3 +81,5 @@ Death is a nimble and agile character capable of incredible acrobatic feats allo
 Awakened by the End of Days, Death, the most feared of the legendary Four Horsemen, embarks upon a quest to restore mankind, and redeem his brother’s name. Along the way, the Horseman discovers that there are far worse things than an earthly Apocalypse, and that an ancient grudge may threaten all of Creation.
 
 # Mechanics
+
+## [[Grappling-Hook]]

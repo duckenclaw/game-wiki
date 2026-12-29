@@ -84,3 +84,5 @@ Rain World is a survival platformer set in an abandoned industrial environment r
 "You are a nomadic slugcat, both predator and prey in a broken ecosystem. Intense, bone-crushing rains pound the surface and make life almost impossible for most of the year, but the dry season has just arrived. Grab your spear and brave the industrial wastes, hunting enough food to survive another hibernation cycle, but be wary— other, bigger creatures have the same plan... and slugcats look delicious."
 
 # Mechanics
+
+## [[Slowed-Time]]

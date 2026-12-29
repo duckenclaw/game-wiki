@@ -117,3 +117,7 @@ Sixteen characters may join the party during the course of the story. Each of th
 
 # Mechanics
 - [[Player-Races]]
+
+## [[Romance]]
+
+## [[Reputation-System]]

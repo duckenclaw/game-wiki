@@ -122,3 +122,5 @@ Gotham City Impostors is a first-person shooter multiplayer-only video game set 
 # Synopsis
 
 # Mechanics
+
+## [[Grappling-Hook]]

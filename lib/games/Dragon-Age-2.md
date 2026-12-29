@@ -71,3 +71,5 @@ Dragon Age II is the sequel to Dragon Age: Origins and the second major game in 
 Set in the world of Thedas, players assume the role of Hawke, a human mage, rogue or warrior who arrives in the city of Kirkwall as a lowly refugee and becomes its legendary champion over a turbulent decade of political and social conflict.
 
 # Mechanics
+
+## [[Romance]]

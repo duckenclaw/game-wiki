@@ -53,3 +53,5 @@ Demon Turf is back and better than ever! Join Beebz in this neon lit adventure w
 Beebz and her friends were sucked into the neon splattered world of a painting and need to get the heck outta there! Can you escape these dangerous & surrealist environments, using your platforming skills, to get back home?
 
 # Mechanics
+
+## [[Slowed-Time]]

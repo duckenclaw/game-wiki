@@ -42,3 +42,5 @@ During a retrieval operation in Iceland, trainee aircrewman James Bond becomes t
 # Mechanics
 - [[Posture-Break]]
 - [[Execution]]
+
+## [[Parry]]

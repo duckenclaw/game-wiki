@@ -128,3 +128,5 @@ In steadfast refusal to cooperate with aggressors, the President had no choice b
 DARPA operative Sam Gideon has also been assigned to the mission with an advanced weapons prototype.
 
 # Mechanics
+
+## [[Slowed-Time]]

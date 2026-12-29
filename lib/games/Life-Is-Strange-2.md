@@ -52,3 +52,5 @@ The long awaited sequel to the award winning Life is Strange returns with a new 
 # Synopsis
 
 # Mechanics
+
+## [[Reputation-System]]

@@ -73,3 +73,5 @@ Dulcet melodies composed by Kirill Pokrovsky, the two-time winner of IGN’s "Ou
 The game chronicles the never-ending battle between valiant heroes and the destructive powers of Chaos harnessed by the Black Ring, a cult of enduring evil. You play the role of the prophesised Chosen One who under the guidance of the wizard Zandalor must unite the seven races of Rivellon so that you may become the Divine One and stop the birth of the Lord of Chaos.
 
 # Mechanics
+
+## [[Reputation-System]]

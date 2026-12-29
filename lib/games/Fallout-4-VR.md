@@ -56,3 +56,7 @@ As the sole survivor of Vault 111, you enter a world destroyed by nuclear war. E
 # Synopsis
 
 # Mechanics
+
+## [[Romance]]
+
+## [[Slowed-Time]]

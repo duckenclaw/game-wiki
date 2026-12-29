@@ -57,3 +57,5 @@ Absolver is an online multiplayer combat RPG where players are placed behind the
 # Synopsis
 
 # Mechanics
+
+## [[Parry]]

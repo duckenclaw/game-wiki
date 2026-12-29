@@ -71,3 +71,5 @@ Barotrauma takes place several hundred years in the future. In this time, humani
 Due to the deadly amounts of radiation on the surface of the moon, the colonies are constructed under its icy crust. The vast subsurface ocean under the crust is used as a transport route between the colonies and a source of natural resources. In Barotrauma, the player will step into the boots of a recruit on board a submarine traveling in the subsurface ocean. The player’s job is to keep the submarine operational, while carrying out various tasks to earn funds for buying supplies and hiring new crew members. Maintaining and operating the submarine itself isn’t the only challenge, as the ocean is filled with bizarre creatures ranging from harmless small fish to gigantic horrors more than capable of destroying the entire vessel.
 
 # Mechanics
+
+## [[Reputation-System]]

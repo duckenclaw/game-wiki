@@ -46,3 +46,7 @@ The heavily anticipated continuation of the Mass Effect series.
 # Synopsis
 
 # Mechanics
+
+## [[Romance]]
+
+## [[Reputation-System]]

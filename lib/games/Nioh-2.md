@@ -45,3 +45,5 @@ In the war-torn Japan of the late 1500s, a half-yokai known as a Shiftling can c
 # Mechanics
 - [[Posture-Break]]
 - [[Execution]]
+
+## [[Parry]]

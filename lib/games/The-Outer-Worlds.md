@@ -65,3 +65,13 @@ Lost in transit while on a colonist ship bound for the furthest edge of the gala
 Welcome to the future - try not to break it.
 
 # Mechanics
+
+## [[Reputation-System]]
+
+## [[Dialogue-Skill-Checks]]
+
+## [[Character-Respec]]
+
+## [[Slowed-Time]]
+
+## [[Weapon-Durability]]

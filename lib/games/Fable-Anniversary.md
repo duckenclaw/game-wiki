@@ -79,3 +79,7 @@ Fully re-mastered with HD visuals and audio, Fable Anniversary is a stunning ren
 Create your life story from childhood to death. Grow from an inexperienced adolescent into the most powerful being in the world. Choose the path of righteousness or dedicate your life to evil. Muscles expand with each feat of strength; force of will increases with each work of wit. Obesity follows gluttony, skin tans with exposure to sunlight and bleaches bone-white by moonlight. Earn scars in battle and lines of experience with age. Each person you aid, each flower you crush, each creature you slay, will change this world forever.
 
 # Mechanics
+
+## [[Romance]]
+
+## [[Reputation-System]]

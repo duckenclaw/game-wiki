@@ -61,3 +61,5 @@ Talamh has been shattered by a magical cataclysm caused by ambitious wizards, le
 As Azra’s forces claim more and more lands, the high enchantress Uchawi and a small group of rebels rise from the shadows, wielding forbidden magic to challenge his oppressive regime and defy his absolute magic power.
 
 # Mechanics
+
+## [[Parry]]

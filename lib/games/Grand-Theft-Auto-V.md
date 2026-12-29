@@ -56,3 +56,5 @@ This bundle contains the original version of Grand Theft Auto V, the standalone 
 # Synopsis
 
 # Mechanics
+
+## [[Slowed-Time]]

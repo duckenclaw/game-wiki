@@ -57,3 +57,5 @@ Teeworlds is a free online multiplayer game, available for all major operating s
 # Synopsis
 
 # Mechanics
+
+## [[Grappling-Hook]]

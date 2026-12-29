@@ -79,3 +79,7 @@ The area is outside the rule of Japan, and filled with sprawling grasslands, sno
 In 1603, Atsu sets out on a journey in the lands surrounding Mount Yōtei, an area filled with sprawling grasslands, snowy tundras, and unexpected dangers.
 
 # Mechanics
+
+## [[Parry]]
+
+## [[Grappling-Hook]]

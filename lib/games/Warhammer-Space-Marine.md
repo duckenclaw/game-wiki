@@ -100,3 +100,5 @@ In Warhammer 40,000 Space Marine you are Captain Titus, a Space Marine of the Ul
 # Synopsis
 
 # Mechanics
+
+## [[Slowed-Time]]

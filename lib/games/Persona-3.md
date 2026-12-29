@@ -75,3 +75,5 @@ Shin Megami Tensei: Persona 3 is a role-playing video game developed by Atlus. I
 # Synopsis
 
 # Mechanics
+
+## [[Romance]]

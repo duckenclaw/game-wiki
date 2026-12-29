@@ -83,3 +83,7 @@ Set in the fictional kingdom of Ferelden during a period of civil strife, the ga
 
 # Mechanics
 - [[Player-Races]]
+
+## [[Romance]]
+
+## [[Dialogue-Skill-Checks]]

@@ -65,3 +65,5 @@ Uncover one of history’s greatest mysteries in Indiana Jones and the Great Cir
 The year is 1937, sinister forces are scouring the globe for the secret to an ancient power connected to the Great Circle, and only one person can stop them - Indiana Jones.
 
 # Mechanics
+
+## [[Parry]]

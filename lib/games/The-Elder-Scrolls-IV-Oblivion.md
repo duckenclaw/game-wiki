@@ -282,3 +282,5 @@ After the mysterious and untimely death of the Emperor, desperate factions vie f
 
 # Mechanics
 - [[Player-Races]]
+
+## [[Weapon-Durability]]

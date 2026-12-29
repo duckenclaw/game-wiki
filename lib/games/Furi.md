@@ -51,3 +51,5 @@ Every turn each character rolls a dice that moves them that many spaces around t
 # Synopsis
 
 # Mechanics
+
+## [[Parry]]

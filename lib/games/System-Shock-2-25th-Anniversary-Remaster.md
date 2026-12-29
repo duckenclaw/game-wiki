@@ -71,3 +71,5 @@ System Shock 2: 25th Anniversary modernizes the 1999 sci-fi horror classic using
 # Synopsis
 
 # Mechanics
+
+## [[Weapon-Durability]]

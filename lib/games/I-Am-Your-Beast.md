@@ -64,3 +64,5 @@ I Am Your Beast is a shortform covert revenge thriller FPS about getting hunted 
 You are secret agent Alphonse Harding. Retired for six years, you've been asked to complete ‘one last job’, one too many times. Declining your latest mission sets in motion a furious guerilla war between you and the Covert Operations Initiative (COI) that litters the forest with bodies and bullet casings.
 
 # Mechanics
+
+## [[Weapon-Durability]]

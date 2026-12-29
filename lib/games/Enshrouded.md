@@ -62,3 +62,7 @@ The storyline of Enshrouded takes place in the ruined realm of Embervale, a once
 The Shroud quickly choked the land, driving citizens mad and turning living creatures into mutated, mindless husks known as the Fell. As civilization collapsed, the last of humanity were sealed into "Cinder Vessels"—stasis chambers sustained by the Flame, a primordial force of light and life—and hidden away in the vaults of the Ancients, an elusive elder race. Centuries later, players awaken as a Flameborn, the final hope for humanity. Emerging into a world consumed by toxic fog, the Flameborn must harness the power of the Flame, reclaim lost knowledge by rescuing sleeping masters, and purge the Shroud to rebuild Embervale.
 
 # Mechanics
+
+## [[Parry]]
+
+## [[Grappling-Hook]]

@@ -27,3 +27,5 @@ Welcome back to Maple Bay! Dream Daddy: Dadrector's cut features cut content, ne
 # Synopsis
 
 # Mechanics
+
+## [[Romance]]

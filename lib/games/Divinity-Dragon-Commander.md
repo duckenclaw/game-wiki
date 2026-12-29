@@ -56,3 +56,5 @@ More than 'just another' strategy game, Dragon Commander seamlessly blends turn-
 # Synopsis
 
 # Mechanics
+
+## [[Romance]]

@@ -61,3 +61,5 @@ Double Action is a free stylish multiplayer game about diving, flipping, and sli
 # Synopsis
 
 # Mechanics
+
+## [[Slowed-Time]]

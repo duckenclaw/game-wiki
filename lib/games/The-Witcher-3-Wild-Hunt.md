@@ -51,3 +51,11 @@ A bundle containing The Witcher 3: Wild Hunt and Dark Souls III.
 # Synopsis
 
 # Mechanics
+
+## [[Parry]]
+
+## [[Romance]]
+
+## [[Character-Respec]]
+
+## [[Weapon-Durability]]

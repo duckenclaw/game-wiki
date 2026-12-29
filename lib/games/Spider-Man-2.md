@@ -83,3 +83,7 @@ In Marvel's Spider-Man 2, players can switch between Peter and Miles, each with 
 The incredible power of the symbiote forces Peter and Miles to face the ultimate test of strength, both inside and outside the mask, as they balance their lives, friendships and their duty to protect those in need.
 
 # Mechanics
+
+## [[Parry]]
+
+## [[Grappling-Hook]]

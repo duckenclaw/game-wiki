@@ -46,3 +46,11 @@ As you start your adventure in Lies of P, you play as the puppet mechanoid Pinoc
 # Mechanics
 - [[Posture-Break]]
 - [[Execution]]
+
+## [[Parry]]
+
+## [[Reputation-System]]
+
+## [[Grappling-Hook]]
+
+## [[Weapon-Durability]]

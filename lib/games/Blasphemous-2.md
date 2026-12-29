@@ -63,3 +63,5 @@ Awakened in a strange new land, and displaced from his final resting place, The 
 Hordes of grotesque enemies stand in your way, awaiting final judgement by the brutal hand of the Penitent One, with titanic twisted bosses also lurking in the darkness, waiting for their chance to return you to the grave from whence you came.
 
 # Mechanics
+
+## [[Parry]]

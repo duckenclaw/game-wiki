@@ -75,3 +75,7 @@ Explore nine unique Mythic Paths: obtain extraordinary abilities and shape every
 
 # Mechanics
 - [[Player-Races]]
+
+## [[Romance]]
+
+## [[Dialogue-Skill-Checks]]

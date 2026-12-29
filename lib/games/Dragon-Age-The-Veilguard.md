@@ -56,3 +56,7 @@ Rise as Rook, Dragon Age’s newest hero. Be who you want to be and play how you
 
 # Mechanics
 - [[Player-Races]]
+
+## [[Romance]]
+
+## [[Parry]]

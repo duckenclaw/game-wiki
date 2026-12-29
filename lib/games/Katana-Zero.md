@@ -63,3 +63,5 @@ Katana Zero is a fast paced neo-noir action platformer, focusing on tight, insta
 # Synopsis
 
 # Mechanics
+
+## [[Slowed-Time]]

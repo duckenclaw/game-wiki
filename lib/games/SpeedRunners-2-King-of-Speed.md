@@ -59,3 +59,5 @@ The ultimate competitive platformer is back! Outrun, outjump, and outsmart your 
 # Synopsis
 
 # Mechanics
+
+## [[Grappling-Hook]]

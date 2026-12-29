@@ -69,3 +69,5 @@ Dying Light: The Beast Restored Land is a new enhanced version of the game that 
 You are Kyle Crane, the man whose selflessness during the initial virus outbreak saved many from a fate worse than death. After more than a decade in captivity, you find yourself in a world that’s changed, and not for the better. Now, you’ll need to use the survival skills that kept you alive all those years ago to save even more innocent lives.
 
 # Mechanics
+
+## [[Weapon-Durability]]

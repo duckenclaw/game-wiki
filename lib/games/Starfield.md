@@ -58,3 +58,9 @@ In this next generation role-playing game set amongst the stars, create any char
 # Synopsis
 
 # Mechanics
+
+## [[Romance]]
+
+## [[Dialogue-Skill-Checks]]
+
+## [[Dialogue-Trait-Checks]]

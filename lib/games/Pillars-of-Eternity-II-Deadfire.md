@@ -55,3 +55,5 @@ Your hunt takes you to the Deadfire Archipelago. Located even farther east than 
 
 # Mechanics
 - [[Player-Races]]
+
+## [[Romance]]

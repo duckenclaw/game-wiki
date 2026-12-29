@@ -65,3 +65,5 @@ Follow the plot to Barathrum the Old, a sentient cave bear who leads a sect of t
 There’s a story in every nook, from legendary items with fabled pasts to in-game history books written by plant historians. A novel’s worth of handwritten lore is knit into a procedurally-generated history that’s unique each game.
 
 # Mechanics
+
+## [[Reputation-System]]

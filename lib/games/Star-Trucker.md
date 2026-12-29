@@ -53,3 +53,5 @@ Haul cargo, trade salvage and keep your space suit close as you search for fame 
 # Synopsis
 
 # Mechanics
+
+## [[Reputation-System]]

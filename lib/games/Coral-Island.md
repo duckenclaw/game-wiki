@@ -80,3 +80,5 @@ It’s time to leave big-city life in Pokyo behind and start a new chapter of yo
 Be who you want and create the idyllic farm of your dreams, where you’ll tend crops, nurture animals, and build a bond with the natural world around you. Help revitalize the nearby town and its surrounding coral reefs, and forge relationships with a vibrant community of more than 70 fellow people who call Coral Island home.
 
 # Mechanics
+
+## [[Romance]]

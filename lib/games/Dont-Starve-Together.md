@@ -92,3 +92,5 @@ Cooperate with your friends in a private game, or find new friends online. Work 
 Do whatever it takes, but most importantly, Don't Starve.
 
 # Mechanics
+
+## [[Weapon-Durability]]

@@ -69,3 +69,5 @@ Life is Strange is a series of award-winning and critically-acclaimed narrative 
 Alex Chen hides her 'curse': the supernatural ability to absorb and manipulate the strong emotions of others. When her brother dies in a so-called accident, she must embrace her volatile power to find the truth — and reveal dark secrets buried by the town.
 
 # Mechanics
+
+## [[Romance]]

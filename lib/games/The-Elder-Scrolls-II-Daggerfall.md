@@ -115,3 +115,5 @@ The Emperor recruits you to exorcise the walking spirit of the late King of Dagg
 
 # Mechanics
 - [[Player-Races]]
+
+## [[Reputation-System]]

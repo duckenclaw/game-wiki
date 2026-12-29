@@ -58,3 +58,5 @@ Date Everything is a sandbox dating simulator set in the comfort of your own hom
 # Synopsis
 
 # Mechanics
+
+## [[Romance]]

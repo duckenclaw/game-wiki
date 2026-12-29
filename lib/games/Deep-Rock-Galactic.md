@@ -99,3 +99,5 @@ Deep Rock Galactic is a first-person co-operative sci-fi shooter for up to 4 pla
 # Synopsis
 
 # Mechanics
+
+## [[Grappling-Hook]]

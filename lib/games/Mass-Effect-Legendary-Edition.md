@@ -71,3 +71,9 @@ One person is all that stands between humanity and the greatest threat it’s ev
 One person is all that stands between humanity and the greatest threat it’s ever faced. Relive the legend of Commander Shepard in the highly acclaimed Mass Effect trilogy with the Mass Effect Legendary Edition. Experience an amazingly rich and detailed universe where your decisions have profound consequences on the action and the outcome.
 
 # Mechanics
+
+## [[Romance]]
+
+## [[Reputation-System]]
+
+## [[Character-Respec]]

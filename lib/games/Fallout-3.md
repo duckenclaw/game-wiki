@@ -42,3 +42,9 @@ approximate-time: 52.5
 # Synopsis
 
 # Mechanics
+
+## [[Reputation-System]]
+
+## [[Dialogue-Skill-Checks]]
+
+## [[Weapon-Durability]]

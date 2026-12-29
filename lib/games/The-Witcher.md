@@ -50,3 +50,5 @@ The Witcher IV is a single-player, open-world RPG from CD PROJEKT RED. At the st
 # Synopsis
 
 # Mechanics
+
+## [[Romance]]
