@@ -93,3 +93,5 @@ Arcanum creates a compelling new world where magic and technology coexist in an 
 Arcanum begins with a cut scene of the IFS Zephyr, a luxury zeppelin, on her maiden voyage from Caladon to Tarant. Two monoplanes, piloted by Half-Ogre bandits, close in on the craft and commence attack runs, succeeding in shooting it down. An old gnome who is a passenger aboard the Zephyr is now in his death throes under charred debris and tells the player to bring a silver ring to "the boy," and promptly dies. Being the only survivor of the crash, the main character is proclaimed as "The Living One," a holy reincarnate, by the only witness to the crash, Virgil. The story follows the player's path as he searches for the origin of the ring.
 
 # Mechanics
+
+- [Player Races]
