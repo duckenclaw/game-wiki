@@ -60,3 +60,5 @@ The First Berserker: Khazan is a hardcore action role-playing game. The player w
 Khazan and Ozma, the heroes who saved Pelos Empire from the Berserk Dragon Hismar and the Dragon Legion. But General Khazan, falsely accused of treason, becomes a wretched outcast as he is condemned to exile beyond the empire through brutal torture.
 
 # Mechanics
+- [[Posture-Break]]
+- [[Execution]]
