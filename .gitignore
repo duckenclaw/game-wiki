@@ -5,3 +5,7 @@
 
 # Last sync, when the site runs from this folder
 .sync-state.json
+
+# Local files
+CLAUDE.md
+.claude/
