@@ -59,7 +59,6 @@ Neva has been praised for its stunning art style, emotional storytelling, and re
 Neva chronicles the story of Alba, a young woman bound to a curious wolf cub following a traumatic encounter with dark forces. Together, they embark on a perilous journey through a once-beautiful world as it slowly decays around them. Their relationship evolves as they learn to work together, helping one another to brave increasingly dangerous situations. The wolf grows from a rebellious cub to an imposing adult while seeking to forge her own identity, testing Alba’s love and their commitment to one another. As the cursed world threatens to overwhelm them, Alba and her courageous companion will do whatever it takes to survive and make a new home, together.
 
 # Mechanics
-Notes on each mechanic live in its own page under `lib/mechanics/`; enemies and obstacles are in `lib/entities/Neva/`.
 
 - [[Heal-on-Hit]]
 - [[Healing-Station]]
