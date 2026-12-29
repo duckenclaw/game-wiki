@@ -10,7 +10,6 @@ related:
   - "[[Posture-Break]]"
 ---
 # Definition
-<!-- draft definition: rewrite in your own words -->
 A special attack that the player can only use on a vulnerable enemy, for example one that is stunned by a [[Posture-Break]]. It finishes the enemy off or deals massive damage.
 
 # Games

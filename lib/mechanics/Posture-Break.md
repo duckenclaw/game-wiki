@@ -13,7 +13,6 @@ related:
   - "[[Exposed-After-Attack]]"
 ---
 # Definition
-<!-- draft definition: rewrite in your own words -->
 Enemies have a stamina bar next to their health. Attacks usually damage both, and some ways of attacking, such as heavy hits or parries, hurt stamina more than health. When it runs out, the enemy is stunned for a moment and open to attacks or to an [[Execution]].
 
 Some games fill the bar instead of draining it, and some don't show one at all.
