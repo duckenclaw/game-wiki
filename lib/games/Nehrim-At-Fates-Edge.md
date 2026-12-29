@@ -51,3 +51,4 @@ It was added to steam alongside the release of version 2 in 2020.
 # Synopsis
 
 # Mechanics
+- [[Player-Races]]

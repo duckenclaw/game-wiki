@@ -23,6 +23,8 @@ games:
   - "[[Quake-Champions]]"
   - "[[Doom-The-Dark-Ages]]"
   - "[[Indiana-Jones-and-the-Great-Circle]]"
+  - "[[The-Elder-Scrolls-Arena]]"
+  - "[[The-Elder-Scrolls-II-Daggerfall]]"
 studios:
   - "[[Arkane-Studios]]"
   - "[[Tango-Gameworks]]"
@@ -32,5 +34,6 @@ studios:
   - "[[ZeniMax-Online-Studios]]"
   - "[[Black-Isle-Studios]]"
   - "[[id-Software]]"
+  - "[[Bethesda-Softworks]]"
 ---
 # Overview

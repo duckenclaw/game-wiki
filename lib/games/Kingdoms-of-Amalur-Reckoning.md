@@ -56,3 +56,4 @@ Kingdoms of Amalur: Reckoning is an epic, open-world role-playing game set in Am
 Forge your own destiny. You have been reborn, your future is unwritten. Now the fate of Amalur lies in your hands.
 
 # Mechanics
+- [[Player-Races]]

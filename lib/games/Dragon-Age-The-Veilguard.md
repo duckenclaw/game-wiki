@@ -55,3 +55,4 @@ The Veilguard contains several different factions, any of these could prove to b
 Rise as Rook, Dragon Age’s newest hero. Be who you want to be and play how you want to play as you fight back and lead your team of seven companions, each with their own rich story. Together, you will become the Veilguard.
 
 # Mechanics
+- [[Player-Races]]

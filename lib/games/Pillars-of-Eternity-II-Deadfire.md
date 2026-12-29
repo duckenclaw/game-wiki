@@ -54,3 +54,4 @@ Eothas has returned. The god of light and rebirth was thought dead, but he now i
 Your hunt takes you to the Deadfire Archipelago. Located even farther east than the colonies of the Eastern Reach, Deadfire comprises hundreds of islands spanning thousands of miles - ranging from lush tropics to barren deserts. Many of these lands have never been charted, while others are inhabited by rich native cultures and a new wave of colonial settlers.
 
 # Mechanics
+- [[Player-Races]]
