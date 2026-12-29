@@ -13,6 +13,8 @@ games:
   - "[[Stellar-Blade]]"
   - "[[Spider-Man-2]]"
   - "[[Astrobot]]"
+  - "[[Nioh]]"
+  - "[[Nioh-2]]"
 studios:
   - "[[Naughty-Dog]]"
   - "[[Kojima-Productions]]"
@@ -21,5 +23,6 @@ studios:
   - "[[SHIFT-UP]]"
   - "[[Insomniac-Games]]"
   - "[[Team-Asobi]]"
+  - "[[Team-NINJA]]"
 ---
 # Overview

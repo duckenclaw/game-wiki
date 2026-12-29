@@ -16,6 +16,7 @@ games:
   - "[[The-Sims-3]]"
   - "[[Mass-Effect-Legendary-Edition]]"
   - "[[Mirrors-Edge]]"
+  - "[[Star-Wars-Jedi-Survivor]]"
 studios:
   - "[[Troika-Games]]"
   - "[[BioWare]]"
@@ -30,5 +31,6 @@ studios:
   - "[[Valve]]"
   - "[[The-Sims-Studio]]"
   - "[[EA-Digital-Illusions-CE]]"
+  - "[[Respawn-Entertainment]]"
 ---
 # Overview
