@@ -126,3 +126,4 @@ The game is set in the Second Era, in 2E 583, during a period of time known as t
 The Tharn family, current rulers of Cyrodiil through Empress Regent Clivia Tharn, has made a pact with the King of Worms, who has agreed to supplement the Imperial's forces by resurrecting their soldiers. Secretly, Mannimarco is conspiring with Molag Bal, the Daedric Prince of Corruption and Domination, to take over Mundus. Molag Bal is also harvesting the souls of mortals. The Hero is an adventurer whose soul has been taken, which allows them to constantly return to life.
 
 # Mechanics
+- [[Player-Races]]
