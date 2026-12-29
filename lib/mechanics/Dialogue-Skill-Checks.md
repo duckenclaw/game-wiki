@@ -12,7 +12,6 @@ related:
   - "[[Dialogue-Trait-Checks]]"
 ---
 # Definition
-<!-- draft definition: rewrite in your own words -->
 A dialogue option that only works if the character is good enough at a skill or attribute. Passing it opens a new way through the conversation or the quest.
 
 There are two main types:
