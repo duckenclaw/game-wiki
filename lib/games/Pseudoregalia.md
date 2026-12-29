@@ -55,4 +55,5 @@ When reality feels like it's falling apart, one might retreat to a world in thei
 # Mechanics
 
 - [[Bounce-Target]]
+
 Dark Orbs hang in place in the air. Hitting one with an attack lets Sybil jump again.
