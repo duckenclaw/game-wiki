@@ -10,7 +10,6 @@ tags:
 related:
 ---
 # Definition
-<!-- draft definition: rewrite in your own words -->
 The player picks a race, species or lineage for their character, usually when creating them. The choice can change starting stats and abilities, what the character can wear or become, and how the world treats them. In some games it is mostly about looks and story.
 
 # Games
