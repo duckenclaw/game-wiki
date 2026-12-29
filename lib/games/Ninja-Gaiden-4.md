@@ -58,3 +58,5 @@ Years after Ryu Hayabusa fought back the malevolent Dark Dragon, the beast's hus
 # Mechanics
 
 - [[Wallrunning]]
+- [[Posture-Break]]
+- [[Execution]]

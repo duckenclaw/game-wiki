@@ -66,3 +66,5 @@ Companions from a spread of species will fight alongside you, with their own uni
 You are the envoy of Aedyr, a distant land, sent to investigate rumors of a spreading plague throughout the Living Lands - an island full of mysteries and secrets, danger and adventure, and choices and consequences, and untamed wilderness. You discover a personal connection to the Living Lands and an ancient secret that threatens to destroy everything. Can you save this unknown frontier and your soul from the forces threatening to tear them asunder?
 
 # Mechanics
+- [[Posture-Break]]
+- [[Execution]]
