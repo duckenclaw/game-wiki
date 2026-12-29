@@ -53,3 +53,5 @@ When reality feels like it's falling apart, one might retreat to a world in thei
 # Synopsis
 
 # Mechanics
+
+- [[Bounce-Target]]
