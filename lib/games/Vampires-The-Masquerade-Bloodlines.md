@@ -142,3 +142,7 @@ The game plunges players into the dark and gritty vampire underworld of modern-d
 
 # Mechanics
 - [[Player-Races]]
+
+## [[Dialogue-Skill-Checks]]
+
+## [[Dialogue-Trait-Checks]]

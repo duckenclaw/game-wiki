@@ -66,3 +66,5 @@ The game originally was announced as "Project Eve" in 2019. It was set to releas
 # Synopsis
 
 # Mechanics
+
+## [[Parry]]

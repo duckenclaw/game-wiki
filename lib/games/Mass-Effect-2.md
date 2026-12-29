@@ -51,3 +51,9 @@ Firewalker Pack is a DLC pack for Mass Effect 2.
 # Synopsis
 
 # Mechanics
+
+## [[Romance]]
+
+## [[Reputation-System]]
+
+## [[Character-Respec]]

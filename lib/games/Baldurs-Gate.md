@@ -42,3 +42,5 @@ Up to six player-controlled characters can participate in combat. Battles occur 
 
 # Mechanics
 - [[Player-Races]]
+
+## [[Reputation-System]]

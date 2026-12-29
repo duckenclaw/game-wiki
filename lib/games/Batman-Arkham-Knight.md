@@ -53,3 +53,5 @@ This addon inlcudes a Batman costume inspired by the 2008 movie ‘The Dark Knig
 # Synopsis
 
 # Mechanics
+
+## [[Grappling-Hook]]

@@ -67,3 +67,5 @@ Developed by AAA Veterans - Mortal Shell has been developed by a coalition of se
 # Synopsis
 
 # Mechanics
+
+## [[Parry]]

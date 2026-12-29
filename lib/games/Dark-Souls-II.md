@@ -115,3 +115,7 @@ The online servers were shut down on March 31st, 2024.
 # Synopsis
 
 # Mechanics
+
+## [[Weapon-Durability]]
+
+## [[Parry]]

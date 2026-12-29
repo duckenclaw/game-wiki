@@ -62,3 +62,5 @@ Khazan and Ozma, the heroes who saved Pelos Empire from the Berserk Dragon Hisma
 # Mechanics
 - [[Posture-Break]]
 - [[Execution]]
+
+## [[Parry]]

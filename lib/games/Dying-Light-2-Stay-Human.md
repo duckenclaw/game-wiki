@@ -62,3 +62,7 @@ The last great human settlement exists within an unforgiving, infected world, pl
 You are Aiden Caldwell, an infected survivor. Your exceptional agility and brutal combat skills make you a powerful ally and a valuable commodity in this dangerous world. You can achieve things no one else can. Enter places no one else dares. With your unique abilities you have the power to be an agent of change within this decaying metropolis.
 
 # Mechanics
+
+## [[Grappling-Hook]]
+
+## [[Weapon-Durability]]

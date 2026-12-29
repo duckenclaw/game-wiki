@@ -70,6 +70,13 @@ A thrilling story-driven action RPG, with a rich open world, set in 15th century
 You are Henry of Skalitz – an ordinary man doing extraordinary things – caught in a gripping tale of revenge, betrayal and discovery as he embarks on an epic journey, 'from a humble blacksmith's forge to the court of Kings', as he searches for purpose in this beautiful but brutal medieval world.
 
 # Mechanics
-[[Reputation System]]
 [[Fast travel]]
 [[Directional Strikes]]
+
+## [[Parry]]
+
+## [[Romance]]
+
+## [[Reputation-System]]
+
+## [[Dialogue-Skill-Checks]]

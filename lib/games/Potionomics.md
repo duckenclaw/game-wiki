@@ -55,3 +55,5 @@ Potionomics is a game about the business of brewing and selling magical potions.
 # Synopsis
 
 # Mechanics
+
+## [[Romance]]

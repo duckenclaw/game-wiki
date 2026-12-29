@@ -54,3 +54,5 @@ Ever wonder what Persona 4 would look like if it was released on the gameboy? We
 # Synopsis
 
 # Mechanics
+
+## [[Romance]]

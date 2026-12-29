@@ -182,3 +182,5 @@ First-person WRPG and third mainline entry in the Elder Scrolls franchise in whi
 
 # Mechanics
 - [[Player-Races]]
+
+## [[Weapon-Durability]]

@@ -95,3 +95,7 @@ Arcanum begins with a cut scene of the IFS Zephyr, a luxury zeppelin, on her mai
 # Mechanics
 
 - [[Player-Races]]
+
+## [[Reputation-System]]
+
+## [[Dialogue-Skill-Checks]]

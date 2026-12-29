@@ -234,3 +234,5 @@ BioShock 2 is the second game of the BioShock series and the sequel to BioShock.
 Set eight years after the events of the first game, BioShock 2 follows Subject Delta, a prototype Big Daddy sent on a quest to reunite with the Little Sister he was previously bonded to, Eleanor, across a changed and even more dangerous Rapture.
 
 # Mechanics
+
+## [[Reputation-System]]

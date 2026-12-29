@@ -72,3 +72,5 @@ Palworld is a multiplayer open-world survival game that combines creature-collec
 The Palpagos Islands are home to hundreds of mysterious creatures known as Pals. Players awaken in this untamed open world where multiple factions vie for control: the Rayne Syndicate, the Free Pal Alliance liberation movement, the Brothers of the Eternal Pyre, the Palpagos Islands Defense Force, and the Pal Genetic Research Unit. Each faction is led by powerful Pal trainers who occupy towers scattered across the islands, guarding their territory against outsiders. Caught between these warring groups, players must survive by capturing and forming bonds with Pals while navigating a lawless frontier where hostile forces patrol the wilds and a wanted system punishes those who cross the wrong lines.
 
 # Mechanics
+
+## [[Weapon-Durability]]

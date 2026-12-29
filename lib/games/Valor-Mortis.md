@@ -121,3 +121,5 @@ Valor Mortis is a first-person action soulslike from the creators of Ghostrunner
 # Synopsis
 
 # Mechanics
+
+## [[Parry]]

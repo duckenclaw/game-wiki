@@ -151,3 +151,7 @@ As the Undead, the player collects the Lord Souls, defeats these Lords, and reac
 The narrative is deliberately ambiguous and cryptic, conveyed mostly through environmental storytelling, item descriptions, and subtle NPC dialogue. Themes of despair, perseverance, and the cyclical nature of history permeate the journey, creating a haunting and immersive experience that rewards careful observation and exploration.
 
 # Mechanics
+
+## [[Parry]]
+
+## [[Weapon-Durability]]

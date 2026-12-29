@@ -38,3 +38,5 @@ Sifu is the story of a young Kung Fu student on a path of revenge, hunting for t
 # Mechanics
 - [[Posture-Break]]
 - [[Execution]]
+
+## [[Parry]]

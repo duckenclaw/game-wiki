@@ -53,3 +53,5 @@ My Friend Pedro is a violent ballet about friendship, imagination, and one manâ€
 # Synopsis
 
 # Mechanics
+
+## [[Slowed-Time]]

@@ -81,3 +81,5 @@ But now that blood is starting to run out on the surface...
 Machines are racing to the depths of Hell in search of more.
 
 # Mechanics
+
+## [[Parry]]

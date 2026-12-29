@@ -55,3 +55,7 @@ The N7 Digital Deluxe Edition contains:
 # Synopsis
 
 # Mechanics
+
+## [[Romance]]
+
+## [[Reputation-System]]

@@ -62,3 +62,5 @@ Gods and guns collide in the open-world action-RPG Flintlock: The Siege of Dawn.
 The door to the Afterlife has been opened, allowing the old god’s army of the undead to escape from within. The living are on the brink of extinction. It’s time for the coalition army to retake their world. Join Nor Vanek, a member of the coalition army, and her mystical companion Enki, a strange creature gifted with magical powers, as they pursue their personal vendetta against the gods.
 
 # Mechanics
+
+## [[Parry]]

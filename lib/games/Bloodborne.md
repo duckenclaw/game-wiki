@@ -64,3 +64,7 @@ An action RPG in which the player embodies a Hunter who, after being transfused 
 # Synopsis
 
 # Mechanics
+
+## [[Parry]]
+
+## [[Weapon-Durability]]

@@ -63,3 +63,5 @@ InZOI is a life simulation game in which the player takes on the role of an inte
 # Synopsis
 
 # Mechanics
+
+## [[Romance]]

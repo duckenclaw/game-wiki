@@ -66,3 +66,5 @@ Stick Fight is a physics-based couch/online fighting game where you battle it ou
 # Synopsis
 
 # Mechanics
+
+## [[Parry]]

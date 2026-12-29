@@ -131,3 +131,5 @@ Dishonored 2 is a first-person action video game and the sequel to Dishonored. I
 Dishonored 2 is set 15 years after the Lord Regent has been vanquished and the dreaded Rat Plague has passed into history. An otherworldly usurper has seized the throne from Empress Emily Kaldwin, leaving the fate of the Isles hanging in the balance. As either Emily Kaldwin or Corvo Attano, travel beyond the legendary streets of Dunwall to Karnaca, a once-dazzling coastal city that holds the key to restoring Emily to power. Armed with the mark of the Outsider and powerful new supernatural abilities, hunt down your enemies and forever alter the fate of the Empire.
 
 # Mechanics
+
+## [[Slowed-Time]]

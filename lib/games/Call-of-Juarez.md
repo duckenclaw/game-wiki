@@ -54,3 +54,5 @@ Call of Juarez is an epic adventure western themed FPS game. The player alternat
 # Synopsis
 
 # Mechanics
+
+## [[Slowed-Time]]

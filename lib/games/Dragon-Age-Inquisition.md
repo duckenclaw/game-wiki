@@ -91,3 +91,5 @@ A cataclysmic event has plunged the land of Thedas into turmoil. Dragons now dar
 
 # Mechanics
 - [[Player-Races]]
+
+## [[Romance]]

@@ -74,3 +74,11 @@ Cyberpunk 2077 is an open-world action-adventure game set in Night City, a spraw
 In 2077, following an economic collapse sometime during the early 21st century, the United States is forced to rely on large corporations to survive. These corporations deal in a wide range of areas, such as weapons, robotics, cybernetics, pharmaceuticals, communications and biotechnology, and many of these companies operate above the law. The world in between is where decadence, sex and pop culture mix with violent crime, extreme poverty and the unattainable promise of the American Dream. You play as V, a mercenary outlaw deeply embedded in the crime-ridden city of Night City, going after a one-of-a-kind implant that is the key to immortality.
 
 # Mechanics
+
+## [[Romance]]
+
+## [[Dialogue-Skill-Checks]]
+
+## [[Dialogue-Trait-Checks]]
+
+## [[Character-Respec]]

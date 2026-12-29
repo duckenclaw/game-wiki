@@ -92,3 +92,5 @@ Sims can roam freely throughout the town. Visit the local bistro, check out the 
 Whether or not you believe in destiny, you can help your Sims achieve their dreams. During their lifetimes, Sims will want different things based on their individual personality traits. Fulfilling these desires gets you points to spend purchasing new items for your Sims. And it’ll give you a nice warm feeling, too.
 
 # Mechanics
+
+## [[Romance]]

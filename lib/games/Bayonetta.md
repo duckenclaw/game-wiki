@@ -50,3 +50,5 @@ This is a European bundle that includes Bayonetta 1 and Bayonetta 2 both in each
 # Synopsis
 
 # Mechanics
+
+## [[Slowed-Time]]

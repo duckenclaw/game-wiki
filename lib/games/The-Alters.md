@@ -65,4 +65,4 @@ This is the story of Jan Dolski, a simple worker facing circumstances that lead 
 
 # Mechanics
 
-[[Reputation System]]
+## [[Reputation-System]]

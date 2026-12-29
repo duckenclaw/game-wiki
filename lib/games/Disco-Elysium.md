@@ -54,3 +54,5 @@ An unofficial adaptation of the opening portion of Studio ZA/UM's Disco Elysium 
 # Synopsis
 
 # Mechanics
+
+## [[Dialogue-Skill-Checks]]

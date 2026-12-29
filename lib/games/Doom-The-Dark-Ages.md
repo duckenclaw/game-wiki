@@ -72,3 +72,5 @@ Long before the demonic invasions of Mars and Earth, the Night Sentinels of Arge
 When Hell's commander, Prince Ahzrak, shifts strategy and focuses on locating the Heart rather than confronting the Slayer directly, the balance of the war begins to shift. As betrayals mount and alliances fracture between the Sentinels and the Maykrs, the Slayer must break free of his chains and fight not only the demons but the forces that claim to be his allies.
 
 # Mechanics
+
+## [[Parry]]

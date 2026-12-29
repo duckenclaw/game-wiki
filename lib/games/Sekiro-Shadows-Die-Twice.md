@@ -65,3 +65,7 @@ Twenty years later, the Ashina clan are on the brink of collapse due to a combin
 # Mechanics
 - [[Posture-Break]]
 - [[Execution]]
+
+## [[Parry]]
+
+## [[Grappling-Hook]]

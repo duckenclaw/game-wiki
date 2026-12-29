@@ -64,3 +64,5 @@ The worlds first soulslike FPS pulls you into an apocalyptic Western by the lege
 # Synopsis
 
 # Mechanics
+
+## [[Parry]]

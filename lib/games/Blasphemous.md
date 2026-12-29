@@ -52,3 +52,5 @@ The Miracle summons you Sinner! This bundle includes both of the indie smash hit
 # Synopsis
 
 # Mechanics
+
+## [[Parry]]

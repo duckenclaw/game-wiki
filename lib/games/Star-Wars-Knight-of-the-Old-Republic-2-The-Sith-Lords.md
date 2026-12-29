@@ -151,3 +151,5 @@ It is a perilous time for the galaxy. A brutal civil war has all but destroyed t
 Five years after the events of Star Wars Knights of the Old Republic, in a time when the Jedi have been brought to the edge of extinction, a former Jedi Knight exiled from the Jedi Order embarks on a tribulous journey to restore their connection to the Force. You must make the choices that turn The Exile to either the light side or the dark side of the Force, and travel to six planets picking up additions to your party along the way, to either help or hinder the Republic's efforts to bring peace and stability to the galaxy.
 
 # Mechanics
+
+## [[Reputation-System]]

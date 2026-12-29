@@ -60,3 +60,5 @@ SuperHot VR is a title reimagined and redesigned from the ground up for Oculus R
 # Synopsis
 
 # Mechanics
+
+## [[Slowed-Time]]

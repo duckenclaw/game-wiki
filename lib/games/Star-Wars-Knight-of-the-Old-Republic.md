@@ -165,3 +165,7 @@ The game opens with the player's character - the player can choose a face and be
 The game is a part of the Star Wars Legends Universe.
 
 # Mechanics
+
+## [[Romance]]
+
+## [[Reputation-System]]

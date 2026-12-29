@@ -39,3 +39,7 @@ Mysterious life forms appearing to be neither angel nor demon attack amid the ra
 See new gameplay elements like Demon Masquerade, where Bayonetta fuses with an Infernal Demon to wield even more formidable magic power, and Demon Slave, which lets Bayonetta control Infernal Demons at will to obliterate enemies.
 
 # Mechanics
+
+## [[Parry]]
+
+## [[Slowed-Time]]

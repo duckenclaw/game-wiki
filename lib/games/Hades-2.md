@@ -71,3 +71,5 @@ Battle beyond the Underworld using dark sorcery to take on the Titan of Time in 
 As the immortal Princess of the Underworld, you'll explore a bigger, deeper mythic world, vanquishing the forces of the Titan of Time with the full might of Olympus behind you, in a sweeping story that continually unfolds through your every setback and accomplishment. New locations, challenges, upgrade systems, and surprises await as you delve into the ever-shifting Underworld again and again.
 
 # Mechanics
+
+## [[Romance]]

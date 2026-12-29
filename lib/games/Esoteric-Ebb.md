@@ -68,3 +68,5 @@ ESOTERIC EBB is a single-player CRPG inspired by the freedom of tabletop adventu
 The City of Norvik is holding its first ever election and somebody just blew up a tea shop. Great. Since no one else wants to touch it with a ten-foot pole, it's up to you and your goblin companion Snell to unravel the political web of incompetency. Explore the streets and tunnels of a fantasy metropolis. Debate devils, drunk sphinxes, and all manner of fantastical fools in a world where mythological creatures sell newspapers at corner shops and ideologies overtake the ramblings of dead gods.
 
 # Mechanics
+
+## [[Dialogue-Skill-Checks]]

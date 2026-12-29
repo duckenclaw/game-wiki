@@ -73,3 +73,5 @@ A rogue-lite hack and slash dungeon crawler in which Zagreus, son of Hades the G
 Zagreus, the son of Hades, has discovered that his mother, which he was led to believe was Nyx, Night Incarnate, is actually someone else, and is outside Hell. He is now attempting to escape his father's domain, with the help of the other gods of Olympus, in an attempt to find his real mother.
 
 # Mechanics
+
+## [[Romance]]

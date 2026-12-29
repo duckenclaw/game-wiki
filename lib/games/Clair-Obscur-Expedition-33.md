@@ -97,3 +97,5 @@ Once a year, the Paintress wakes and paints upon her monolith. Paints her cursed
 We are Expedition 33.
 
 # Mechanics
+
+## [[Parry]]

@@ -58,3 +58,5 @@ A standalone expansion of Go! Go! Nippon! that nearly doubles the content of the
 # Synopsis
 
 # Mechanics
+
+## [[Weapon-Durability]]
