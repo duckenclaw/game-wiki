@@ -46,3 +46,7 @@ During a retrieval operation in Iceland, trainee aircrewman James Bond becomes t
 ## [[Parry]]
 
 ## [[Eavesdropping]]
+
+## [[Cover Spots]]
+
+## [[Disguise]]
