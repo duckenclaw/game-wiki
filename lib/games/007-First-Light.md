@@ -43,10 +43,28 @@ During a retrieval operation in Iceland, trainee aircrewman James Bond becomes t
 - [[Posture-Break]]
 - [[Execution]]
 
+## Abilities
+All use one of two resources: Electronics or Chemicals. While Bond has his Q-Watch, he always has Hack installed as one of his abilities. Bond gets 2 slots for other abilities and unlocks a third slot by Mission ?. New abilities are unlocked by progressing through the story.
+
+## [[Companion-Commands]]
+Two missions feature companions: Greenway and Wreckie. Greenway can instantly shoot an enemy or an Interactable Object. Wreckie is a sphere that rolls to any destination you set, destroying everything in it’s way and navigating around indestructible terrain.
+
+## [[Leads]]
+Here, functions as a quest system. Oftentimes you only need to follow one to three leads to process to the next main objective.
+
+## [[Slowed-Time]]
+During aiming Bond can activate Slowed-Time using his Energy until he fires a shot.
+
+## [[Crouching]]
+Lowers Bond’s visibility to enemies and allows to hide behind low cover.
+
 ## [[Parry]]
+Ingores the enemies attack when executed, doesn’t counter grabs. If an enemy’s attack flashes yellow more brightly than usual, parrying that attack will result in a counter that transitions the enemy to [[Posture-Break]].
 
 ## [[Eavesdropping]]
+Bond can trigger important conversations by idling at a spot next to the speakers to get [[Leads]]
 
 ## [[Cover Spots]]
+Enemies can’t see Bond in crowds and grass, but only if Bond isn’t too close to them.
 
 ## [[Disguise]]
