@@ -77,3 +77,51 @@ Wield the Legendary Holy Sword Endu to take flight from platform to platform, an
 Fight action-oriented battles with a classic stamina meter, powerful charge attacks, weapon specific special attacks, and secondary throwing weapons. Level up, accessorize, and choose from a huge catalogue of melee weapons on your quest to fight your way through the hordes of monsters and powerful bosses awaiting you in the darkest depths of the isle.
 
 # Mechanics
+
+## [[Savepoint]]
+The game uses Crystal Monuments to give the player the ability to save the game or rest to recover health.
+
+## [[Stamina]]
+Here stamina plays a significant role in combat. Main and Secondary Attacks of all weapons completely deplete your Stamina and deal damage proportional to the amount of Stamina used. Stamina is also depleted while sprinting and jumping.
+
+## [[Health-and-Energy-Collectibles]]
+The player collects *Roasted Poultry* to increase Health and *Wind Gems* to increase **Wind Dash** charges.
+
+## [[Melee-Weapons]]
+The different weapons you gather across the game are the game’s main mechanic. Each sword is unique in it’s attacks and properties, sometimes even featuring a whole
+mechanic used to solve puzzles and battle enemies. Every weapon has a level that increases it's damage by 3% for each level after the first one. You get weapon experience by dealing damage with it. Most attacks can be charged for increased damage by holding the attack button, this fills the Stamina bar with blue to signify the amount of charge accumulated.
+
+### Rusted Short Sword
+power: 7
+speed: average
+damage-type: slash
+secondary-attack: thrust
+
+### Rusted Spear
+power: 5
+speed: fast
+damage-type: pierce
+secondary-attack: backstep
+
+### Wooden Club
+power: 10
+speed: slow
+damage-type: impact
+secondary-attack: slam
+
+### Holy Sword Endu
+power: 10
+speed: average
+damage-type: slash
+secondary-attack: wind-dash
+Unlocks damaging Wind Dash (Air Dash). Can be used while holding any weapon.
+
+### Rusted Longhammer
+power: 8
+speed: slow
+damage-type: impact
+secondary-attack: backstep-strike
+
+## [[Consumables]]
+
+## [[Throwing-Weapons]]
